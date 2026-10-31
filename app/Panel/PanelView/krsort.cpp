@@ -236,6 +236,8 @@ bool itemLessThan(SortProps *sp, SortProps *sp2)
             return !sp->isAscending();
     }
 
+    if (sp->isDummy() && sp2->isDummy())
+        return false;
     if (sp->isDummy())
         return sp->isAscending();
     if (sp2->isDummy())
@@ -284,7 +286,7 @@ bool compareTime(time_t time1, time_t time2, SortProps *sp, SortProps *sp2)
 
 bool itemGreaterThan(SortProps *sp, SortProps *sp2)
 {
-    return !itemLessThan(sp, sp2);
+    return !itemLessThan(sp, sp2) && itemLessThan(sp2, sp);
 }
 
 Sorter::Sorter(qsizetype reserveItems, const KrViewProperties *viewProperties, LessThanFunc lessThanFunc, LessThanFunc greaterThanFunc)
