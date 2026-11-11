@@ -659,6 +659,34 @@ void KrView::clear()
 bool KrView::handleKeyEvent(QKeyEvent *e)
 {
     qDebug() << "key event=" << e;
+
+    enum class MoveDirection {
+        Up,
+        Down
+    };
+
+    auto moveCursor = [&](MoveDirection direction) {
+        const bool down = (direction == MoveDirection::Down);
+        if (e->modifiers() == Qt::ControlModifier || (down && e->modifiers() == (Qt::ControlModifier | Qt::ShiftModifier))) {
+            // let the panel handle it:
+            // if `down` is `true`, jump to command line; otherwise jump to the Location Bar
+            e->ignore();
+        } else {
+            KrViewItem *item = getCurrentKrViewItem();
+            if (item) {
+                if (e->modifiers() == Qt::ShiftModifier) {
+                    item->setSelected(!item->isSelected());
+                    op()->emitSelectionChanged();
+                }
+                item = down ? getNext(item) : getPrev(item);
+                if (item) {
+                    setCurrentKrViewItem(item);
+                    makeItemVisible(item);
+                }
+            }
+        }
+    };
+
     switch (e->key()) {
     case Qt::Key_Enter:
     case Qt::Key_Return: {
@@ -750,42 +778,10 @@ bool KrView::handleKeyEvent(QKeyEvent *e)
         }
         return true;
     case Qt::Key_Up:
-        if (e->modifiers() == Qt::ControlModifier) {
-            // let the panel handle it - jump to the Location Bar
-            e->ignore();
-        } else {
-            KrViewItem *item = getCurrentKrViewItem();
-            if (item) {
-                if (e->modifiers() == Qt::ShiftModifier) {
-                    item->setSelected(!item->isSelected());
-                    op()->emitSelectionChanged();
-                }
-                item = getPrev(item);
-                if (item) {
-                    setCurrentKrViewItem(item);
-                    makeItemVisible(item);
-                }
-            }
-        }
+        moveCursor(MoveDirection::Up);
         return true;
     case Qt::Key_Down:
-        if (e->modifiers() == Qt::ControlModifier || e->modifiers() == (Qt::ControlModifier | Qt::ShiftModifier)) {
-            // let the panel handle it - jump to command line
-            e->ignore();
-        } else {
-            KrViewItem *item = getCurrentKrViewItem();
-            if (item) {
-                if (e->modifiers() == Qt::ShiftModifier) {
-                    item->setSelected(!item->isSelected());
-                    op()->emitSelectionChanged();
-                }
-                item = getNext(item);
-                if (item) {
-                    setCurrentKrViewItem(item);
-                    makeItemVisible(item);
-                }
-            }
-        }
+        moveCursor(MoveDirection::Down);
         return true;
     case Qt::Key_Home: {
         if (e->modifiers() & Qt::ShiftModifier) {
