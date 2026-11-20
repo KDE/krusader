@@ -19,9 +19,7 @@ This reference will help you to get started with Krusader development.
 * [Developer mailing-list](https://groups.google.com/group/krusader-devel) — for development discussion and questions
 * [Repository](https://invent.kde.org/utilities/krusader)
 * [Repository mirror on GitHub](https://github.com/KDE/krusader) — pull requests are ignored here
-* [Automatic builds](https://build.kde.org/job/Extragear/job/krusader/)
-* [Krazy: static code analysis](http://ebn.kde.org/krazy/reports/extragear/utils/krusader/index.html)
-* [Krusader coding style](https://techbase.kde.org/Policies/Frameworks_Coding_Style) — same style as for Frameworks
+* [Krusader coding style](https://community.kde.org/Policies/Frameworks_Coding_Style) — same style as for Frameworks
 * [Release Howto](release-howto.md) — step-by-step release guide
 * [krusader.org website repository](https://invent.kde.org/websites/krusader-org) — the website is deployed via CI from this repo
 
@@ -36,7 +34,7 @@ This reference will help you to get started with Krusader development.
 
 ### Krusader dependencies
 
-* [KIO API](https://api.kde.org/frameworks/kio/html/index.html) — KIO is heavily used for file related operations (local and remote).
+* [KIO API](https://api.kde.org/kio-index.html) — KIO is heavily used for file related operations (local and remote).
 * [KIO repository](https://invent.kde.org/frameworks/kio)
 * [KBookmarks repository](https://invent.kde.org/frameworks/kbookmarks) — used for editing Krusader bookmarks
 
@@ -75,7 +73,7 @@ Familiarize yourself with commit message style by reading several commit message
 If your change fixes a bug reported on bugs.kde.org, use both the `FIXED:` keyword with the bug number in square brackets and bug title, and `BUG:` keyword that triggers the Git hook to close the bug. Refer to an example below.
 
 Your change must be reviewed and approved before you can push it to master branch.
-You must adhere to [Krusader coding style](https://techbase.kde.org/Policies/Frameworks_Coding_Style) and use the best coding practices.
+You must adhere to [Krusader coding style](https://community.kde.org/Policies/Frameworks_Coding_Style) and use the best coding practices.
 
 Your commit (or branch merge if your change is a series of commits) must contain the code review link. It's recommended to place it on the last line and separate it from summary with an empty line. For example:
 
