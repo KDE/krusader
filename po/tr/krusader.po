@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: extragear-utils-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:17+0000\n"
+"POT-Creation-Date: 2026-11-30 03:15+0000\n"
 "PO-Revision-Date: 2026-11-23 18:15+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -945,13 +945,13 @@ msgstr "Özel yer imlerini etkinleştir"
 msgid "Jump back"
 msgstr "Geri atla"
 
-#: app/BookMan/krbookmarkhandler.cpp:848 app/GUI/mediabutton.cpp:327
+#: app/BookMan/krbookmarkhandler.cpp:848 app/GUI/mediabutton.cpp:331
 #: app/Panel/panelcontextmenu.cpp:103
 #, kde-format
 msgid "Open"
 msgstr "Aç"
 
-#: app/BookMan/krbookmarkhandler.cpp:850 app/GUI/mediabutton.cpp:329
+#: app/BookMan/krbookmarkhandler.cpp:850 app/GUI/mediabutton.cpp:333
 #, kde-format
 msgid "Open in a new tab"
 msgstr "Yeni Bir Sekmede Aç"
@@ -2425,7 +2425,7 @@ msgstr "Hazır."
 msgid "Open the available media list"
 msgstr "Kullanılabilir ortamlar listesini aç"
 
-#: app/GUI/mediabutton.cpp:143 app/GUI/mediabutton.cpp:597
+#: app/GUI/mediabutton.cpp:143 app/GUI/mediabutton.cpp:601
 #, kde-format
 msgctxt "%1 is the mount point of the remote share"
 msgid "Remote Share [%1]"
@@ -2493,32 +2493,32 @@ msgstr "Ses CD’si"
 msgid "Recordable CD/DVD-ROM"
 msgstr "Yazılabilir CD/DVD-ROM"
 
-#: app/GUI/mediabutton.cpp:334 app/MountMan/kmountman.cpp:391
+#: app/GUI/mediabutton.cpp:338 app/MountMan/kmountman.cpp:391
 #: app/MountMan/kmountmangui.cpp:444 app/Panel/panelcontextmenu.cpp:248
 #: app/useraction_examples.xml:22
 #, kde-format
 msgid "Mount"
 msgstr "Bağla"
 
-#: app/GUI/mediabutton.cpp:337 app/MountMan/kmountman.cpp:391
+#: app/GUI/mediabutton.cpp:341 app/MountMan/kmountman.cpp:391
 #: app/MountMan/kmountmangui.cpp:449 app/Panel/panelcontextmenu.cpp:246
 #, kde-format
 msgid "Unmount"
 msgstr "Bağlantıyı Kes"
 
-#: app/GUI/mediabutton.cpp:341 app/MountMan/kmountmangui.cpp:456
+#: app/GUI/mediabutton.cpp:345 app/MountMan/kmountmangui.cpp:456
 #: app/Panel/panelcontextmenu.cpp:250
 #, kde-format
 msgid "Eject"
 msgstr "Çıkar"
 
-#: app/GUI/mediabutton.cpp:473
+#: app/GUI/mediabutton.cpp:477
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr ""
 "“%1” konumuna erişilirken bir hata oluştu, sistem şu hatayı bildirdi: %2"
 
-#: app/GUI/mediabutton.cpp:475
+#: app/GUI/mediabutton.cpp:479
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "“%1” konumuna erişilirken bir hata oluştu"
@@ -4667,40 +4667,45 @@ msgstr "Dosya sistemi türünü göster"
 msgid "Hide SquashFS entries"
 msgstr "SquashFS girdilerini gizle"
 
-#: app/Konfigurator/kgpanel.cpp:845
+#: app/Konfigurator/kgpanel.cpp:839
+#, kde-format
+msgid "Hide unknown File System entries"
+msgstr "Bilinmeyen dosya sistemi girdilerini gizle"
+
+#: app/Konfigurator/kgpanel.cpp:846
 #, kde-format
 msgid "Show Size:"
 msgstr "Büyüklüğü göster:"
 
-#: app/Konfigurator/kgpanel.cpp:848
+#: app/Konfigurator/kgpanel.cpp:849
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "Always"
 msgstr "Her zaman"
 
-#: app/Konfigurator/kgpanel.cpp:849
+#: app/Konfigurator/kgpanel.cpp:850
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "When Device has no Label"
 msgstr "Aygıtın etiketi olmadığında"
 
-#: app/Konfigurator/kgpanel.cpp:850
+#: app/Konfigurator/kgpanel.cpp:851
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "Never"
 msgstr "Asla"
 
-#: app/Konfigurator/kgpanel.cpp:882
+#: app/Konfigurator/kgpanel.cpp:883
 #, kde-format
 msgid "Hide following mountpoints:"
 msgstr "Aşağıdaki bağlama noktalarını gizle:"
 
-#: app/Konfigurator/kgpanel.cpp:911
+#: app/Konfigurator/kgpanel.cpp:912
 #, kde-format
 msgid "Add new hidden mount point"
 msgstr "Yeni gizli bağlama noktası ekle"
 
-#: app/Konfigurator/kgpanel.cpp:911
+#: app/Konfigurator/kgpanel.cpp:912
 #, kde-format
 msgid "Mount point:"
 msgstr "Bağlama noktası:"
@@ -5587,7 +5592,7 @@ msgstr ""
 "Durum çubuğu, fare imleci altındaki dosya hakkında temel bilgileri "
 "gösterecek."
 
-#: app/krusader.cpp:297
+#: app/krusader.cpp:299
 #, kde-format
 msgid ""
 "<qt><b>Welcome to Krusader.</b><p>As this is your first run, your machine "
@@ -5598,7 +5603,7 @@ msgstr ""
 "uygulamalar denetlenecek. Ardından, Krusader’i gereksinimleriniz için "
 "özelleştirilebilmeniz için Yapılandırıcı başlatılacak.</p></qt>"
 
-#: app/krusader.cpp:328
+#: app/krusader.cpp:330
 #, kde-format
 msgid "Bring Main Window to Top"
 msgstr "Ana Pencereyi En Üste Getir"
@@ -9725,7 +9730,7 @@ msgstr ""
 #: plugins/krarc/krarc.cpp:242
 #, fuzzy, kde-format
 #| msgid "Creating folders is not supported with %1 archives."
-msgid "Creating folders is not supported with %1 archives"
+msgid "Creating folders is not supported with %1 archives."
 msgstr "%1 arşivlerinde klasör oluşturma işlemi desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:278
@@ -9736,7 +9741,7 @@ msgstr "%1 oluşturuluyor…"
 #: plugins/krarc/krarc.cpp:320
 #, fuzzy, kde-format
 #| msgid "Writing to %1 archives is not supported."
-msgid "Writing to %1 archives is not supported"
+msgid "Writing to %1 archives is not supported."
 msgstr "%1 arşivlerine yazma işlemi desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:386
@@ -9747,7 +9752,7 @@ msgstr "%1 paketleniyor…"
 #: plugins/krarc/krarc.cpp:427
 #, fuzzy, kde-format
 #| msgid "Retrieving data from %1 archives is not supported."
-msgid "Retrieving data from %1 archives is not supported"
+msgid "Retrieving data from %1 archives is not supported."
 msgstr "%1 arşivlerinden veri alma işlemi desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:496 plugins/krarc/krarc.cpp:761
@@ -9765,13 +9770,13 @@ msgstr "“%1” dış programı ile ilişkili bir hata oluştu. Hata iletisi: �
 #: plugins/krarc/krarc.cpp:626
 #, fuzzy, kde-format
 #| msgid "Deleting files from %1 archives is not supported."
-msgid "Deleting files from %1 archives is not supported"
+msgid "Deleting files from %1 archives is not supported."
 msgstr "%1 arşivlerinden dosya silmek desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:670
 #, fuzzy, kde-format
 #| msgid "Accessing files is not supported with %1 archives."
-msgid "Accessing files is not supported with %1 archives"
+msgid "Accessing files is not supported with %1 archives."
 msgstr "%1 arşivleriyle dosyalara erişim desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:783
@@ -9782,7 +9787,7 @@ msgstr "Arşivden arşive kopyalama işlemi desteklenmiyor."
 #: plugins/krarc/krarc.cpp:829
 #, fuzzy, kde-format
 #| msgid "Listing folders is not supported for %1 archives."
-msgid "Listing folders is not supported for %1 archives"
+msgid "Listing folders is not supported for %1 archives."
 msgstr "%1 arşivleri için klasör listeleme özelliği desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:1759
@@ -9813,9 +9818,6 @@ msgstr "Dosyaya erişmek için parola gerekiyor."
 
 #~ msgid "A temporary file with the template \"%1\" could not be opened."
 #~ msgstr "“%1” şablonunu içeren bir geçici dosya açılamadı."
-
-#~ msgid "Hide unknown File System entries"
-#~ msgstr "Bilinmeyen dosya sistemi girdilerini gizle"
 
 #~ msgid "Could not launch the editor \"%1\""
 #~ msgstr "“%1” düzenleyicisi başlatılamadı."

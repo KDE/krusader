@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krusader\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:17+0000\n"
+"POT-Creation-Date: 2026-11-30 03:15+0000\n"
 "PO-Revision-Date: 2026-08-02 00:24+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -937,13 +937,13 @@ msgstr "Povolit speciální záložky"
 msgid "Jump back"
 msgstr "Přejít zpět"
 
-#: app/BookMan/krbookmarkhandler.cpp:848 app/GUI/mediabutton.cpp:327
+#: app/BookMan/krbookmarkhandler.cpp:848 app/GUI/mediabutton.cpp:331
 #: app/Panel/panelcontextmenu.cpp:103
 #, kde-format
 msgid "Open"
 msgstr "Otevřít"
 
-#: app/BookMan/krbookmarkhandler.cpp:850 app/GUI/mediabutton.cpp:329
+#: app/BookMan/krbookmarkhandler.cpp:850 app/GUI/mediabutton.cpp:333
 #, kde-format
 msgid "Open in a new tab"
 msgstr "Otevřít v nové kartě"
@@ -2423,7 +2423,7 @@ msgstr "Připraven."
 msgid "Open the available media list"
 msgstr "Otevřít seznam dostupných médií"
 
-#: app/GUI/mediabutton.cpp:143 app/GUI/mediabutton.cpp:597
+#: app/GUI/mediabutton.cpp:143 app/GUI/mediabutton.cpp:601
 #, kde-format
 msgctxt "%1 is the mount point of the remote share"
 msgid "Remote Share [%1]"
@@ -2491,31 +2491,31 @@ msgstr "Zvukové CD/DVD"
 msgid "Recordable CD/DVD-ROM"
 msgstr "Zapisovatelné CD/DVD"
 
-#: app/GUI/mediabutton.cpp:334 app/MountMan/kmountman.cpp:391
+#: app/GUI/mediabutton.cpp:338 app/MountMan/kmountman.cpp:391
 #: app/MountMan/kmountmangui.cpp:444 app/Panel/panelcontextmenu.cpp:248
 #: app/useraction_examples.xml:22
 #, kde-format
 msgid "Mount"
 msgstr "Připojit"
 
-#: app/GUI/mediabutton.cpp:337 app/MountMan/kmountman.cpp:391
+#: app/GUI/mediabutton.cpp:341 app/MountMan/kmountman.cpp:391
 #: app/MountMan/kmountmangui.cpp:449 app/Panel/panelcontextmenu.cpp:246
 #, kde-format
 msgid "Unmount"
 msgstr "Odpojit"
 
-#: app/GUI/mediabutton.cpp:341 app/MountMan/kmountmangui.cpp:456
+#: app/GUI/mediabutton.cpp:345 app/MountMan/kmountmangui.cpp:456
 #: app/Panel/panelcontextmenu.cpp:250
 #, kde-format
 msgid "Eject"
 msgstr "Vysunout"
 
-#: app/GUI/mediabutton.cpp:473
+#: app/GUI/mediabutton.cpp:477
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr "Nastala chyba při přístupu k '%1', systém odpověděl: %2"
 
-#: app/GUI/mediabutton.cpp:475
+#: app/GUI/mediabutton.cpp:479
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "Při práci s '%1' nastala chyba"
@@ -4668,40 +4668,46 @@ msgstr "Zobrazit typ souborového systému"
 msgid "Hide SquashFS entries"
 msgstr "Skrýt záznamy SquashFS"
 
-#: app/Konfigurator/kgpanel.cpp:845
+#: app/Konfigurator/kgpanel.cpp:839
+#, fuzzy, kde-format
+#| msgid "Show File System Type"
+msgid "Hide unknown File System entries"
+msgstr "Zobrazit typ souborového systému"
+
+#: app/Konfigurator/kgpanel.cpp:846
 #, kde-format
 msgid "Show Size:"
 msgstr "Zobrazit velikost:"
 
-#: app/Konfigurator/kgpanel.cpp:848
+#: app/Konfigurator/kgpanel.cpp:849
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "Always"
 msgstr "Vždy"
 
-#: app/Konfigurator/kgpanel.cpp:849
+#: app/Konfigurator/kgpanel.cpp:850
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "When Device has no Label"
 msgstr "Když zařízení nemá žádný popisek"
 
-#: app/Konfigurator/kgpanel.cpp:850
+#: app/Konfigurator/kgpanel.cpp:851
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "Never"
 msgstr "Nikdy"
 
-#: app/Konfigurator/kgpanel.cpp:882
+#: app/Konfigurator/kgpanel.cpp:883
 #, kde-format
 msgid "Hide following mountpoints:"
 msgstr "Skrýt následující přípojné body:"
 
-#: app/Konfigurator/kgpanel.cpp:911
+#: app/Konfigurator/kgpanel.cpp:912
 #, kde-format
 msgid "Add new hidden mount point"
 msgstr "Přidat nový skrytý přípojný bod"
 
-#: app/Konfigurator/kgpanel.cpp:911
+#: app/Konfigurator/kgpanel.cpp:912
 #, kde-format
 msgid "Mount point:"
 msgstr "Místo připojení:"
@@ -5592,7 +5598,7 @@ msgid "Statusbar will show basic information about file below mouse pointer."
 msgstr ""
 "Stavový panel zobrazí základní informace o souboru pod ukazatelem myši."
 
-#: app/krusader.cpp:297
+#: app/krusader.cpp:299
 #, kde-format
 msgid ""
 "<qt><b>Welcome to Krusader.</b><p>As this is your first run, your machine "
@@ -5604,7 +5610,7 @@ msgstr ""
 "aplikace. Poté se spustí Konfigurátor, ve kterém si můžete program Krusader "
 "přizpůsobit podle svých potřeb.</p></qt>"
 
-#: app/krusader.cpp:328
+#: app/krusader.cpp:330
 #, kde-format
 msgid "Bring Main Window to Top"
 msgstr "Přenést hlavní okno do popředí"
@@ -9744,8 +9750,9 @@ msgstr ""
 "Zápis můžete povolit v Konfigurátoru na stránce 'Archivy'."
 
 #: plugins/krarc/krarc.cpp:242
-#, kde-format
-msgid "Creating folders is not supported with %1 archives"
+#, fuzzy, kde-format
+#| msgid "Creating folders is not supported with %1 archives"
+msgid "Creating folders is not supported with %1 archives."
 msgstr "Vytváření složek v %1 archivech není podporováno"
 
 # msgid "Do you really want to move this item to the trash?"
@@ -9758,8 +9765,9 @@ msgid "Creating %1..."
 msgstr "Vytvářím %1 ..."
 
 #: plugins/krarc/krarc.cpp:320
-#, kde-format
-msgid "Writing to %1 archives is not supported"
+#, fuzzy, kde-format
+#| msgid "Writing to %1 archives is not supported"
+msgid "Writing to %1 archives is not supported."
 msgstr "Zápis do %1 archivů není podporován"
 
 #: plugins/krarc/krarc.cpp:386
@@ -9768,8 +9776,9 @@ msgid "Packing %1..."
 msgstr "Balím %1 ..."
 
 #: plugins/krarc/krarc.cpp:427
-#, kde-format
-msgid "Retrieving data from %1 archives is not supported"
+#, fuzzy, kde-format
+#| msgid "Retrieving data from %1 archives is not supported"
+msgid "Retrieving data from %1 archives is not supported."
 msgstr "Získávání dat z %1 archivů není podporováno"
 
 #: plugins/krarc/krarc.cpp:496 plugins/krarc/krarc.cpp:761
@@ -9786,13 +9795,15 @@ msgstr ""
 "Došlo k chybě související s externím programem '%1'. Chybová zpráva je: '%2'."
 
 #: plugins/krarc/krarc.cpp:626
-#, kde-format
-msgid "Deleting files from %1 archives is not supported"
+#, fuzzy, kde-format
+#| msgid "Deleting files from %1 archives is not supported"
+msgid "Deleting files from %1 archives is not supported."
 msgstr "Mazání souborů z %1 archivů není podporováno"
 
 #: plugins/krarc/krarc.cpp:670
-#, kde-format
-msgid "Accessing files is not supported with %1 archives"
+#, fuzzy, kde-format
+#| msgid "Accessing files is not supported with %1 archives"
+msgid "Accessing files is not supported with %1 archives."
 msgstr "Přístup k souborům v %1 archivech není podporován"
 
 #: plugins/krarc/krarc.cpp:783
@@ -9801,8 +9812,9 @@ msgid "Copying from archive to archive is not supported."
 msgstr "Kopírování z archivu do archivu není podporováno."
 
 #: plugins/krarc/krarc.cpp:829
-#, kde-format
-msgid "Listing folders is not supported for %1 archives"
+#, fuzzy, kde-format
+#| msgid "Listing folders is not supported for %1 archives"
+msgid "Listing folders is not supported for %1 archives."
 msgstr "Výpis složek v %1 archivech není podporován"
 
 #: plugins/krarc/krarc.cpp:1759

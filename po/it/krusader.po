@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: krusader\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 00:17+0000\n"
+"POT-Creation-Date: 2026-11-30 03:15+0000\n"
 "PO-Revision-Date: 2025-05-24 15:53+0200\n"
 "Last-Translator: Paolo Zamponi <feus73@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -942,13 +942,13 @@ msgstr "Abilita segnalibri speciali"
 msgid "Jump back"
 msgstr "Salta indietro"
 
-#: app/BookMan/krbookmarkhandler.cpp:848 app/GUI/mediabutton.cpp:327
+#: app/BookMan/krbookmarkhandler.cpp:848 app/GUI/mediabutton.cpp:331
 #: app/Panel/panelcontextmenu.cpp:103
 #, kde-format
 msgid "Open"
 msgstr "Apri"
 
-#: app/BookMan/krbookmarkhandler.cpp:850 app/GUI/mediabutton.cpp:329
+#: app/BookMan/krbookmarkhandler.cpp:850 app/GUI/mediabutton.cpp:333
 #, kde-format
 msgid "Open in a new tab"
 msgstr "Apri in una nuova scheda"
@@ -2430,7 +2430,7 @@ msgstr "Pronto."
 msgid "Open the available media list"
 msgstr "Apri l'elenco dei dispositivi disponibili"
 
-#: app/GUI/mediabutton.cpp:143 app/GUI/mediabutton.cpp:597
+#: app/GUI/mediabutton.cpp:143 app/GUI/mediabutton.cpp:601
 #, kde-format
 msgctxt "%1 is the mount point of the remote share"
 msgid "Remote Share [%1]"
@@ -2498,33 +2498,33 @@ msgstr "CD/DVD-ROM audio"
 msgid "Recordable CD/DVD-ROM"
 msgstr "CD/DVD-ROM registrabile"
 
-#: app/GUI/mediabutton.cpp:334 app/MountMan/kmountman.cpp:391
+#: app/GUI/mediabutton.cpp:338 app/MountMan/kmountman.cpp:391
 #: app/MountMan/kmountmangui.cpp:444 app/Panel/panelcontextmenu.cpp:248
 #: app/useraction_examples.xml:22
 #, kde-format
 msgid "Mount"
 msgstr "Monta"
 
-#: app/GUI/mediabutton.cpp:337 app/MountMan/kmountman.cpp:391
+#: app/GUI/mediabutton.cpp:341 app/MountMan/kmountman.cpp:391
 #: app/MountMan/kmountmangui.cpp:449 app/Panel/panelcontextmenu.cpp:246
 #, kde-format
 msgid "Unmount"
 msgstr "Smonta"
 
-#: app/GUI/mediabutton.cpp:341 app/MountMan/kmountmangui.cpp:456
+#: app/GUI/mediabutton.cpp:345 app/MountMan/kmountmangui.cpp:456
 #: app/Panel/panelcontextmenu.cpp:250
 #, kde-format
 msgid "Eject"
 msgstr "Espelli"
 
-#: app/GUI/mediabutton.cpp:473
+#: app/GUI/mediabutton.cpp:477
 #, kde-format
 msgid "An error occurred while accessing '%1', the system responded: %2"
 msgstr ""
 "Si è verificato un errore durante l'accesso a «%1», il sistema ha risposto: "
 "%2"
 
-#: app/GUI/mediabutton.cpp:475
+#: app/GUI/mediabutton.cpp:479
 #, kde-format
 msgid "An error occurred while accessing '%1'"
 msgstr "Si è verificato un errore durante l'accesso a «%1»"
@@ -4690,40 +4690,46 @@ msgstr "Mostra tipo di file system"
 msgid "Hide SquashFS entries"
 msgstr "Nascondi voci SquashFS"
 
-#: app/Konfigurator/kgpanel.cpp:845
+#: app/Konfigurator/kgpanel.cpp:839
+#, fuzzy, kde-format
+#| msgid "Show File System Type"
+msgid "Hide unknown File System entries"
+msgstr "Mostra tipo di file system"
+
+#: app/Konfigurator/kgpanel.cpp:846
 #, kde-format
 msgid "Show Size:"
 msgstr "Mostra dimensione:"
 
-#: app/Konfigurator/kgpanel.cpp:848
+#: app/Konfigurator/kgpanel.cpp:849
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "Always"
 msgstr "Sempre"
 
-#: app/Konfigurator/kgpanel.cpp:849
+#: app/Konfigurator/kgpanel.cpp:850
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "When Device has no Label"
 msgstr "Quando il dispositivo non ha etichetta"
 
-#: app/Konfigurator/kgpanel.cpp:850
+#: app/Konfigurator/kgpanel.cpp:851
 #, kde-format
 msgctxt "setting 'show size'"
 msgid "Never"
 msgstr "Mai"
 
-#: app/Konfigurator/kgpanel.cpp:882
+#: app/Konfigurator/kgpanel.cpp:883
 #, kde-format
 msgid "Hide following mountpoints:"
 msgstr "Nascondi i seguenti punti di montaggio:"
 
-#: app/Konfigurator/kgpanel.cpp:911
+#: app/Konfigurator/kgpanel.cpp:912
 #, kde-format
 msgid "Add new hidden mount point"
 msgstr "Aggiungi nuovo punto di montaggio nascosto"
 
-#: app/Konfigurator/kgpanel.cpp:911
+#: app/Konfigurator/kgpanel.cpp:912
 #, kde-format
 msgid "Mount point:"
 msgstr "Punto di montaggio:"
@@ -5621,7 +5627,7 @@ msgstr ""
 "La barra di stato mostrerà le informazioni basilari sul file sotto al "
 "puntatore del mouse."
 
-#: app/krusader.cpp:297
+#: app/krusader.cpp:299
 #, kde-format
 msgid ""
 "<qt><b>Welcome to Krusader.</b><p>As this is your first run, your machine "
@@ -5632,7 +5638,7 @@ msgstr ""
 "un controllo delle applicazioni esterne. Quindi sarà eseguito Konfigurator "
 "che personalizzerà Krusader in base alle tue necessità.</p></qt>"
 
-#: app/krusader.cpp:328
+#: app/krusader.cpp:330
 #, kde-format
 msgid "Bring Main Window to Top"
 msgstr "Porta la finestra principale in alto"
@@ -9774,8 +9780,9 @@ msgstr ""
 "Puoi abilitarlo nella pagina «Archivi» di Konfigurator."
 
 #: plugins/krarc/krarc.cpp:242
-#, kde-format
-msgid "Creating folders is not supported with %1 archives"
+#, fuzzy, kde-format
+#| msgid "Creating folders is not supported with %1 archives"
+msgid "Creating folders is not supported with %1 archives."
 msgstr "La creazione di cartelle all'interno degli archivi %1 non è supportata"
 
 #: plugins/krarc/krarc.cpp:278
@@ -9784,8 +9791,9 @@ msgid "Creating %1..."
 msgstr "Creazione di %1..."
 
 #: plugins/krarc/krarc.cpp:320
-#, kde-format
-msgid "Writing to %1 archives is not supported"
+#, fuzzy, kde-format
+#| msgid "Writing to %1 archives is not supported"
+msgid "Writing to %1 archives is not supported."
 msgstr "La scrittura negli archivi %1 non è supportata"
 
 #: plugins/krarc/krarc.cpp:386
@@ -9794,8 +9802,9 @@ msgid "Packing %1..."
 msgstr "Compressione di %1..."
 
 #: plugins/krarc/krarc.cpp:427
-#, kde-format
-msgid "Retrieving data from %1 archives is not supported"
+#, fuzzy, kde-format
+#| msgid "Retrieving data from %1 archives is not supported"
+msgid "Retrieving data from %1 archives is not supported."
 msgstr "Il recupero dei dati dagli archivi %1 non è supportato"
 
 #: plugins/krarc/krarc.cpp:496 plugins/krarc/krarc.cpp:761
@@ -9813,13 +9822,15 @@ msgstr ""
 "errore: «%2»."
 
 #: plugins/krarc/krarc.cpp:626
-#, kde-format
-msgid "Deleting files from %1 archives is not supported"
+#, fuzzy, kde-format
+#| msgid "Deleting files from %1 archives is not supported"
+msgid "Deleting files from %1 archives is not supported."
 msgstr "L'eliminazione dei file dagli archivi %1 non è supportata"
 
 #: plugins/krarc/krarc.cpp:670
-#, kde-format
-msgid "Accessing files is not supported with %1 archives"
+#, fuzzy, kde-format
+#| msgid "Accessing files is not supported with %1 archives"
+msgid "Accessing files is not supported with %1 archives."
 msgstr "L'accesso ai file negli archivi %1 non è supportato"
 
 #: plugins/krarc/krarc.cpp:783
@@ -9828,8 +9839,9 @@ msgid "Copying from archive to archive is not supported."
 msgstr "La copia da archivio ad archivio non è supportata"
 
 #: plugins/krarc/krarc.cpp:829
-#, kde-format
-msgid "Listing folders is not supported for %1 archives"
+#, fuzzy, kde-format
+#| msgid "Listing folders is not supported for %1 archives"
+msgid "Listing folders is not supported for %1 archives."
 msgstr "L'elencazione delle cartelle negli archivi %1 non è supportata"
 
 #: plugins/krarc/krarc.cpp:1759
