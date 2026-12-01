@@ -351,7 +351,7 @@ void KrViewer::edit(const QUrl &url, Mode mode, int new_window, QWidget *parent)
         new_window = group.readEntry("View In Separate Window", Defaults::viewInSeparateWindow);
 
     if (editor != "internal editor" && !editor.isEmpty()) {
-        QStringList cmdArgs = KShell::splitArgs(editor, KShell::TildeExpand);
+        const QStringList cmdArgs = KShell::splitArgs(editor, KShell::TildeExpand);
         if (cmdArgs.isEmpty()) {
             KMessageBox::error(krMainWindow, i18nc("Arg is a string containing the bad quoting.", "Bad quoting in editor command:\n%1", editor));
             return;
