@@ -308,14 +308,14 @@
   </itemizedlist>
   <para>
     <emphasis role="bold"
->Komut satırı sözdizimi</emphasis>
+>Komut satırı söz dizimi</emphasis>
   </para>
   <para
 >Temel olarak, komut satırına yazdığınız her şey yürütülür (eğer <quote
 >ls -l</quote
 > yazarsanız <quote
 >ls -l</quote
-> yürütülür). &krusader;’dan bir karakter dizisi alma olanağınız vardır; panelin var olan durumunu temsil eder. Bu, yer tutucular kullanılarak yapılır. Yer tutucu, yüzde işaretiyle (“%”) başlar ve ardından bir panel göstergesi gelir (aktif için “a”, diğeri için “o”, sol panel için “l” ve sağ panel için “r”. Yer tutucunun çalışmak için bir panele gereksinimi yoksa bunu bir alt çizgiyle (“_”) belirtmeniz gerekir. Daha sonra bazı parametreleri tırnak içine alabilen yer tutucunun adı gelir (aşağıdaki listeye bakın). Son olarak yine yüzde işareti gelir.</para>
+> yürütülür). &krusader;’dan bir dizge alma olanağınız vardır; panelin var olan durumunu temsil eder. Bu, yer tutucular kullanılarak yapılır. Yer tutucu, yüzde işaretiyle (“%”) başlar ve ardından bir panel göstergesi gelir (aktif için “a”, diğeri için “o”, sol panel için “l” ve sağ panel için “r”. Yer tutucunun çalışmak için bir panele gereksinimi yoksa bunu bir alt çizgiyle (“_”) belirtmeniz gerekir. Daha sonra bazı parametreleri tırnak içine alabilen yer tutucunun adı gelir (aşağıdaki listeye bakın). Son olarak yine yüzde işareti gelir.</para>
   <para
 >Bu kulağa çok karmaşık geliyor, o yüzden bir örnek yapalım: “%aList("Selected")%”, etkin paneldeki seçili tüm ögelerin listesiyle değiştirilir. Yani “xmms --enqueue %aList("All", " ", "", "*.mp3")%” gibi bir komut, geçerli paneldeki tüm .mp3’lerin tek bir boşlukla ayrılmış bir listesiyle xmms’yi çalıştıracaktır.</para>
   <para
@@ -594,7 +594,7 @@
       <orderedlist>
         <listitem>
           <para
->Parametre (isteğe bağlı): İptal sorusu için bir dizi</para>
+>Parametre (isteğe bağlı): İptal sorusu için bir dizge</para>
         </listitem>
       </orderedlist>
     </listitem>
