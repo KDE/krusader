@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: extragear-utils-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 03:15+0000\n"
-"PO-Revision-Date: 2026-11-23 18:15+0300\n"
+"PO-Revision-Date: 2026-12-05 21:48+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -281,7 +281,7 @@ msgstr ""
 "b> ile birden çok komutun karmaşık dizilimi de olabilir.</p><p>Örnekler:</"
 "p><ul><li><code>eject /mnt/cdrom</code></li><li><code>amarok --append "
 "%aList(\"Selected\")%</code></li></ul>\n"
-"<p>Sözdizim hakkında daha fazlasını öğrenmek için el kitabını "
+"<p>Söz dizimi hakkında daha fazlasını öğrenmek için el kitabını "
 "okuyabilirsiniz.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, LabelCommandline)
@@ -333,7 +333,7 @@ msgstr ""
 "b> ile birçok komutun karmaşık dizilimi olabilir.<p>\n"
 "Örnekler:<ul><li><code>eject /mnt/cdrom</code></li><li><code>amarok --append "
 "%aList(\"Selected\")%</code></li></ul>\n"
-"Sözdizim hakkında daha fazlasını öğrenmek için el kitabını okuyabilirsiniz."
+"Söz dizimi hakkında daha fazlasını öğrenmek için el kitabını okuyabilirsiniz."
 
 #. i18n: ectx: property (text), widget (QLabel, LabelCategory)
 #: app/ActionMan/actionproperty.ui:278
@@ -6062,7 +6062,7 @@ msgstr "Seçiliyi panoya kopyala"
 #: app/Locate/locate.cpp:541 app/Locate/locate.cpp:560
 #, kde-format
 msgid "Search string not found."
-msgstr "Aranan dizi bulunamadı."
+msgstr "Aranan dizge bulunamadı."
 
 #: app/Locate/locate.cpp:626
 #, kde-format
@@ -7041,12 +7041,12 @@ msgstr "Arama kipini değiştir"
 #: app/Panel/krsearchbar.cpp:51
 #, kde-format
 msgid "Enter or select search string"
-msgstr "Arama karakter dizisi girin ya da seçin"
+msgstr "Arama dizgesi girin ya da seçin"
 
 #: app/Panel/krsearchbar.cpp:62
 #, kde-format
 msgid "Save the current search string"
-msgstr "Geçerli arama dizisini kaydet"
+msgstr "Geçerli arama dizgesini kaydet"
 
 #: app/Panel/krsearchbar.cpp:68
 #, kde-format
@@ -9728,8 +9728,7 @@ msgstr ""
 "Yapılandırıcı içinde “Arşivler” ile açabilirsiniz."
 
 #: plugins/krarc/krarc.cpp:242
-#, fuzzy, kde-format
-#| msgid "Creating folders is not supported with %1 archives."
+#, kde-format
 msgid "Creating folders is not supported with %1 archives."
 msgstr "%1 arşivlerinde klasör oluşturma işlemi desteklenmiyor."
 
@@ -9739,8 +9738,7 @@ msgid "Creating %1..."
 msgstr "%1 oluşturuluyor…"
 
 #: plugins/krarc/krarc.cpp:320
-#, fuzzy, kde-format
-#| msgid "Writing to %1 archives is not supported."
+#, kde-format
 msgid "Writing to %1 archives is not supported."
 msgstr "%1 arşivlerine yazma işlemi desteklenmiyor."
 
@@ -9750,8 +9748,7 @@ msgid "Packing %1..."
 msgstr "%1 paketleniyor…"
 
 #: plugins/krarc/krarc.cpp:427
-#, fuzzy, kde-format
-#| msgid "Retrieving data from %1 archives is not supported."
+#, kde-format
 msgid "Retrieving data from %1 archives is not supported."
 msgstr "%1 arşivlerinden veri alma işlemi desteklenmiyor."
 
@@ -9768,14 +9765,12 @@ msgid ""
 msgstr "“%1” dış programı ile ilişkili bir hata oluştu. Hata iletisi: “%2”."
 
 #: plugins/krarc/krarc.cpp:626
-#, fuzzy, kde-format
-#| msgid "Deleting files from %1 archives is not supported."
+#, kde-format
 msgid "Deleting files from %1 archives is not supported."
 msgstr "%1 arşivlerinden dosya silmek desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:670
-#, fuzzy, kde-format
-#| msgid "Accessing files is not supported with %1 archives."
+#, kde-format
 msgid "Accessing files is not supported with %1 archives."
 msgstr "%1 arşivleriyle dosyalara erişim desteklenmiyor."
 
@@ -9785,8 +9780,7 @@ msgid "Copying from archive to archive is not supported."
 msgstr "Arşivden arşive kopyalama işlemi desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:829
-#, fuzzy, kde-format
-#| msgid "Listing folders is not supported for %1 archives."
+#, kde-format
 msgid "Listing folders is not supported for %1 archives."
 msgstr "%1 arşivleri için klasör listeleme özelliği desteklenmiyor."
 
