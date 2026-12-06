@@ -286,6 +286,7 @@ bool compareTime(time_t time1, time_t time2, SortProps *sp, SortProps *sp2)
 
 bool itemGreaterThan(SortProps *sp, SortProps *sp2)
 {
+    // `!itemLessThat(sp, sp2)` is needed: [The simpler `return itemLessThan(sp2, sp);` does not work. With "always sort dirs by name" in descending mode, `itemLessThan()` XORs the name comparison with true. So `itemLessThan(sp2, sp)` becomes "less or equal" for folders, which breaks the folder ordering»](https://invent.kde.org/utilities/krusader/-/merge_requests/219#note_1694456)
     return !itemLessThan(sp, sp2) && itemLessThan(sp2, sp);
 }
 
