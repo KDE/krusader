@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: extragear-utils-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 03:15+0000\n"
-"PO-Revision-Date: 2026-12-07 17:46+0300\n"
+"PO-Revision-Date: 2026-12-13 16:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -2892,16 +2892,12 @@ msgstr ""
 "usr/bin)."
 
 #: app/Konfigurator/kgcolors.cpp:60
-#, fuzzy, kde-format
-#| msgid "Use KDE Plasma's default colors"
+#, kde-format
 msgid "Use the default KDE colors"
 msgstr "Varsayılan KDE Plasma renklerini kullan"
 
 #: app/Konfigurator/kgcolors.cpp:63
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>Use KDE Plasma's global color configuration.</p><p><i>KDE Plasma "
-#| "System Settings -> Appearance & Style -> Colors & Themes -> Colors</i></p>"
+#, kde-format
 msgid ""
 "<p>Use KDE's global color configuration.</p><p><i>KDE System Settings -> "
 "Application Appearance  -> Colors</i></p>"
@@ -2915,12 +2911,7 @@ msgid "Use alternate background color"
 msgstr "Başka bir arka plan rengi kullan"
 
 #: app/Konfigurator/kgcolors.cpp:69
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>The <b>background color</b> and the <b>alternate background</b> color "
-#| "alternates line by line.</p><p>When you don't use <i>KDE Plasma's default "
-#| "colors</i>, you can configure the alternate colors in the <i>colors</i> "
-#| "box.</p>"
+#, kde-format
 msgid ""
 "<p>The <b>background color</b> and the <b>alternate background</b> color "
 "alternates line by line.</p><p>When you don't use the <i>KDE default colors</"
@@ -2936,11 +2927,7 @@ msgid "Show current item even if not focused"
 msgstr "Odaklı değilse bile geçerli ögeyi göster"
 
 #: app/Konfigurator/kgcolors.cpp:76
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>Shows the last cursor position in the non active list panel.</"
-#| "p><p>This option is only available when you don't use <i>KDE Plasma's "
-#| "default colors</i>.</p>"
+#, kde-format
 msgid ""
 "<p>Shows the last cursor position in the non active list panel.</p><p>This "
 "option is only available when you don't use the <i>KDE default colors</i>.</"
@@ -7449,17 +7436,14 @@ msgid "Delete file, folder, etc."
 msgstr "Dosya, klasör vb. sil"
 
 #: app/Panel/listpanelactions.cpp:134
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt><p>Edit file.</p><p>The editor can be defined in Konfigurator, "
-#| "default is <b>internal editor</b>.</p></qt>"
+#, kde-format
 msgid ""
 "<qt><p>Open terminal in current folder.</p><p>The terminal can be defined in "
 "Konfigurator, default is <b>konsole</b>.</p></qt>"
 msgstr ""
-"<qt><p>Dosyayı düzenle.</p><p>Düzenleyici, Yapılandırıcı içinde "
-"tanımlanabilir, varsayılan olarak <b>içsel düzenleyici</b> kullanılır.</p></"
-"qt>"
+"<qt><p>Uçbirimi, geçerli klasöre ayarlı olarak açın.</p><p>Uçbirim, "
+"Yapılandırıcı’dan tanımlanabilir; varsayılan olarak <b>konsole</b> "
+"kullanılır.</p></qt>"
 
 #: app/Panel/panelcontextmenu.cpp:101
 #, kde-format
@@ -7725,10 +7709,9 @@ msgstr[1] ""
 "dokunulmayacaktır)?"
 
 #: app/Panel/panelfunc.cpp:950
-#, fuzzy, kde-format
-#| msgid "<qt>Could not start <b>%1</b>.</qt>"
+#, kde-format
 msgid "Could not start %1"
-msgstr "<qt><b>%1</b> başlatılamadı.</qt>"
+msgstr "%1 başlatılamadı"
 
 #: app/Panel/panelfunc.cpp:962
 #, kde-format
@@ -9785,16 +9768,13 @@ msgid "Listing folders is not supported for %1 archives."
 msgstr "%1 arşivleri için klasör listeleme özelliği desteklenmiyor."
 
 #: plugins/krarc/krarc.cpp:1759
-#, fuzzy, kde-format
-#| msgid ""
-#| "\"%1\".\n"
-#| "Make sure that the \"%2\" binary is installed properly on your system"
+#, kde-format
 msgid ""
 "\n"
 "Make sure that the %1 binary is installed properly on your system."
 msgstr ""
-"“%1”\n"
-"“%2” ikilisinin sisteminizde düzgünce kurulu olduğundan emin olun."
+"\n"
+"“%1” ikilisinin sisteminizde düzgünce kurulu olduğundan emin olun."
 
 #: plugins/krarc/krarc.cpp:1841 plugins/krarc/krarc.cpp:1867
 #, kde-format
