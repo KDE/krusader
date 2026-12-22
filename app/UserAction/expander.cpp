@@ -238,7 +238,7 @@ SIMPLE_PLACEHOLDER_CLASS(exp_View)
 QString bashquote(QString s)
 {
     /*
-    // we _can_not_ use this function because it _encloses_ the sting in single-quotes!
+    // we _can_not_ use this function because it _encloses_ the string in single-quotes!
     // In this case quotes strings could not be concatenated anymore
     return KrServices::quote(s);
     */

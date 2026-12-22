@@ -329,7 +329,7 @@ KrSearchDialog::KrSearchDialog(const QString &profile, QWidget *parent)
         // the path in the active panel should be the default search location
         generalFilter->searchIn->lineEdit()->setText(ACTIVE_PANEL->virtualPath().toDisplayString(QUrl::PreferLocalFile));
     } else
-        profileManager->loadProfile(profile); // important: call this _after_ you've connected profileManager ot the loadFromProfile!!
+        profileManager->loadProfile(profile); // important: call this _after_ you've connected profileManager to the loadFromProfile!!
 }
 
 KrSearchDialog::~KrSearchDialog()

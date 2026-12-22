@@ -44,9 +44,9 @@ public:
     QVariant data(const QModelIndex &index, int role) const override;
     bool setData(const QModelIndex &index, const QVariant &value, int role = Qt::EditRole) override;
     QVariant headerData(int section, Qt::Orientation orientation, int role = Qt::DisplayRole) const override;
-    void setExtensionEnabled(bool exten)
+    void setExtensionEnabled(bool enabled)
     {
-        _extensionEnabled = exten;
+        _extensionEnabled = enabled;
     }
     const KrViewProperties *properties() const;
     void sort()

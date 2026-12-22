@@ -502,20 +502,19 @@ int ParseRR(struct iso_directory_record *idr, rr_entry *rrentry)
  */
 int ProcessDir(readfunc *read, int extent, int size, dircallback *callback, void *udata)
 {
-
-    int pos = 0, ret = 0, siz;
+    int pos = 0, ret = 0, bufSize;
     char *buf;
     struct iso_directory_record *idr;
 
     if (size & 2047) {
-        siz = ((size >> 11) + 1) << 11;
+        bufSize = ((size >> 11) + 1) << 11;
     } else {
-        siz = size;
+        bufSize = size;
     }
 
-    buf = (char*) malloc(siz);
+    buf = (char *)malloc(bufSize);
     if (!buf) return -ENOMEM;
-    if (read(buf, extent, siz >> 11, udata) != siz >> 11) {
+    if (read(buf, extent, bufSize >> 11, udata) != bufSize >> 11) {
         free(buf);
         return -EIO;
     }

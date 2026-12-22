@@ -654,7 +654,7 @@ void KrSlots::execTypeSetup()
     for (int i = 0; KrActions::execTypeArray[i] != nullptr; i++)
         if ((*KrActions::execTypeArray[i])->isChecked()) {
             if (*KrActions::execTypeArray[i] == KrActions::actExecTerminalEmbedded) {
-                // if commands are to be executed in the TE, it must be loaded
+                // if commands are to be executed in the terminal emulator, it must be loaded
                 MAIN_VIEW->terminalDock()->initialise();
             }
             KConfigGroup grp(krConfig, "Private");

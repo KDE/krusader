@@ -991,7 +991,7 @@ void ListPanel::keyPressEvent(QKeyEvent *e)
             else
                 MAIN_VIEW->focusTerminalEmulator();
             return;
-        } else if (e->modifiers() == (Qt::ControlModifier | Qt::ShiftModifier)) { // give the keyboard focus to TE
+        } else if (e->modifiers() == (Qt::ControlModifier | Qt::ShiftModifier)) { // give the keyboard focus to the terminal emulator
             MAIN_VIEW->focusTerminalEmulator();
         } else
             e->ignore();
@@ -1130,7 +1130,7 @@ void ListPanel::inlineRefreshListResult(KJob *)
     if (inlineRefreshJob)
         disconnect(inlineRefreshJob, nullptr, this, nullptr);
     inlineRefreshJob = nullptr;
-    // reenable everything
+    // re-enable everything
     status->setEnabled(true);
     urlNavigator->setEnabled(true);
     cdRootButton->setEnabled(true);

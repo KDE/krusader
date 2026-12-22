@@ -271,7 +271,7 @@ void TerminalDock::hideEvent(QHideEvent * /*e*/)
     //         then QSplitter resizes it to the desired size.
     //         this minimum resize scrolls up the content of the konsole widget
     // SOLUTION:
-    //         we hide the console widget while the resize ceremony happens, then reenable it
+    //         we hide the console widget while the resize ceremony happens, then re-enable it
     if (konsole_part && konsole_part->widget())
         konsole_part->widget()->hide(); // hide the widget to prevent from resize
 }
@@ -279,7 +279,7 @@ void TerminalDock::hideEvent(QHideEvent * /*e*/)
 void TerminalDock::showEvent(QShowEvent * /*e*/)
 {
     if (konsole_part && konsole_part->widget()) {
-        // BUGFIX: TE scrolling bug (see upper)
+        // BUGFIX: terminal emulator scrolling bug (see upper)
         //         show the Konsole part delayed
         QTimer::singleShot(0, konsole_part->widget(), &QWidget::show);
     }
