@@ -63,7 +63,7 @@
     FIXED: [ 383668 ] Krusader blocks ejecting of removable drive by self 'krusader' process if drive is opened in its tab
     FIXED: [ 388678 ] Newly added or changed actions are missing in menu
     FIXED: [ 391946 ] Default mode in 'Find in folder' is not preserved
-    FIXED: [ 391996 ] krusader config, after setted filelist icon size, user must switch viewmode (Brief/Detail) then krusader does.
+    FIXED: [ 391996 ] krusader config, after setting filelist icon size, user must switch viewmode (Brief/Detail) then krusader does.
     FIXED: [ 392750 ] After trying to rename the file that's being updated, rename function stops working on any file on this tab
     FIXED: [ 394896 ] Files fed to listbox (and all other files in virt://) cannot be deleted
     FIXED: [ 394938 ] Can't run .desktop files
@@ -96,7 +96,7 @@
     FIXED: [ 419547 ] Krusader shows negative percent values while searching the text with the excepted folder
     FIXED: [ 423434 ] UserAction icon is lost
     FIXED: [ 423877 ] cbr files are not opened with a cbr reader (Okular, for example)
-    FIXED: [ 425528 ] Crash when synching folders
+    FIXED: [ 425528 ] Crash when syncing folders
     FIXED: [ 425846 ] Too long delays are noticed when entering big 7z files
     FIXED: [ 433294 ] Gibberish error when extracting large file from zip archive
     FIXED: [ 435557 ] Wrong dates (2106-02-07) and times after entering rar archives
@@ -235,7 +235,7 @@
     CHANGED: Do not configure kdesu path and remove kdesudo support again
     CHANGED: Panel: Do not select .. in a filtered view if there are other entries
     CHANGED: Duplicate tab settings when duplicating tabs
-    CHANGED: Some fixes and simpifying startup settings.
+    CHANGED: Some fixes and simplifying startup settings.
 
 
 2.5.0 "Clear Skies"
@@ -557,8 +557,8 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
   CHANGED: mountman gui: change mount check interval from 3000 to 500 ms
   CHANGED: mountman gui: current selection persists refresh of mountlist,
            mountlist is focused after refresh
-  CHANGED: dont't execute a process if the correct working dir cannot be set
-  CHANGED: dont't retrieve working dir of the cmdline from the label which might
+  CHANGED: don't execute a process if the correct working dir cannot be set
+  CHANGED: don't retrieve working dir of the cmdline from the label which might
            get truncated - store it in a string instead
 
     FIXED: brief view: clicking on the space below a column selects the first
@@ -616,7 +616,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
 
     ADDED: [ 2466695 ] Archive dialog now remembers Compression level
 
-    FIXED: [ 2671702 ] wrong file size for files with currupt encoding 
+    FIXED: [ 2671702 ] wrong file size for files with corrupt encoding
     FIXED: sync-browse fails if the name contains spaces
     FIXED: Compile error with Qt-4.5 (patch by Marc Schiffbauer)
     FIXED: tab change at dragging doesn't work
@@ -744,7 +744,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
 
     ADDED: [ 1962519 ] searching by regexp
     ADDED: [ 1172426 ] loading user defined folder icons (can be turned off)
-    ADDED: Posibility to remove default useractions
+    ADDED: Possibility to remove default useractions
     ADDED: Thunderbird can be used as the default e-mail sender
     ADDED: Sending more than one file in e-mail is possible
     ADDED: Submenus for categories in UserAction menu and context menu
@@ -828,7 +828,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     ADDED: Alpa-yellow color scheme (thanks Aldo Palmeri [alpa])
     ADDED: Bash color scheme (thanks Alejandro Hamann)
     ADDED: Improved midnight commander color scheme (thanks Alejandro Hamann)
-    ADDED: Pleasent total commander color scheme
+    ADDED: Pleasant total commander color scheme
     ADDED: DOS Navigator color scheme (thanks to Vovan [Koqep])
 
     FIXED: Useractions, after pwd command current workdir was not changed
@@ -1352,8 +1352,8 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
 ======================
     ADDED: useraction: new placeholder: %_ListFile()%
     ADDED: total commander color scheme
-    ADDED: Custom Selection Mode. dirk: a dream comming true? ;-)
-    ADDED: synchronizer, exclude directories from the comparation
+    ADDED: Custom Selection Mode. dirk: a dream coming true? ;-)
+    ADDED: synchronizer, exclude directories from the comparison
     ADDED: some nice sample useractions
     ADDED: PopularUrls was rewritten for a nice-like algorithm
     ADDED: Useractions in the menubar (need an update of krusaderui.rc)
@@ -1369,7 +1369,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     ADDED: new toolbar for actions. use view->show actions toolbar. you'll need
            to remove ~/.kde/share/apps/krusaderui.rc to see it
     ADDED: refresh-in-the-background for remote urls and for archives
-    ADDED: changing the coloumns by right clicking on the panel's header
+    ADDED: changing the columns by right clicking on the panel's header
     ADDED: color scheme export/import
     ADDED: an other .desktop-file with the red icon that starts krusader as root
     ADDED: useraction: now every placeholder can cancel the execution.
@@ -1387,7 +1387,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
            directly
     ADDED: import/export of keyboard shortcuts
     ADDED: mouse selection modes are back! thanks to heiner for doing the work
-    ADDED: virtual VFS (try virt:/somthing/)
+    ADDED: virtual VFS (try virt:/something/)
 
      ARCH: KChooseDir was rewritten. plz have a look at the code/email
      ARCH: move listpanel from qstring to kurl. plz read email before
@@ -1407,7 +1407,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     FIXED: [ 1120827 ] dir copy / move with F5 / F6 doesn't work
     FIXED: [ 1064578 ] remote URL-s are saved in panel profiles
     FIXED: Creatring dir-trees on the fly (mkdir /foo/bar/test) is working again
-    FIXED: Syncbrowse is working again and is deactivated automaticly if no
+    FIXED: Syncbrowse is working again and is deactivated automatically if no
            longer possible
     FIXED: [ 1107141 ] view throws error at editing new files on remote fs
     FIXED: [ 1110507 ] cannot open rpm package if path contains space
@@ -1429,7 +1429,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     FIXED: [ 1101237 ] the reload shortcut is always set to Ctrl+R at startup
     FIXED: rename extension bug in kde 3.3
     FIXED: crash on startup due to restoring of last size and position
-    FIXED: couldn't sort case sensative on some systems (see KDE bug #40131)
+    FIXED: couldn't sort case sensitive on some systems (see KDE bug #40131)
     FIXED: resizing of the main window produces strange effects
     FIXED: double dragging in Krusader and Konqueror selection modes
     FIXED: right click menu and user action ID turmoil
@@ -1552,7 +1552,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     ADDED: synchronizer: ability to give more files in the file filter
            (ex. '*.cpp *.h')
     ADDED: Two single click rename (Total Commander rename)
-    ADDED: The 3rd hand of krusader. click the litle arrow below the panel's
+    ADDED: The 3rd hand of krusader. click the little arrow below the panel's
            scrollbar to see..
     ADDED: showing suid, sgid and sticky bits in the permissions column
     ADDED: New useraction-system (partly based on Shies usermenu-prototype)
@@ -1574,7 +1574,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     FIXED: performance increasing: faster sorting, directory leaving
     FIXED: compare content error at remote urls (problem with sleep 2)
     FIXED: totals bar didn't update when an incremental refresh happened
-    FIXED: locate doesn't report the errors occured during the search
+    FIXED: locate doesn't report the errors occurred during the search
     FIXED: the viewer size is forgotten in maximized mode (KDE hack)
     FIXED: internationalization bugs, illegal usage of QString::latin1()
     FIXED: krarc, ignores the packer dependencies
@@ -1725,7 +1725,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
            errors, IO wait)
     FIXED: krusaderui.rc bug, new menuitems does not appear after a krusader
            update
-    FIXED: sort by EXT did not obey the 'case sensative sort' flag
+    FIXED: sort by EXT did not obey the 'case sensitive sort' flag
     FIXED: 2 items on the view menu had the same shortcuts
     FIXED: increased speed of search, by emitting lesssignals (thanks to Lars)
     FIXED: statusbar updated only on mouse clicks, not on keyboard
@@ -1748,7 +1748,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     FIXED: KrSearch permissions panel placing bug
     FIXED: ftp port limit changed from 999 to 65535
 
-  REMOVED: arc_vfs support completly replaced with KIO:Slave technolegy.
+  REMOVED: arc_vfs support completely replaced with KIO:Slave technolegy.
 
   UPDATED: new package description - Thanks to Jonas B�r
   UPDATED: Krusader Handbook (read ./doc/ChangeLog for more info)
@@ -1771,7 +1771,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     FIXED: mountman FreeBSD bug (/etc/mtab does not exist in FreeBSD)
     FIXED: All files / Custom files. Executable was removed.
     FIXED: when selecting something from the combobox in "mark files" dialog,
-           combo doesn't close immediatly
+           combo doesn't close immediately
     FIXED: mark files dialog added the same selection more than once
     FIXED: disabled panel-types in konfigurator
     FIXED: font size problems with the Select dialog, and New Net Connection
@@ -1813,7 +1813,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     ADDED: SHIFT-F3 view dialog.
     ADDED: The internal viewer follow links on HTML pages.
     ADDED: panel swapping by Ctrl+U
-    ADDED: command line improvments: ctrl+/ opens history list, up&down keys
+    ADDED: command line improvements: ctrl+/ opens history list, up&down keys
            work again, and general usability
     ADDED: krusader can now be started from commandline with new options:
            try: krusader --left=/mnt/cdrom --right=ftp://downloads@myserver.net!
@@ -1898,7 +1898,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
     FIXED: Wrong focus after renaming
     FIXED: Error using KRename with filenames containing spaces (thanks to
            Tobias Vogele)
-    FIXED: FreeBSD compatability in KrARC (thanks to Heiner Eichmann)
+    FIXED: FreeBSD compatibility in KrARC (thanks to Heiner Eichmann)
     FIXED: a crash in the dirUp() function.
     FIXED: when opening bookmarks using keyboard, active panel didn't change
            properly
@@ -1981,7 +1981,7 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
 ======================
     ADDED: some GUI touch-ups: make buttons smaller, and bars leaner. all in
            all, the thing should look better.
-    ADDED: FreeBSD compatability issues - patchs by Heiner, thanks man!
+    ADDED: FreeBSD compatibility issues - patches by Heiner, thanks man!
     ADDED: move to next-gen view (at last)
 
     FIXED: popup-menu poping out of place.
@@ -2060,8 +2060,8 @@ NOTE: the default bug tracker is now bugs.kde.org (was sf.net)
            krusader2.png!
 
     FIXED: errors compiling on kde 2.1 - convertSizeFromKB
-    FIXED: compatability issue with installing to debian
-    FIXED: compatability issue with Solaris
+    FIXED: compatibility issue with installing on Debian
+    FIXED: compatibility issue with Solaris
     FIXED: keyboard settings are not saved.
     FIXED: a small bug causing 'rrr' to show instead of 'rwx'.
 
