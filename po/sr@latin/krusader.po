@@ -2,14 +2,15 @@
 # Copyright (C) 2000-2003, Shie Erlich, Rafi Yanai; 2004-2009, Krusader Krew
 # This file is distributed under the same license as the Krusader package
 # Sasa Tomic <sasa.tomic.forwarded@gmail.com>, 2006, 2007.
-# Chusslove Illich <caslav.ilic@gmx.net>, 2010, 2012, 2013, 2014, 2015, 2016, 2017.
+# Chusslove Illich <caslav.ilic@gmx.net>, 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: krusader\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 03:15+0000\n"
-"PO-Revision-Date: 2017-09-29 16:44+0200\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
 "MIME-Version: 1.0\n"
@@ -21,17 +22,17 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 "X-Environment: kde, krusader\n"
-"X-Associated-UI-Catalogs: plasma-desktop.desktop systemsettings.desktop\n"
+"X-Associated-UI-Catalogs: systemsettings._desktop_ plasma-workspace._json_\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Saša Tomić,Časlav Ilić"
+msgstr "Saša Tomić,Časlav Ilić,Nemanja Hiršl"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "stomic@gmx.net,caslav.ilic@gmx.net"
+msgstr "stomic@gmx.net,caslav.ilic@gmx.net,nemhirsl@gmail.com"
 
 #: app/ActionMan/actionman.cpp:26
 #, kde-format
@@ -646,14 +647,8 @@ msgid "Title"
 msgstr "Tekst"
 
 #: app/ActionMan/useractionpage.cpp:38
-#, fuzzy
-#| msgid ""
-#| "*.xml|XML files\n"
-#| "*|All files"
 msgid "XML files (*.xml);;All files (*)"
-msgstr ""
-"*.xml|XML fajlovi\n"
-"*|svi fajlovi"
+msgstr "XML fajlovi (*.xml);;Svi fajlovi (*)"
 
 #: app/ActionMan/useractionpage.cpp:55
 #, kde-format
@@ -916,10 +911,9 @@ msgid "BookMan II"
 msgstr "Menadžer markera II"
 
 #: app/BookMan/krbookmarkhandler.cpp:80
-#, fuzzy, kde-format
-#| msgid "Stop search"
+#, kde-format
 msgid "Type to search..."
-msgstr "Zaustavi traženje"
+msgstr "Kucajte za pretragu..."
 
 #: app/BookMan/krbookmarkhandler.cpp:225 app/BookMan/krbookmarkhandler.cpp:331
 #: app/Konfigurator/kgcolors.cpp:673 app/Konfigurator/kgcolors.cpp:697
@@ -1034,8 +1028,7 @@ msgid "Create Checksums"
 msgstr "Stvaranje kontrolnih suma"
 
 #: app/Dialogs/checksumdlg.cpp:254
-#, fuzzy, kde-format
-#| msgid "About to calculate checksum for the following files or directories:"
+#, kde-format
 msgid "About to calculate checksum for the following files or folders:"
 msgstr "Računaće se kontrolna suma za sledeće fajlove ili fascikle:"
 
@@ -1474,10 +1467,9 @@ msgid "Files:"
 msgstr "Fajlovi:"
 
 #: app/DiskUsage/diskusage.cpp:107
-#, fuzzy, kde-format
-#| msgid "Folders"
+#, kde-format
 msgid "Folders:"
-msgstr "Fascikle"
+msgstr "Fascikle:"
 
 #: app/DiskUsage/diskusage.cpp:112
 #, kde-format
@@ -1936,18 +1928,16 @@ msgid "Custom"
 msgstr "posebno"
 
 #: app/FileSystem/krquery.cpp:566
-#, fuzzy, kde-format
-#| msgctxt "%1=filename, %2=percentage"
-#| msgid "Searching content of '%1' (%2%)"
+#, kde-format
 msgctxt "%1=filename, %2=percentage"
 msgid "Searching content of '%1' (%2)"
-msgstr "Tražim kroz sadržaj „%1“ (%2%)"
+msgstr "Tražim kroz sadržaj „%1“ (%2)"
 
 #: app/FileSystem/krquery.cpp:571
 #, kde-format
 msgctxt "%1=percentage"
 msgid "%1%"
-msgstr ""
+msgstr "%1%"
 
 #: app/FileSystem/virtualfilesystem.cpp:56
 #, kde-format
@@ -2183,8 +2173,8 @@ msgid ""
 "The date on top is later than the date on the bottom. Please re-enter the "
 "dates, so that the top date will be earlier than the bottom date."
 msgstr ""
-"Datum na vrhu je posle od datuma na dnu. Ponovo unesite datume tako da datum "
-"na vrhu bude pre datuma na dnu."
+"Datum na vrhu je posle datuma na dnu. Ponovo unesite datume tako da datum na "
+"vrhu bude pre datuma na dnu."
 
 #: app/Filter/filterdialog.cpp:23
 #, kde-format
@@ -2402,22 +2392,20 @@ msgstr "Pretraga u &arhivama"
 msgid "Follow &links"
 msgstr "Prati &veze"
 
-# >> @title:window
 #: app/Filter/generalfilter.cpp:473
-#, fuzzy, kde-format
-#| msgid "Edit File Name"
+#, kde-format
 msgid "Exclude Folder Names"
-msgstr "Uređivanje imena fajla"
+msgstr "Isključi imena fascikli"
 
 #: app/Filter/generalfilter.cpp:474
 #, kde-format
 msgid "Filters out specified folder names from the results."
-msgstr ""
+msgstr "Izostavlja zadata imena fascikli iz rezultata."
 
 #: app/Filter/generalfilter.cpp:489
 #, kde-format
 msgid "Enter space-separated folder names"
-msgstr ""
+msgstr "Imena fascikli razdvojena razmacima"
 
 #: app/Filter/generalfilter.cpp:491
 #, kde-format
@@ -2425,6 +2413,8 @@ msgid ""
 "You can insert names with escaped spaces or quoted.\n"
 "Example: .git \"target build\" build\\ krusader"
 msgstr ""
+"Imena sa razmacima možete uneti sa izmicanjem ili pod navodnicima.\n"
+"Primeri: .git \"target build\" build\\ krusader"
 
 #: app/Filter/generalfilter.cpp:577
 #, kde-format
@@ -2643,15 +2633,12 @@ msgstr "Unesite ime profila:"
 #: app/GUI/recentlyclosedtabsmenu.cpp:38
 #, kde-format
 msgid "Empty Recently Closed Tabs"
-msgstr ""
+msgstr "Isprazni nedavno zatvorene jezičke"
 
 #: app/GUI/terminaldock.cpp:97
-#, fuzzy, kde-format
-#| msgid ""
-#| "<b>Cannot create embedded terminal.</b><br/>The reported error was: %1"
+#, kde-format
 msgid "<b>Cannot create embedded terminal.</b><br/>"
-msgstr ""
-"<b>Ne mogu da napravim ugnežđeni terminal.</b><br/>Prijavljena greška: %1"
+msgstr "<b>Ne mogu da napravim ugnežđeni terminal.</b><br/>"
 
 #: app/GUI/terminaldock.cpp:108
 #, kde-format
@@ -2927,7 +2914,7 @@ msgid ""
 "delete them.</b>"
 msgstr ""
 "<b>Pazite pri premeštanju u arhive:</b><br/><b>Neuspeh tokom ovog procesa "
-"može dovesti do gubitka podataka.</b><br/><b>Premeštanje arhiva u njih samih "
+"može dovesti do gubitka podataka.</b><br/><b>Premeštanje arhiva u njih same "
 "obrisaće ih.</b>"
 
 # >> @title
@@ -3163,16 +3150,14 @@ msgid "Current background:"
 msgstr "Pozadina trenutnog:"
 
 #: app/Konfigurator/kgcolors.cpp:139
-#, fuzzy, kde-format
-#| msgid "Delete foreground:"
+#, kde-format
 msgid "Rename foreground:"
-msgstr "Ispis brisanja:"
+msgstr "Ispis preimenovanja:"
 
 #: app/Konfigurator/kgcolors.cpp:140
-#, fuzzy, kde-format
-#| msgid "Alternate background:"
+#, kde-format
 msgid "Rename background:"
-msgstr "Alternativna pozadina:"
+msgstr "Pozadina preimenovanja:"
 
 #: app/Konfigurator/kgcolors.cpp:150
 #, kde-format
@@ -3489,16 +3474,16 @@ msgstr ""
 "prikazivač raditi u režimu prozora sa jezičcima."
 
 #: app/Konfigurator/kggeneral.cpp:81
-#, fuzzy, kde-format
-#| msgid "Show the tab bar with only one tab."
+#, kde-format
 msgid "Hide the tab bar when only one tab is opened"
-msgstr "Prikazuje traku jezičaka i kada ima samo jedan jezičak."
+msgstr "Sakrij traku jezičaka kada je otvoren samo jedan jezičak"
 
 #: app/Konfigurator/kggeneral.cpp:84
-#, fuzzy, kde-format
-#| msgid "Show the tab bar with only one tab."
+#, kde-format
 msgid "If checked, the Viewer tab bar will hide if only one tab is open"
-msgstr "Prikazuje traku jezičaka i kada ima samo jedan jezičak."
+msgstr ""
+"Ako je popunjeno, traka jezičaka u prikazivaču biće sakrivena kada je "
+"otvoren samo jedan jezičak"
 
 # >> @title:group
 #: app/Konfigurator/kggeneral.cpp:89
@@ -3571,7 +3556,7 @@ msgstr ""
 #: app/Konfigurator/kggeneral.cpp:125
 #, kde-format
 msgid "If a text file is bigger than this size then lister will be used."
-msgstr ""
+msgstr "Ako je tekstualni fajl veći od ove veličine, koristiće se listač."
 
 #: app/Konfigurator/kggeneral.cpp:126
 #, kde-format
@@ -3645,7 +3630,7 @@ msgstr "Privremena fascikla:"
 #: app/Konfigurator/kggeneral.cpp:248
 #, kde-format
 msgid "Note: you must have full permissions for the temporary folder."
-msgstr "Napomena: morate imate pune dozvole nad privremenom fasciklom."
+msgstr "Napomena: morate imati pune dozvole nad privremenom fasciklom."
 
 #: app/Konfigurator/kggeneral.cpp:255
 #, kde-format
@@ -3704,20 +3689,18 @@ msgstr ""
 #: app/Konfigurator/kggeneral.cpp:291
 #, kde-format
 msgid "Active panel follows Embedded Terminal working directory"
-msgstr ""
+msgstr "Aktivni panel prati radnu fasciklu ugnežđenog terminala"
 
 #: app/Konfigurator/kggeneral.cpp:293
-#, fuzzy, kde-format
-#| msgid ""
-#| "When checked, whenever the panel is changed (for example, by pressing "
-#| "Tab), Krusader changes the current folder in the embedded terminal."
+#, kde-format
 msgid ""
 "When checked, whenever terminal working directory is changed (for example, "
 "by executing 'cd' or 'popd' command), Krusader changes the current folder of "
 "active panel."
 msgstr ""
-"Ako je popunjeno, pri promeni panela (npr. kada se pritisne Tab) Krusader "
-"menja trenutnu fasciklu u ugnežđenom terminalu."
+"Ako je popunjeno, kad god se promeni radna fascikla terminala (npr. "
+"izvršavanjem naredbe cd ili popd), Krusader menja trenutnu fasciklu aktivnog "
+"panela."
 
 #: app/Konfigurator/kggeneral.cpp:315
 #, kde-format
@@ -3858,49 +3841,44 @@ msgstr ""
 "samo poslednji deo putanje."
 
 #: app/Konfigurator/kgpanel.cpp:138
-#, fuzzy, kde-format
-#| msgid "Show new/close tab buttons"
+#, kde-format
 msgid "Show close tab buttons"
-msgstr "Dugmad za otvaranje/zatvaranje jezička"
+msgstr "Prikaži dugmad za zatvaranje jezičaka"
 
 #: app/Konfigurator/kgpanel.cpp:138
-#, fuzzy, kde-format
-#| msgid "Show new/close tab buttons"
+#, kde-format
 msgid "Show close tab buttons."
-msgstr "Dugmad za otvaranje/zatvaranje jezička"
+msgstr "Prikazuje dugmad za zatvaranje jezičaka."
 
 #: app/Konfigurator/kgpanel.cpp:139
 #, kde-format
 msgid "Expanding tabs"
-msgstr ""
+msgstr "Raširi jezičke"
 
 #: app/Konfigurator/kgpanel.cpp:139
 #, kde-format
 msgid "Expanding tabs."
-msgstr ""
+msgstr "Širi jezičke."
 
 #: app/Konfigurator/kgpanel.cpp:140
-#, fuzzy, kde-format
-#| msgid "Show new/close tab buttons"
+#, kde-format
 msgid "Show new tab button"
-msgstr "Dugmad za otvaranje/zatvaranje jezička"
+msgstr "Prikaži dugme za novi jezičak"
 
 #: app/Konfigurator/kgpanel.cpp:140
-#, fuzzy, kde-format
-#| msgid "Show new/close tab buttons"
+#, kde-format
 msgid "Show new tab button."
-msgstr "Dugmad za otvaranje/zatvaranje jezička"
+msgstr "Prikazuje dugme za novi jezičak."
 
 #: app/Konfigurator/kgpanel.cpp:141
 #, kde-format
 msgid "Insert tabs after current"
-msgstr ""
+msgstr "Umeći jezičke posle tekućeg"
 
 #: app/Konfigurator/kgpanel.cpp:141
-#, fuzzy, kde-format
-#| msgid "Set root of the tree to the current folder"
+#, kde-format
 msgid "Insert new tabs to the right of the current one."
-msgstr "Postavi koren stabla na tekuću fasciklu"
+msgstr "Umeće nove jezičke desno od tekućeg."
 
 #: app/Konfigurator/kgpanel.cpp:142
 #, kde-format
@@ -3915,17 +3893,17 @@ msgstr "Prikazuje traku jezičaka i kada ima samo jedan jezičak."
 #: app/Konfigurator/kgpanel.cpp:143
 #, kde-format
 msgid "Close tab by double click"
-msgstr ""
+msgstr "Zatvaraj jezičak dvoklikom"
 
 #: app/Konfigurator/kgpanel.cpp:143
 #, kde-format
 msgid "Close tab by double click."
-msgstr ""
+msgstr "Zatvara jezičak dvoklikom."
 
 #: app/Konfigurator/kgpanel.cpp:147
 #, kde-format
 msgid "New tab button duplicates a tab"
-msgstr ""
+msgstr "Dugme za novi jezičak duplira jezičak"
 
 #: app/Konfigurator/kgpanel.cpp:149
 #, kde-format
@@ -3933,32 +3911,33 @@ msgid ""
 "If checked, new tab button duplicates a tab, otherwise it opens a tab in "
 "home directory."
 msgstr ""
+"Ako je popunjeno, dugme za novi jezičak duplira jezičak, inače otvara "
+"jezičak u domaćoj fascikli."
 
 #: app/Konfigurator/kgpanel.cpp:156
 #, kde-format
 msgid "Duplicate active tab by click:"
-msgstr ""
+msgstr "Dupliranje aktivnog jezička klikom:"
 
 #: app/Konfigurator/kgpanel.cpp:159
-#, fuzzy, kde-format
-#| msgid "disabled"
+#, kde-format
 msgid "Disabled"
 msgstr "isključeno"
 
 #: app/Konfigurator/kgpanel.cpp:159
 #, kde-format
 msgid "Alt+Click"
-msgstr ""
+msgstr "Alt+klik"
 
 #: app/Konfigurator/kgpanel.cpp:159
 #, kde-format
 msgid "Ctrl+Click"
-msgstr ""
+msgstr "Ctrl+klik"
 
 #: app/Konfigurator/kgpanel.cpp:170
 #, kde-format
 msgid "Duplicate active tab by clicking Ctrl/Alt+LMB"
-msgstr ""
+msgstr "Duplira aktivni jezičak klikom levim dugmetom miša uz Ctrl/Alt"
 
 #: app/Konfigurator/kgpanel.cpp:180
 #, kde-format
@@ -4020,7 +3999,7 @@ msgstr ""
 #: app/Konfigurator/kgpanel.cpp:216
 #, kde-format
 msgid "Folder navigation with Right Arrow"
-msgstr ""
+msgstr "Kretanje kroz fascikle desnom strelicom"
 
 #: app/Konfigurator/kgpanel.cpp:218
 #, kde-format
@@ -4028,6 +4007,8 @@ msgid ""
 "Pressing the Right button enters folder if no search text editing intention "
 "is captured."
 msgstr ""
+"Pritisak na taster desno ulazi u fasciklu, osim kada se uređuje tekst "
+"pretrage."
 
 #: app/Konfigurator/kgpanel.cpp:227
 #, kde-format
@@ -4062,29 +4043,25 @@ msgid "Set the default mode on first usage"
 msgstr "Zadaje podrazumevani režim pri prvoj upotrebi."
 
 #: app/Konfigurator/kgpanel.cpp:262
-#, fuzzy, kde-format
-#| msgid "Bookmarks"
+#, kde-format
 msgid "Bookmark Search"
-msgstr "Obeleživači"
+msgstr "Pretraga obeleživača"
 
 # >> @info:tooltip
 #: app/Konfigurator/kgpanel.cpp:266
-#, fuzzy, kde-format
-#| msgid "Close the search bar"
+#, kde-format
 msgid "Always show search bar"
-msgstr "Zatvara traku pretrage."
+msgstr "Uvek prikaži traku pretrage"
 
 #: app/Konfigurator/kgpanel.cpp:266
-#, fuzzy, kde-format
-#| msgid "The bookmarks button will be visible."
+#, kde-format
 msgid "Make bookmark search bar always visible"
-msgstr "Dugme obeleživača će biti vidljivo."
+msgstr "Traka pretrage obeleživača biće uvek vidljiva"
 
 #: app/Konfigurator/kgpanel.cpp:270
-#, fuzzy, kde-format
-#| msgid "Search in arch&ives"
+#, kde-format
 msgid "Search in special items"
-msgstr "Pretraga u &arhivama"
+msgstr "Traži u specijalnim stavkama"
 
 #: app/Konfigurator/kgpanel.cpp:272
 #, kde-format
@@ -4092,6 +4069,8 @@ msgid ""
 "Bookmark search is also applied to special items in bookmark menu like "
 "Trash, Popular URLs, Jump Back, etc."
 msgstr ""
+"Pretraga obeleživača primenjuje se i na specijalne stavke u meniju "
+"obeleživača, kao što su „Smeće“, „Popularni URL‑ovi“, „Skoči nazad“, itd."
 
 #: app/Konfigurator/kgpanel.cpp:281
 #, kde-format
@@ -4780,10 +4759,9 @@ msgstr ""
 "Inače morate kliknuti i zadržati desno dugme miša 500 milisekundi."
 
 #: app/Konfigurator/kgpanel.cpp:790
-#, fuzzy, kde-format
-#| msgid "Right mouse button preserves selection"
+#, kde-format
 msgid "A plain mouse button resets selection"
-msgstr "Desno dugme miša održava izbor"
+msgstr "Klik mišem bez modifikatora resetuje izbor"
 
 #: app/Konfigurator/kgpanel.cpp:792
 #, kde-format
@@ -4792,6 +4770,9 @@ msgid ""
 "Selection with Shift/Ctrl for the mouse button have to be enabled for this "
 "setting to work."
 msgstr ""
+"Resetuje izbor pri kliku mišem bez modifikatora (tj. Shifta ili Ctrla).\n"
+"Da bi ova postavka radila, mora biti uključen izbor dugmetom miša uz Shift/"
+"Ctrl."
 
 #: app/Konfigurator/kgpanel.cpp:828
 #, kde-format
@@ -4811,13 +4792,12 @@ msgstr "Prikaži tip fajl sistema"
 #: app/Konfigurator/kgpanel.cpp:838
 #, kde-format
 msgid "Hide SquashFS entries"
-msgstr ""
+msgstr "Sakrij SquashFS unose"
 
 #: app/Konfigurator/kgpanel.cpp:839
-#, fuzzy, kde-format
-#| msgid "Show File System Type"
+#, kde-format
 msgid "Hide unknown File System entries"
-msgstr "Prikaži tip fajl sistema"
+msgstr "Sakrij unose nepoznatih fajl sistema"
 
 #: app/Konfigurator/kgpanel.cpp:846
 #, kde-format
@@ -4846,22 +4826,20 @@ msgid "Never"
 msgstr "nikad"
 
 #: app/Konfigurator/kgpanel.cpp:883
-#, fuzzy, kde-format
-#| msgid "MountMan will not (un)mount the following mount-points:"
+#, kde-format
 msgid "Hide following mountpoints:"
-msgstr "Menadžer montiranja neće (de)montirati sledeće tačke montiranja:"
+msgstr "Sakrij sledeće tačke montiranja:"
 
 #: app/Konfigurator/kgpanel.cpp:912
 #, kde-format
 msgid "Add new hidden mount point"
-msgstr ""
+msgstr "Dodavanje nove skrivene tačke montiranja"
 
 # >> @title:column
 #: app/Konfigurator/kgpanel.cpp:912
-#, fuzzy, kde-format
-#| msgid "Mnt.Point"
+#, kde-format
 msgid "Mount point:"
-msgstr "tačka montiranja"
+msgstr "Tačka montiranja:"
 
 #: app/Konfigurator/kgprotocols.cpp:34
 #, kde-format
@@ -4950,7 +4928,7 @@ msgstr "Dozvoljeno je pokretanje samo jednog primerka Krusadera."
 #: app/Konfigurator/kgstartup.cpp:67
 #, kde-format
 msgid "Fallback Icon Theme:"
-msgstr ""
+msgstr "Rezervna tema ikonica:"
 
 #: app/Konfigurator/kgstartup.cpp:69
 #, kde-format
@@ -4959,6 +4937,9 @@ msgid ""
 "a fallback. If fallback theme doesn't contain the icon, Breeze or Oxygen "
 "will be used if any of these are present."
 msgstr ""
+"Kad god se ikonica ne nađe u sistemskoj temi ikonica, koristiće se ova "
+"rezervna tema. Ako ni rezervna tema ne sadrži ikonicu, koristiće se "
+"Povetarac ili Kiseonik, ako je neka od njih prisutna."
 
 #: app/Konfigurator/kgstartup.cpp:83 app/useraction_examples.xml:59
 #: app/useraction_examples.xml:68 app/useraction_examples.xml:77
@@ -5590,7 +5571,7 @@ msgstr "Udaljeno kodiranje"
 #: app/kractions.cpp:300
 #, kde-format
 msgid "Recently Closed Tabs"
-msgstr ""
+msgstr "Nedavno zatvoreni jezičci"
 
 #: app/kractions.cpp:304
 #, kde-format
@@ -5709,16 +5690,13 @@ msgstr ""
 "%1"
 
 #: app/krslots.cpp:432
-#, fuzzy, kde-format
-#| msgid ""
-#| "Cannot find a batch rename tool.\n"
-#| "You can get KRename at http://www.krename.net"
+#, kde-format
 msgid ""
 "Cannot find a batch rename tool.\n"
 "You can get KRename at %1"
 msgstr ""
 "Ne mogu da nađem alatku za paketno preimenovanje.\n"
-"Možete dobaviti K‑preimenovanje sa http://www.krename.net."
+"Možete dobaviti K‑preimenovanje sa %1"
 
 #: app/krslots.cpp:459
 #, kde-format
@@ -6320,34 +6298,22 @@ msgid "Krusader - ROOT PRIVILEGES"
 msgstr "Krusader — korene dozvole"
 
 #: app/main.cpp:123
-#, fuzzy, kde-format
-#| msgid ""
-#| "(c) 2000-2003, Shie Erlich, Rafi Yanai\n"
-#| "(c) 2004-2016, Krusader Krew"
+#, kde-format
 msgid ""
 "© 2000-2003 Shie Erlich, Rafi Yanai\n"
 "© 2004-2022 Krusader Krew"
 msgstr ""
-"© 2000–2003, Šije Erlih, Rafi Janai\n"
-"© 2004–2016, Krusaderova ekipa"
+"© 2000–2003 Šije Erlih, Rafi Janai\n"
+"© 2004–2022 Krusaderova ekipa"
 
 #: app/main.cpp:124
-#, fuzzy, kde-format
-#| msgid ""
-#| "Feedback:\n"
-#| "https://forum.kde.org/viewforum.php?f=225\n"
-#| "\n"
-#| "IRC\n"
-#| "server: irc.freenode.net, channel: #krusader"
+#, kde-format
 msgid ""
 "Feedback:\n"
 "https://forum.kde.org/viewforum.php?f=225"
 msgstr ""
 "Reagovanja:\n"
-"https://forum.kde.org/viewforum.php?f=225\n"
-"\n"
-"IRC:\n"
-"server: irc.freenode.net, kanal: #krusader"
+"https://forum.kde.org/viewforum.php?f=225"
 
 #: app/main.cpp:130
 #, kde-format
@@ -6367,17 +6333,17 @@ msgstr "Toni Asensi Esteve"
 #: app/main.cpp:132
 #, kde-format
 msgid "Nikita Melnichenko"
-msgstr ""
+msgstr "Nikita Melnichenko"
 
 #: app/main.cpp:133
 #, kde-format
 msgid "Yuri Chornoivan"
-msgstr ""
+msgstr "Jurij Čornoivan"
 
 #: app/main.cpp:133
 #, kde-format
 msgid "Documentation"
-msgstr ""
+msgstr "dokumentacija"
 
 #: app/main.cpp:134
 #, kde-format
@@ -6397,7 +6363,7 @@ msgstr "Šije Erlih"
 #: app/main.cpp:136
 #, kde-format
 msgid "Csaba Karai"
-msgstr ""
+msgstr "Čaba Karai"
 
 #: app/main.cpp:136 app/main.cpp:137 app/main.cpp:138 app/main.cpp:139
 #: app/main.cpp:140 app/main.cpp:141 app/main.cpp:142 app/main.cpp:143
@@ -6444,7 +6410,7 @@ msgstr "Aleksandar Bikadorov"
 #: app/main.cpp:144
 #, kde-format
 msgid "Martin Kostolný"
-msgstr ""
+msgstr "Martin Kostolný"
 
 #: app/main.cpp:145 app/main.cpp:182
 #, kde-format
@@ -7036,10 +7002,9 @@ msgid "&MountMan..."
 msgstr "&Menadžer montiranja..."
 
 #: app/MountMan/kmountman.cpp:61
-#, fuzzy, kde-format
-#| msgid "MountMan"
+#, kde-format
 msgid "Open &MountMan"
-msgstr "Menadžer montiranja"
+msgstr "Otvori &menadžer montiranja"
 
 #: app/MountMan/kmountman.cpp:134
 #, kde-format
@@ -7182,7 +7147,7 @@ msgstr "Prikaži fascikle koje počinju tačkom"
 #: app/Panel/krfiletreeview.cpp:194
 #, kde-format
 msgid "Start From Root"
-msgstr "Pokreni iz korena"
+msgstr "Počni od korena"
 
 #: app/Panel/krfiletreeview.cpp:197
 #, kde-format
@@ -7192,7 +7157,7 @@ msgstr "Postavi koren stabla na koren fajl sistema"
 #: app/Panel/krfiletreeview.cpp:200
 #, kde-format
 msgid "Start From Current"
-msgstr "Pokreni iz tekućeg"
+msgstr "Počni od tekuće fascikle"
 
 #: app/Panel/krfiletreeview.cpp:203
 #, kde-format
@@ -7202,7 +7167,7 @@ msgstr "Postavi koren stabla na tekuću fasciklu"
 #: app/Panel/krfiletreeview.cpp:206
 #, kde-format
 msgid "Start From Place"
-msgstr "Pokreni iz mesta"
+msgstr "Počni od mesta"
 
 #: app/Panel/krfiletreeview.cpp:209
 #, kde-format
@@ -7342,8 +7307,7 @@ msgstr ""
 
 # rewrite-msgid: /space/size/
 #: app/Panel/listpanel.cpp:261
-#, fuzzy, kde-format
-#| msgid "Cancel directory space calculation"
+#, kde-format
 msgid "Cancel folder space calculation"
 msgstr "Otkaži računanje veličine fascikle"
 
@@ -7643,16 +7607,14 @@ msgid "Find in folder..."
 msgstr "Nađi u fascikli..."
 
 #: app/Panel/listpanelactions.cpp:117
-#, fuzzy, kde-format
-#| msgid "Selection Mode"
+#, kde-format
 msgid "Select in folder..."
-msgstr "Režim izbora"
+msgstr "Izaberi u fascikli..."
 
 #: app/Panel/listpanelactions.cpp:118
-#, fuzzy, kde-format
-#| msgid "Find in folder..."
+#, kde-format
 msgid "Filter in folder..."
-msgstr "Nađi u fascikli..."
+msgstr "Filtriraj u fascikli..."
 
 #: app/Panel/listpanelactions.cpp:121
 #, kde-format
@@ -7708,10 +7670,9 @@ msgstr ""
 "definisati u Kr‑podešivaču, podrazumevan je Konsole.</p></qt>"
 
 #: app/Panel/panelcontextmenu.cpp:101
-#, fuzzy, kde-format
-#| msgid "Open/Run"
+#, kde-format
 msgid "Open/Run Files"
-msgstr "Otvori/pokreni"
+msgstr "Otvori/pokreni fajlove"
 
 #: app/Panel/panelcontextmenu.cpp:103
 #, kde-format
@@ -7719,10 +7680,9 @@ msgid "Run"
 msgstr "Pokreni"
 
 #: app/Panel/panelcontextmenu.cpp:112
-#, fuzzy, kde-format
-#| msgid "Open in New Tab"
+#, kde-format
 msgid "Open in New Tabs"
-msgstr "Otvori u novom jezičku"
+msgstr "Otvori u novim jezičcima"
 
 #: app/Panel/panelcontextmenu.cpp:112
 #, kde-format
@@ -8071,10 +8031,9 @@ msgid "%1 out of %2, %3 out of %4"
 msgstr "%1 od %2, %3 od %4"
 
 #: app/Panel/PanelView/krview.cpp:1099
-#, fuzzy, kde-format
-#| msgid "Apply filter to folders"
+#, kde-format
 msgid "Apply filter to folder&s"
-msgstr "Primeni filter na fascikle"
+msgstr "Primeni filter na &fascikle"
 
 #: app/Panel/PanelView/krview.cpp:1104
 #, kde-format
@@ -8082,10 +8041,9 @@ msgid "Filter Files"
 msgstr "Filtriraj fajlove"
 
 #: app/Panel/PanelView/krview.cpp:1129
-#, fuzzy, kde-format
-#| msgid "Apply selection to folders"
+#, kde-format
 msgid "Apply &selection to folders"
-msgstr "Primeni izbor na fascikle"
+msgstr "Primeni &izbor na fascikle"
 
 # >> @title:window
 #: app/Panel/PanelView/krview.cpp:1130
@@ -8426,10 +8384,9 @@ msgid "Save settings as default for new instances of this view type"
 msgstr "Sačuvaj postavke kao podrazumevane za nove primerke ovog tipa prikaza"
 
 #: app/panelmanager.cpp:51 app/panelmanager.cpp:52
-#, fuzzy, kde-format
-#| msgid "Open in a new tab"
+#, kde-format
 msgid "Open a new tab"
-msgstr "Otvori u novom jezičku"
+msgstr "Otvori novi jezičak"
 
 # >> invalid URL
 #: app/paneltabbar.cpp:177
@@ -8476,7 +8433,7 @@ msgstr "Tekst pronađen:"
 #: app/Search/krsearchdialog.cpp:266
 #, kde-format
 msgid "Idle"
-msgstr ""
+msgstr "Miruje"
 
 #: app/Search/krsearchdialog.cpp:278
 #, kde-format
@@ -8574,7 +8531,8 @@ msgid ""
 "Validity checking is impossible without a good CRC file. Continue combining?"
 msgstr ""
 "\n"
-"Ispravnost ne može da se proveri bez dobrog CRC fajla. Nastaviti sa spajanje?"
+"Ispravnost ne može da se proveri bez dobrog CRC fajla. Nastaviti sa "
+"spajanjem?"
 
 #: app/Splitter/combiner.cpp:186 app/Splitter/splitter.cpp:174
 #: app/Synchronizer/synchronizer.cpp:1345
@@ -9339,16 +9297,14 @@ msgid "Move Current Tab to Other Side"
 msgstr "Premesti tekući jezičak na drugu stranu"
 
 #: app/tabactions.cpp:29
-#, fuzzy, kde-format
-#| msgid "Move Current Tab to Other Side"
+#, kde-format
 msgid "Move Current Tab to the Left"
-msgstr "Premesti tekući jezičak na drugu stranu"
+msgstr "Premesti tekući jezičak ulevo"
 
 #: app/tabactions.cpp:31
-#, fuzzy, kde-format
-#| msgid "Move Current Tab to Other Side"
+#, kde-format
 msgid "Move Current Tab to the Right"
-msgstr "Premesti tekući jezičak na drugu stranu"
+msgstr "Premesti tekući jezičak udesno"
 
 #: app/tabactions.cpp:32
 #, kde-format
@@ -9356,10 +9312,9 @@ msgid "Close Current Tab"
 msgstr "Zatvori tekući jezičak"
 
 #: app/tabactions.cpp:33
-#, fuzzy, kde-format
-#| msgid "Unlock Tab"
+#, kde-format
 msgid "Undo Close Tab"
-msgstr "Otključaj jezičak"
+msgstr "Opozovi zatvaranje jezička"
 
 #: app/tabactions.cpp:35
 #, kde-format
@@ -9387,10 +9342,9 @@ msgid "Lock Tab"
 msgstr "Zaključaj jezičak"
 
 #: app/tabactions.cpp:40 app/tabactions.cpp:64
-#, fuzzy, kde-format
-#| msgid "Previous Tab"
+#, kde-format
 msgid "Pin Tab"
-msgstr "Prethodni jezičak"
+msgstr "Prikači jezičak"
 
 #: app/tabactions.cpp:62
 #, kde-format
@@ -9398,10 +9352,9 @@ msgid "Unlock Tab"
 msgstr "Otključaj jezičak"
 
 #: app/tabactions.cpp:64
-#, fuzzy, kde-format
-#| msgid "Unlock Tab"
+#, kde-format
 msgid "Unpin Tab"
-msgstr "Otključaj jezičak"
+msgstr "Otkači jezičak"
 
 #: app/UserAction/expander.cpp:63
 #, kde-format
@@ -9666,7 +9619,7 @@ msgstr "Učitaj profil modula traženja..."
 #: app/UserAction/expander.cpp:714
 #, kde-format
 msgid "Expander: no profile specified for %_NewSearch(profile)%"
-msgstr "Proširivač: nije naveden u %_NewSearch(profil)%."
+msgstr "Proširivač: profil nije naveden u %_NewSearch(profil)%."
 
 #: app/UserAction/expander.cpp:726
 #, kde-format
@@ -9724,7 +9677,7 @@ msgid ""
 "Expander: Value %1 out of range for %_PanelSize(percent)%. The first "
 "parameter has to be >0 and <100"
 msgstr ""
-"Proširivač: vrednost %1 je izvan opsega u _PanelSize(procenat)|. Prvi "
+"Proširivač: vrednost %1 je izvan opsega u %_PanelSize(procenat)%. Prvi "
 "parametar mora da bude >0 i <100."
 
 #: app/UserAction/expander.cpp:881
@@ -9961,18 +9914,17 @@ msgstr "Multimedija"
 #: app/useraction_examples.xml:39
 #, kde-format
 msgid "Copy file path of current item (escaping spaces)"
-msgstr ""
+msgstr "Kopiraj putanju fajla trenutne stavke (uz izbegavanje razmaka)"
 
 #: app/useraction_examples.xml:46
-#, fuzzy, kde-format
-#| msgid "Always show current item"
+#, kde-format
 msgid "Copy file path of current item"
-msgstr "Trenutna stavka uvek vidljiva"
+msgstr "Kopiraj putanju fajla trenutne stavke"
 
 #: app/useraction_examples.xml:51
 #, kde-format
 msgid "Copy file path(s) of selected item(s)"
-msgstr ""
+msgstr "Kopiraj putanje fajlova izabranih stavki"
 
 #: app/useraction_examples.xml:56 app/useraction_examples.xml:57
 #, kde-format
@@ -10048,8 +10000,7 @@ msgstr ""
 "Možete je uključiti u Kr‑podešivaču na stranici „arhive“."
 
 #: plugins/krarc/krarc.cpp:242
-#, fuzzy, kde-format
-#| msgid "Creating directories is not supported with %1 archives"
+#, kde-format
 msgid "Creating folders is not supported with %1 archives."
 msgstr ""
 "Stvaranje fascikli nije podržano za arhive tipa %1.|/|Stvaranje fascikli "
@@ -10061,8 +10012,7 @@ msgid "Creating %1..."
 msgstr "Stvaram %1..."
 
 #: plugins/krarc/krarc.cpp:320
-#, fuzzy, kde-format
-#| msgid "Writing to %1 archives is not supported"
+#, kde-format
 msgid "Writing to %1 archives is not supported."
 msgstr ""
 "Upisivanje u arhive tipa %1 nije podržano.|/|Upisivanje u arhive tipa $[nom "
@@ -10074,8 +10024,7 @@ msgid "Packing %1..."
 msgstr "Pakujem %1..."
 
 #: plugins/krarc/krarc.cpp:427
-#, fuzzy, kde-format
-#| msgid "Retrieving data from %1 archives is not supported"
+#, kde-format
 msgid "Retrieving data from %1 archives is not supported."
 msgstr ""
 "Dobavljanje podataka iz arhiva tipa %1 nije podržano.|/|Dobavljanje podataka "
@@ -10092,34 +10041,30 @@ msgid ""
 "An error has happened, related to the external program '%1'. The error "
 "message is: '%2'."
 msgstr ""
+"Došlo je do greške u vezi sa spoljašnjim programom „%1“. Poruka o grešci je: "
+"„%2“."
 
 #: plugins/krarc/krarc.cpp:626
-#, fuzzy, kde-format
-#| msgid "Deleting files from %1 archives is not supported"
+#, kde-format
 msgid "Deleting files from %1 archives is not supported."
 msgstr ""
 "Brisanje fajlova iz arhiva tipa %1 nije podržano.|/|Brisanje fajlova iz "
 "arhiva tipa $[nom %1] nije podržano."
 
 #: plugins/krarc/krarc.cpp:670
-#, fuzzy, kde-format
-#| msgid "Accessing files is not supported with %1 archives"
+#, kde-format
 msgid "Accessing files is not supported with %1 archives."
 msgstr ""
 "Pristupanje fajlovima u arhivama tipa %1 nije podržano.|/|Pristupanje "
 "fajlovima u arhivama tipa $[nom %1] nije podržano."
 
 #: plugins/krarc/krarc.cpp:783
-#, fuzzy, kde-format
-#| msgid "Writing to %1 archives is not supported"
+#, kde-format
 msgid "Copying from archive to archive is not supported."
-msgstr ""
-"Upisivanje u arhive tipa %1 nije podržano.|/|Upisivanje u arhive tipa $[nom "
-"%1] nije podržano."
+msgstr "Kopiranje iz arhive u arhivu nije podržano."
 
 #: plugins/krarc/krarc.cpp:829
-#, fuzzy, kde-format
-#| msgid "Listing directories is not supported for %1 archives"
+#, kde-format
 msgid "Listing folders is not supported for %1 archives."
 msgstr ""
 "Nabrajanje fascikli u arhivama tipa %1 nije podržano.|/|Nabrajanje fascikli "
@@ -10144,69 +10089,3 @@ msgstr "Dijalog lozinke"
 #, kde-format
 msgid "Accessing the file requires a password."
 msgstr "Za pristup fajlu neophodna je lozinka."
-
-#~ msgid "Manage Bookmarks"
-#~ msgstr "Upravljaj obeleživačima"
-
-# >> @info:tooltip
-#~ msgid "Show the new/close tab buttons."
-#~ msgstr "Prikazuje dugmad za otvaranje i zatvaranje jezička."
-
-#~ msgid "Show Main Toolbar"
-#~ msgstr "Prikaži glavnu traku"
-
-#~ msgid "Show Job Toolbar"
-#~ msgstr "Prikaži traku poslova"
-
-#~ msgid "Show Actions Toolbar"
-#~ msgstr "Prikaži traku radnji"
-
-#~ msgid "JavaScript Console..."
-#~ msgstr "JavaScript konzola..."
-
-#~ msgid ""
-#~ "In %1:\n"
-#~ "Uncaught JavaScript exception '%2'\n"
-#~ "%3"
-#~ msgstr ""
-#~ "U %1:\n"
-#~ "Neuhvaćen JavaScript izuzetak ‘%2’\n"
-#~ "%3"
-
-#~ msgid ""
-#~ "In %1:\n"
-#~ "Uncaught JavaScript exception '%2' at line %3\n"
-#~ "%4"
-#~ msgstr ""
-#~ "U %1:\n"
-#~ "Neuhvaćen JavaScript izuzetak ‘%2’ u redu %3\n"
-#~ "%4"
-
-#~ msgid "JavaScript Error"
-#~ msgstr "JavaScript greška"
-
-#~ msgid "&Toolbars"
-#~ msgstr "&Trake alatki"
-
-#~ msgid "Open a new tab in home"
-#~ msgstr "Otvori novi jezičak na domaćem"
-
-#~ msgid "Execute a JavaScript Extension..."
-#~ msgstr "Izvrši JavaScript proširenje..."
-
-#~ msgid "Location of the script"
-#~ msgstr "Lokacija skripte"
-
-#~ msgid ""
-#~ "Set some variables for the execution (optional).\n"
-#~ "i.e. \"return=return_var;foo=bar\", consult the handbook for more "
-#~ "information"
-#~ msgstr ""
-#~ "Postavite neke promenljive za izvršavanje (opciono).\n"
-#~ "Npr. return=return_var;foo=bar, pogledate dokumentaciju za više detalja."
-
-#~ msgid "Expander: no script specified for %_Script(script)%"
-#~ msgstr "Proširivač: skripta nije navedena u %_Script(skripta)%."
-
-#~ msgid "Copy current item to clipboard"
-#~ msgstr "Kopiraj tekuću stavku u klipbord"
