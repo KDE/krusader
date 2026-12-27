@@ -330,7 +330,7 @@ void SynchronizerGUI::initGUI(const QString &profileName, QUrl leftURL, QUrl rig
 
     /* ========================= Synchronization list view ========================== */
     syncList = new SynchronizerListView(&synchronizer, synchronizerTab); // create the main container
-    syncList->setWhatsThis(i18n("The compare results of the synchronizer (Ctrl+M)."));
+    syncList->setWhatsThis(i18n("The compare results of the synchronizer"));
     syncList->setAutoFillBackground(true);
     syncList->installEventFilter(this);
 
@@ -452,13 +452,13 @@ void SynchronizerGUI::initGUI(const QString &profileName, QUrl leftURL, QUrl rig
 
     profileManager = new ProfileManager("SynchronizerProfile", this);
     profileManager->setShortcut(Qt::CTRL | Qt::Key_P);
-    profileManager->setWhatsThis(i18n("Profile manager (Ctrl+P)."));
+    profileManager->setWhatsThis(i18n("Profile manager"));
     buttons->addWidget(profileManager);
 
     btnSwapSides = new QPushButton(this);
     btnSwapSides->setIcon(Icon("document-swap"));
     btnSwapSides->setShortcut(Qt::CTRL | Qt::Key_S);
-    btnSwapSides->setWhatsThis(i18n("Swap sides (Ctrl+S)."));
+    btnSwapSides->setWhatsThis(i18n("Swap sides"));
     buttons->addWidget(btnSwapSides);
 
     statusLabel = new QLabel(this);
