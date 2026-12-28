@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the krusader package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: krusader\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 01:06+0000\n"
-"PO-Revision-Date: 2025-06-21 13:07+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.04.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -61,7 +62,7 @@ msgstr "Rediģēt ceļu"
 #: app/ActionMan/actionproperty.cpp:377
 #, kde-format
 msgid "Set another path:"
-msgstr "Norādīt citu ceļu:"
+msgstr "Norādiet citu ceļu:"
 
 #: app/ActionMan/actionproperty.cpp:400
 #, kde-format
@@ -125,27 +126,27 @@ msgid ""
 "If you do not have such a useraction the name is used by Krusader for an "
 "internal action."
 msgstr ""
-"Jau pastāv darbības ar šo nosaukumu.\n"
-"Ja šādas lietotāja darbības nav, „Krusader“ nosaukumu izmantos iekšējai "
-"darbībai."
+"Jau pastāv darbība ar šo nosaukumu.\n"
+"Ja jums nav šādas lietotāja darbības, šo nosaukumu „Krusader“ izmanto kādai "
+"iekšējai darbībai."
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, ActionProperty)
 #: app/ActionMan/actionproperty.ui:14
 #, kde-format
 msgid "Action Property"
-msgstr "Darbības rekvizīts"
+msgstr "Darbības īpašība"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabBasic)
 #: app/ActionMan/actionproperty.ui:39
 #, kde-format
 msgid "Basic Properties"
-msgstr "Pamata rekvizīti"
+msgstr "Pamata īpašības"
 
 #. i18n: ectx: property (text), widget (QToolButton, ButtonAddStartpath)
 #: app/ActionMan/actionproperty.ui:45
 #, kde-format
 msgid "..."
-msgstr "..."
+msgstr "…"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, LabelDescription)
 #. i18n: ectx: property (whatsThis), widget (KTextEdit, textDescription)
@@ -174,7 +175,7 @@ msgstr "Komanda pieņem"
 #: app/ActionMan/actionproperty.ui:83
 #, kde-format
 msgid "Substitute the <b>Placeholders</b> with local filenames."
-msgstr "Aizvietot <b>vietturus</b> ar lokālo datņu nosaukumiem"
+msgstr "Aizstāt <b>vietturus</b> ar lokālo datņu nosaukumiem."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioLocal)
 #: app/ActionMan/actionproperty.ui:86
@@ -186,7 +187,7 @@ msgstr "&Tikai lokālo datņu nosaukumi (ne URL)"
 #: app/ActionMan/actionproperty.ui:96
 #, kde-format
 msgid "Substitute the <b>Placeholders</b> with valid URLs."
-msgstr "Aizvieto <b>vietturus</b> ar derīgiem URL."
+msgstr "Aizstāt <b>vietturus</b> ar derīgiem URL."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioUrl)
 #: app/ActionMan/actionproperty.ui:99
@@ -249,7 +250,7 @@ msgid ""
 "<i>Konfigurator</i> and does not appear in any other menu.</p><p><b>Note</"
 "b>: The <i>Title</i> shown in the <b>Usermenu</b> can be set below.</p>"
 msgstr ""
-"<p>Unikālais <b>lietotāja darbības</b> nosaukums. To programma izmanto tikai "
+"<p>Unikālais <b>lietotāja darbības</b> nosaukums. To lietotne izmanto tikai "
 "ar <i>Konfigurator</i> un tas neparādās citās izvēlnēs.</p><p><b>Ievērībai</"
 "b>: <i>lietotāja izvēlnē</i> redzamo <b>nosaukumu</b> var norādīt zemāk.</p>"
 
@@ -270,10 +271,10 @@ msgid ""
 "%aList(\"Selected\")%</code></li></ul>\n"
 "<p>Please consult the handbook to learn more about the syntax.</p>"
 msgstr ""
-"<p><i>Komanda</i> nosaka komandu, ko programma izpildīs, palaižot "
-"<b>lietotāja darbību</b>. Tā var būt vienkārša čaulas programma vai "
-"sarežģīta vairāku komandu virkne, izmantojot <b>vietturus</b>.</p><p>Piemēri:"
-"</p><ul><li><code>eject /mnt/cdrom</code></li><li><code>amarok --append "
+"<p><i>Komanda</i> nosaka komandu, ko lietotne izpildīs, palaižot "
+"<b>lietotāja darbību</b>. Tā var būt vienkārša čaulas komanda vai sarežģīta "
+"vairāku komandu virkne, izmantojot <b>vietturus</b>.</p><p>Piemēri:</"
+"p><ul><li><code>eject /mnt/cdrom</code></li><li><code>amarok --append "
 "%aList(\"Selected\")%</code></li></ul>\n"
 "<p>Lai uzzinātu vairāk par sintaksi, apskatiet rokasgrāmatu.</p>"
 
@@ -291,7 +292,7 @@ msgid ""
 "The <i>Tooltip</i> is shown when the mouse cursor is hold over an entry of "
 "the <b>Useraction Toolbar</b>."
 msgstr ""
-"<i>Paskaidre</i> ir redzama, kad lietotājs novieto peles rādītāju virs "
+"<i>Rīkpadoms</i> ir redzams, kad peles kursors atrodas virs kāda "
 "<b>lietotāja darbību rīkjoslas</b> vienuma."
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, leStartpath)
@@ -301,13 +302,13 @@ msgstr ""
 msgid ""
 "The <i>Workdir</i> defines in which folder the <i>Command</i> will be "
 "executed."
-msgstr "<i>Darba mape</i> nosaka, kurā mapē programma izpildīs <i>komandu</i>."
+msgstr "<i>Darba mape</i> nosaka, kurā mapē lietotne izpildīs <i>komandu</i>."
 
 #. i18n: ectx: property (text), widget (QLabel, LabelTooltip)
 #: app/ActionMan/actionproperty.ui:247
 #, kde-format
 msgid "Tooltip:"
-msgstr "Paskaidre:"
+msgstr "Rīkpadoms:"
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, leCommandline)
 #: app/ActionMan/actionproperty.ui:259
@@ -320,9 +321,9 @@ msgid ""
 "%aList(\"Selected\")%</code></li></ul>\n"
 "Please consult the handbook to learn more about the syntax."
 msgstr ""
-"<i>Komanda</i> nosaka izpildāmo komandu, kas ir palaista <b>lietotāja "
-"darbība</b>. Tā var būt vienkārša komanda vai sarežģīta komandu virkne ar "
-"<b>vietturiem</b>.<p>\n"
+"<i>Komanda</i> nosaka komandu, ko lietotne izpildīs, palaižot <b>lietotāja "
+"darbību</b>. Tā var būt vienkārša čaulas komanda vai sarežģīta vairāku "
+"komandu virkne ar <b>vietturiem</b>.<p>\n"
 "Piemēri:<ul><li><code>eject /mnt/cdrom</code></li><li><code>amarok --append "
 "%aList(\"Selected\")%</code></li></ul>\n"
 "Lai uzzinātu vairāk par sintaksi, apskatiet rokasgrāmatu."
@@ -416,7 +417,7 @@ msgstr "Atdalīt standarta kļūdu"
 #: app/ActionMan/actionproperty.ui:443
 #, kde-format
 msgid "&Normal"
-msgstr "&Normāls"
+msgstr "&Parasts"
 
 #. i18n: ectx: property (whatsThis), widget (QRadioButton, radioTerminal)
 #: app/ActionMan/actionproperty.ui:453
@@ -446,13 +447,13 @@ msgstr "Palaist iebūvētajā termināļa emulatorā"
 #: app/ActionMan/actionproperty.ui:477
 #, kde-format
 msgid "Advanced Properties"
-msgstr "Paplašinātās īpašības"
+msgstr "Papildu īpašības"
 
 #. i18n: ectx: property (title), widget (QGroupBox, gbShowonly)
 #: app/ActionMan/actionproperty.ui:489
 #, kde-format
 msgid "The Useraction is only available for"
-msgstr "Lietotāja darbība ir tikai  pieejama"
+msgstr "Lietotāja darbība ir pieejama tikai"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabProt)
 #: app/ActionMan/actionproperty.ui:499
@@ -465,7 +466,7 @@ msgstr "Protokols"
 #, kde-format
 msgctxt "New protocol"
 msgid "&New..."
-msgstr "&Jauns..."
+msgstr "&Jauns…"
 
 #. i18n: ectx: property (text), widget (QToolButton, ButtonEditProtocol)
 #. i18n: ectx: property (text), widget (QToolButton, ButtonEditPath)
@@ -475,7 +476,7 @@ msgstr "&Jauns..."
 #: app/ActionMan/actionproperty.ui:765 app/ActionMan/actionproperty.ui:870
 #, kde-format
 msgid "Chan&ge..."
-msgstr "s&Mainīt..."
+msgstr "&Mainīt…"
 
 #. i18n: ectx: property (text), widget (QToolButton, ButtonRemoveProtocol)
 #. i18n: ectx: property (text), widget (QToolButton, ButtonRemovePath)
@@ -494,7 +495,7 @@ msgstr "&Dzēst"
 #: app/ActionMan/actionproperty.ui:715
 #, kde-format
 msgid "Show the <b>Useraction</b> only for the values defined here."
-msgstr "Parādīt <b>Lietotāja darbību</b> tikai šeit definētajām vērtībām."
+msgstr "Rādīt <b>lietotāja darbību</b> tikai šeit definētajām vērtībām."
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabPath)
 #: app/ActionMan/actionproperty.ui:604
@@ -507,7 +508,7 @@ msgstr "Ceļš"
 #, kde-format
 msgctxt "New path"
 msgid "&New..."
-msgstr "&Jauns..."
+msgstr "&Jauns…"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tabMime)
 #: app/ActionMan/actionproperty.ui:709
@@ -520,7 +521,7 @@ msgstr "MIME tips"
 #, kde-format
 msgctxt "New MIME"
 msgid "&New..."
-msgstr "&Jauns..."
+msgstr "&Jauns…"
 
 #. i18n: ectx: attribute (title), widget (QWidget, TabFile)
 #: app/ActionMan/actionproperty.ui:814 app/Filter/generalfilter.cpp:96
@@ -535,21 +536,21 @@ msgid ""
 "Show the <b>Useraction</b> only for the file names defined here. The "
 "wildcards '<code>?</code>' and '<code>*</code>' can be used."
 msgstr ""
-"Rādīt <b>lietotāja darbību</b> tikai te definētajiem datņu nosaukumiem. "
-"Varat izmantot aizstājējsimbolus „<code>?</code>“ un „<code>*</code>“."
+"Rādīt <b>lietotāja darbību</b> tikai šeit definētajiem datņu nosaukumiem. "
+"Varat izmantot aizstājējzīmes „<code>?</code>“ un „<code>*</code>“."
 
 #. i18n: ectx: property (text), widget (QToolButton, ButtonNewFile)
 #: app/ActionMan/actionproperty.ui:845
 #, kde-format
 msgctxt "New file"
 msgid "&New..."
-msgstr "&Jauns..."
+msgstr "&Jauns…"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, chkConfirmExecution)
 #: app/ActionMan/actionproperty.ui:925
 #, kde-format
 msgid "Allows one to tweak the <i>Command</i> before it is executed."
-msgstr "Atļaut pielāgot <i>komandu </i> pirms tās izpildes."
+msgstr "Ļauj pielāgot <i>komandu</i> pirms tās izpildes."
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkConfirmExecution)
 #: app/ActionMan/actionproperty.ui:928
@@ -578,7 +579,7 @@ msgstr "Aktīvais panelis"
 #: app/ActionMan/addplaceholderpopup.cpp:46
 #, kde-format
 msgid "Other panel"
-msgstr "Cits panelis"
+msgstr "Otrs panelis"
 
 #: app/ActionMan/addplaceholderpopup.cpp:47
 #, kde-format
@@ -598,7 +599,7 @@ msgstr "Neatkarīgs no paneļa"
 #: app/ActionMan/addplaceholderpopup.cpp:57
 #, kde-format
 msgid "Choose executable..."
-msgstr "Izvēlieties izpilddatni..."
+msgstr "Izvēlieties izpilddatni…"
 
 #: app/ActionMan/addplaceholderpopup.cpp:142
 #, kde-format
@@ -617,7 +618,7 @@ msgstr "Nosaukums"
 
 #: app/ActionMan/useractionpage.cpp:38
 msgid "XML files (*.xml);;All files (*)"
-msgstr "XML datnes  (*.xml);;Visas datnes (*)"
+msgstr "XML datnes (*.xml);;Visas datnes (*)"
 
 #: app/ActionMan/useractionpage.cpp:55
 #, kde-format
@@ -627,22 +628,22 @@ msgstr "Izveidot jaunu lietotāja darbību"
 #: app/ActionMan/useractionpage.cpp:60
 #, kde-format
 msgid "Import useractions"
-msgstr "Importēt lietotāja darbību"
+msgstr "Importēt lietotāja darbības"
 
 #: app/ActionMan/useractionpage.cpp:65
 #, kde-format
 msgid "Export useractions"
-msgstr "Eksportēt lietotāja darbību"
+msgstr "Eksportēt lietotāja darbības"
 
 #: app/ActionMan/useractionpage.cpp:70
 #, kde-format
 msgid "Copy useractions to clipboard"
-msgstr "Kopēt lietotāja darbību starpliktuvē"
+msgstr "Kopēt lietotāja darbības starpliktuvē"
 
 #: app/ActionMan/useractionpage.cpp:75
 #, kde-format
 msgid "Paste useractions from clipboard"
-msgstr "Ielīmēt lietotāja darbību no starpliktuves"
+msgstr "Ielīmēt lietotāja darbības no starpliktuves"
 
 #: app/ActionMan/useractionpage.cpp:80
 #, kde-format
@@ -653,12 +654,12 @@ msgstr "Dzēst atlasītās lietotāja darbības"
 #, kde-format
 msgid ""
 "The current action has been modified. Do you want to apply these changes?"
-msgstr "Ir izmainīta pašreizējā darbība. Vai vēlaties izmaiņas pielietot?"
+msgstr "Pašreizējā darbība ir mainīta. Vai vēlaties lietot šīs izmaiņas?"
 
 #: app/ActionMan/useractionpage.cpp:208
 #, kde-format
 msgid "Are you sure that you want to remove all selected actions?"
-msgstr "Vai tiešām vēlaties noņemt atlasītās darbības?"
+msgstr "Vai tiešām vēlaties noņemt visas atlasītās darbības?"
 
 #: app/ActionMan/useractionpage.cpp:209
 #, kde-format
@@ -719,21 +720,20 @@ msgid "Downloading remote files"
 msgstr "Lejupielādē attālās datnes"
 
 #: app/Archive/abstractthreadedjob.cpp:388
-#, fuzzy, kde-format
-#| msgid "Expander: temporary file could not be opened (%1)"
+#, kde-format
 msgctxt "%1=temporary file name"
 msgid "The temporary file \"%1\" could not be opened."
-msgstr "Paplašinātājs: neizdodas atvērt pagaidu datni (%1)"
+msgstr "Neizdevās atvērt pagaidu datni „%1“."
 
 #: app/Archive/abstractthreadedjob.cpp:499
 #, kde-format
 msgid "Counting files"
-msgstr "Aprēķina datnes"
+msgstr "Skaita datnes"
 
 #: app/Archive/abstractthreadedjob.cpp:528
 #, kde-format
 msgid "Uploading to remote destination"
-msgstr "Augšupielādē attālās vietas"
+msgstr "Augšupielādē uz attālo galamērķi"
 
 #: app/Archive/abstractthreadedjob.cpp:649
 #, kde-format
@@ -804,23 +804,23 @@ msgstr "Apstrādātās datnes"
 #: app/Archive/packjob.cpp:67
 #, kde-format
 msgid "Error while packing"
-msgstr "Kļūda pakojot"
+msgstr "Kļūda, pakojot"
 
 #: app/Archive/packjob.cpp:107
 #, kde-format
 msgctxt "%1=archive filename"
 msgid "%1, test failed."
-msgstr "„%1“ pārbaude neizdevās"
+msgstr "„%1“ — pārbaude neizdevās."
 
 #: app/Archive/packjob.cpp:112
 #, kde-format
 msgid "Archive tests passed."
-msgstr "Arhīvs ir pārbaudīts"
+msgstr "Arhīva pārbaude izdevās."
 
 #: app/Archive/packjob.cpp:154
 #, kde-format
 msgid "Error while unpacking"
-msgstr "Kļūda izpakojot"
+msgstr "Kļūda, izpakojot"
 
 #: app/BookMan/kraddbookmarkdlg.cpp:28 app/kractions.cpp:286
 #, kde-format
@@ -840,7 +840,7 @@ msgstr "URL:"
 #: app/BookMan/kraddbookmarkdlg.cpp:49
 #, kde-format
 msgid "Create in:"
-msgstr "Izveidot:"
+msgstr "Izveidot mapē:"
 
 #: app/BookMan/kraddbookmarkdlg.cpp:73 app/BookMan/kraddbookmarkdlg.cpp:142
 #: app/Panel/panelfunc.cpp:686
@@ -888,7 +888,7 @@ msgstr "BookMan II"
 #: app/BookMan/krbookmarkhandler.cpp:80
 #, kde-format
 msgid "Type to search..."
-msgstr "Rakstiet, lai meklētu..."
+msgstr "Rakstiet, lai meklētu…"
 
 #: app/BookMan/krbookmarkhandler.cpp:248 app/BookMan/krbookmarkhandler.cpp:390
 #: app/Konfigurator/kgcolors.cpp:674 app/Konfigurator/kgcolors.cpp:698
@@ -917,7 +917,7 @@ msgstr "trūkst birkas „%1“"
 #: app/BookMan/krbookmarkhandler.cpp:381
 #, kde-format
 msgid "%1 does not seem to be a valid bookmarks file"
-msgstr "Neizskatās, ka „%1“ ir derīga grāmatzīmju datni"
+msgstr "Neizskatās, ka „%1“ būtu derīga grāmatzīmju datne"
 
 #: app/BookMan/krbookmarkhandler.cpp:390
 #, kde-format
@@ -928,7 +928,7 @@ msgstr "Kļūda, lasot grāmatzīmju datni: %1"
 #: app/Dialogs/popularurls.cpp:283
 #, kde-format
 msgid "Popular URLs"
-msgstr "Populāras URL"
+msgstr "Populārie URL"
 
 #: app/BookMan/krbookmarkhandler.cpp:860
 #, kde-format
@@ -961,10 +961,9 @@ msgstr "Dzēst"
 
 #: app/Dialogs/checksumdlg.cpp:94 app/Dialogs/checksumdlg.cpp:100
 #: app/KrViewer/lister.cpp:1346 app/Panel/panelfunc.cpp:542
-#, fuzzy, kde-format
-#| msgid "Expander: temporary file could not be opened (%1)"
+#, kde-format
 msgid "A temporary file with the template \"%1\" could not be opened."
-msgstr "Paplašinātājs: neizdodas atvērt pagaidu datni (%1)"
+msgstr "Neizdevās atvērt pagaidu datni ar veidni „%1“."
 
 #: app/Dialogs/checksumdlg.cpp:121
 #, kde-format
@@ -984,7 +983,7 @@ msgstr "Kļūda, nolasot „stdout“ vai „stderr“"
 #: app/Dialogs/checksumdlg.cpp:193
 #, kde-format
 msgid "Please wait..."
-msgstr "Uzgaidiet..."
+msgstr "Uzgaidiet…"
 
 #: app/Dialogs/checksumdlg.cpp:211
 #, kde-format
@@ -1003,12 +1002,12 @@ msgstr "Veido kontrolsummas"
 #: app/Dialogs/checksumdlg.cpp:261
 #, kde-format
 msgid "Create Checksums"
-msgstr "Veido kontrolsummas"
+msgstr "Izveidot kontrolsummas"
 
 #: app/Dialogs/checksumdlg.cpp:263
 #, kde-format
 msgid "About to calculate checksum for the following files or folders:"
-msgstr "Programma grasās aprēķināt kontrolsummu šīm datnēm vai mapēm:"
+msgstr "Lietotne grasās aprēķināt kontrolsummu šīm datnēm vai mapēm:"
 
 #: app/Dialogs/checksumdlg.cpp:276
 #, kde-format
@@ -1029,7 +1028,7 @@ msgstr "Datne"
 #: app/Dialogs/checksumdlg.cpp:302 app/Dialogs/checksumdlg.cpp:502
 #, kde-format
 msgid "Hash"
-msgstr "Jaucējkods"
+msgstr "Jaucējvērtība"
 
 #: app/Dialogs/checksumdlg.cpp:305
 #, kde-format
@@ -1039,7 +1038,7 @@ msgstr "Saņemtās kļūdas:"
 #: app/Dialogs/checksumdlg.cpp:311
 #, kde-format
 msgid "Save one checksum file for each source file"
-msgstr "Salabāt vienu kontrolsummas datni katrai avota datnei"
+msgstr "Saglabāt atsevišķu kontrolsummas datni katrai avota datnei"
 
 #: app/Dialogs/checksumdlg.cpp:344
 #, kde-format
@@ -1059,7 +1058,7 @@ msgstr "Kontrolsummas ir izveidotas"
 #: app/Dialogs/checksumdlg.cpp:389
 #, kde-format
 msgid "Saving checksum files..."
-msgstr "Saglabā kontrolsummu datnes..."
+msgstr "Saglabā kontrolsummu datnes…"
 
 #: app/Dialogs/checksumdlg.cpp:393
 #, kde-format
@@ -1079,7 +1078,7 @@ msgstr "Pārbauda kontrolsummas"
 #: app/Dialogs/checksumdlg.cpp:475
 #, kde-format
 msgid "Verify Checksum File"
-msgstr "Pārbauda kontrolsummas datni"
+msgstr "Pārbaudīt kontrolsummas datni"
 
 #: app/Dialogs/checksumdlg.cpp:477
 #, kde-format
@@ -1094,7 +1093,7 @@ msgstr "Kontrolsummas datne:"
 #: app/Dialogs/checksumdlg.cpp:512
 #, kde-format
 msgid "Verify Result"
-msgstr "Pārbauda rezultātu"
+msgstr "Pārbaudes rezultāts"
 
 #: app/Dialogs/checksumdlg.cpp:517
 #, kde-format
@@ -1104,7 +1103,7 @@ msgstr "Rezultāta izvade:"
 #: app/Dialogs/checksumdlg.cpp:553
 #, kde-format
 msgid "Errors were detected while verifying the checksums"
-msgstr "Pārbaudot kontrolsummas, konstatēti rezultāti"
+msgstr "Pārbaudot kontrolsummas, konstatētas kļūdas"
 
 #: app/Dialogs/checksumdlg.cpp:553
 #, kde-format
@@ -1159,13 +1158,13 @@ msgid ""
 "Notice that the line in which you edit the mask has its own history, you can "
 "scroll it, if needed."
 msgstr ""
-"Iepriekš definēta atlase ir datņu maska, norādot biežāk lietotās.\n"
-"Daži piemēri: \"*.c, *.h\", \"*.c, *.o\" un citi.\n"
-"Varat pievienot šīs maskas saraksta, tās ierakstot un spiežot uz „Pievienot“ "
-"pogas.\n"
-"Dzēšana noņem iepriekš definēto atlasi, bet „Notīrīt“ noņem visu.\n"
-"Ievērojiet, ka rindai, kurā rediģējat masku, ir sava vēsture, kurā varat "
-"ritināt."
+"Iepriekš definēta atlase ir datņu maska, ko lietojat bieži.\n"
+"Daži piemēri: „*.c, *.h“, „*.c, *.o“ u. c.\n"
+"Šīs maskas varat pievienot sarakstam, tās ierakstot un nospiežot pogu "
+"„Pievienot“.\n"
+"„Dzēst“ noņem iepriekš definēto atlasi, bet „Notīrīt“ noņem tās visas.\n"
+"Ievērojiet, ka rindai, kurā rediģējat masku, ir sava vēsture, ko vajadzības "
+"gadījumā varat ritināt."
 
 #: app/Dialogs/krmaskchoice.cpp:79
 #, kde-format
@@ -1190,7 +1189,7 @@ msgstr "Notīrīt"
 #: app/Dialogs/krmaskchoice.cpp:90
 #, kde-format
 msgid "Clears the entire list of selections"
-msgstr "Notīra visu saraksti no atlasēm"
+msgstr "Notīra visu atlašu sarakstu"
 
 #: app/Dialogs/krpleasewait.cpp:34
 #, kde-format
@@ -1235,7 +1234,7 @@ msgstr "Jauns tīkla savienojums"
 #: app/Dialogs/newftpgui.cpp:61
 #, kde-format
 msgid "About to connect to..."
-msgstr "Grasās savienoties ar..."
+msgstr "Grasās savienoties ar…"
 
 #: app/Dialogs/newftpgui.cpp:66
 #, kde-format
@@ -1255,7 +1254,7 @@ msgstr "Ports:"
 #: app/Dialogs/newftpgui.cpp:102
 #, kde-format
 msgid "Username:"
-msgstr "Lietotājvārds"
+msgstr "Lietotājvārds:"
 
 #: app/Dialogs/newftpgui.cpp:104
 #, kde-format
@@ -1276,9 +1275,9 @@ msgstr "Pakot „%1“"
 #, kde-format
 msgid "Pack %1 file"
 msgid_plural "Pack %1 files"
-msgstr[0] "Pakot „%1“ datni"
-msgstr[1] "Pakot „%1“ datnes"
-msgstr[2] "Pakot „%1“ datņu"
+msgstr[0] "Pakot %1 datni"
+msgstr[1] "Pakot %1 datnes"
+msgstr[2] "Pakot %1 datņu"
 
 #: app/Dialogs/packgui.cpp:100
 #, kde-format
@@ -1348,12 +1347,12 @@ msgstr "Komandrindas parametri:"
 #: app/Dialogs/packguibase.cpp:282 app/Dialogs/packguibase.cpp:323
 #, kde-format
 msgid "&Advanced >>"
-msgstr "&Paplašināti >>"
+msgstr "&Papildu >>"
 
 #: app/Dialogs/packguibase.cpp:323
 #, kde-format
 msgid "&Advanced <<"
-msgstr "&Paplašināti <<"
+msgstr "&Papildu <<"
 
 #: app/Dialogs/packguibase.cpp:342
 #, kde-format
@@ -1387,7 +1386,7 @@ msgid ""
 "A switch must start with '-'."
 msgstr ""
 "Nederīgs komandrindas parametrs.\n"
-"Parametram ir jāsākas ar '-'."
+"Parametram ir jāsākas ar „-“."
 
 #: app/Dialogs/packguibase.cpp:460
 #, kde-format
@@ -1410,7 +1409,7 @@ msgstr ""
 #: app/Dialogs/popularurls.cpp:89
 #, kde-format
 msgid "The saved 'Popular URLs' are invalid. The list will be cleared."
-msgstr "Saglabātās „Populārās URL“ ir nederīgas. Sarakstu programma notīrīs."
+msgstr "Saglabātie „Populārie URL“ ir nederīgi. Saraksts tiks notīrīts."
 
 #: app/Dialogs/popularurls.cpp:300
 #, kde-format
@@ -1420,7 +1419,7 @@ msgstr "&Meklēt:"
 #: app/DiskUsage/diskusage.cpp:97
 #, kde-format
 msgid "Loading Usage Information"
-msgstr "Ielādē lietotāja informāciju"
+msgstr "Ielādē lietojuma informāciju"
 
 #: app/DiskUsage/diskusage.cpp:101
 #, kde-format
@@ -1440,7 +1439,7 @@ msgstr "Kopējais izmērs:"
 #: app/DiskUsage/diskusage.cpp:237
 #, kde-format
 msgid "Loading the disk usage information..."
-msgstr "Ielādē diska lietojuma informāciju..."
+msgstr "Ielādē diska lietojuma informāciju…"
 
 #: app/DiskUsage/diskusage.cpp:403
 #, kde-format
@@ -1478,12 +1477,12 @@ msgstr "Vai tiešām vēlaties dzēst šo vienumu?"
 #: app/Panel/panelfunc.cpp:925
 #, kde-format
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: app/DiskUsage/diskusage.cpp:605 plugins/krarc/krarc.cpp:640
 #, kde-format
 msgid "Deleting %1..."
-msgstr "Dzēš „%1“..."
+msgstr "Dzēš „%1“…"
 
 #: app/DiskUsage/diskusage.cpp:719
 #, kde-format
@@ -1513,7 +1512,7 @@ msgstr "Jauna meklēšana"
 #: app/DiskUsage/diskusage.cpp:767 app/DiskUsage/diskusagegui.cpp:57
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: app/DiskUsage/diskusage.cpp:771
 #, kde-format
@@ -1554,7 +1553,7 @@ msgstr "Iepriekšējais"
 #: app/Konfigurator/kgpanel.cpp:421
 #, kde-format
 msgid "View"
-msgstr "Skatīt"
+msgstr "Skats"
 
 #: app/DiskUsage/diskusage.cpp:1037
 #, kde-format
@@ -1741,9 +1740,9 @@ msgstr "Grupa"
 #, kde-format
 msgid "%1 file: ~ %2"
 msgid_plural "%1 files: ~ %2"
-msgstr[0] "%1 datne: — %2"
-msgstr[1] "%1 datnes: — %2"
-msgstr[2] "%1 datņu: — %2"
+msgstr[0] "%1 datne: ~ %2"
+msgstr[1] "%1 datnes: ~ %2"
+msgstr[2] "%1 datņu: ~ %2"
 
 #: app/DiskUsage/radialMap/segmentTip.cpp:120
 #, kde-format
@@ -1781,13 +1780,13 @@ msgid ""
 "<qt>The folder at <i>'%1'</i> will be <b>recursively</b> and <b>permanently</"
 "b> deleted.</qt>"
 msgstr ""
-"<qt>Mapi, kas atrodas <i>„%1“</i>, programma <b>rekursīvi</b> un "
+"<qt>Mapi, kas atrodas <i>„%1“</i>, lietotne <b>rekursīvi</b> un "
 "<b>neatgriezeniski</b> dzēsīs.</qt>"
 
 #: app/DiskUsage/radialMap/widgetEvents.cpp:188
 #, kde-format
 msgid "<qt><i>'%1'</i> will be <b>permanently</b> deleted.</qt>"
-msgstr "<qt><i>„%1“</i> <b>neatgriezeniski</b> dzēsīs.</qt>"
+msgstr "<qt>Lietotne <b>neatgriezeniski</b> dzēsīs <i>„%1“</i>.</qt>"
 
 #: app/FileSystem/defaultfilesystem.cpp:149
 #, kde-format
@@ -1797,12 +1796,12 @@ msgstr "Informācija par vietu ir izslēgta"
 #: app/FileSystem/defaultfilesystem.cpp:156
 #, kde-format
 msgid "No space information on non-local filesystems"
-msgstr "Nav informācijas par vietu ne lokālās datņu sistēmās"
+msgstr "Nav informācijas par vietu nelokālās datņu sistēmās"
 
 #: app/FileSystem/defaultfilesystem.cpp:184
 #, kde-format
 msgid "Space information unavailable"
-msgstr "Informāciju par vietu nav pieejama"
+msgstr "Informācija par vietu nav pieejama"
 
 #: app/FileSystem/defaultfilesystem.cpp:194
 #, kde-format
@@ -1964,32 +1963,32 @@ msgstr "&Nav mainīta pēc"
 #: app/Filter/advancedfilter.cpp:161
 #, kde-format
 msgid "Mod&ified in the last"
-msgstr "Mainīta &pirms vismaz"
+msgstr "Mainīta &pēdējās"
 
 #: app/Filter/advancedfilter.cpp:169 app/Filter/advancedfilter.cpp:184
 #, kde-format
 msgid "days"
-msgstr "dienām"
+msgstr "dienās"
 
 #: app/Filter/advancedfilter.cpp:170 app/Filter/advancedfilter.cpp:185
 #, kde-format
 msgid "weeks"
-msgstr "nedēļām"
+msgstr "nedēļās"
 
 #: app/Filter/advancedfilter.cpp:171 app/Filter/advancedfilter.cpp:186
 #, kde-format
 msgid "months"
-msgstr "mēnešiem"
+msgstr "mēnešos"
 
 #: app/Filter/advancedfilter.cpp:172 app/Filter/advancedfilter.cpp:187
 #, kde-format
 msgid "years"
-msgstr "gadiem"
+msgstr "gados"
 
 #: app/Filter/advancedfilter.cpp:180
 #, kde-format
 msgid "No&t modified in the last"
-msgstr "Na&v mainīta pirms vismaz"
+msgstr "Na&v mainīta pēdējās"
 
 #: app/Filter/advancedfilter.cpp:222
 #, kde-format
@@ -2070,7 +2069,7 @@ msgstr "Piezīme: „?“ ir aizstājējzīme"
 #: app/Filter/advancedfilter.cpp:468
 #, kde-format
 msgid "Invalid date entered."
-msgstr "Ierakstīts nederīgs datums"
+msgstr "Ierakstīts nederīgs datums."
 
 #: app/Filter/advancedfilter.cpp:469
 #, kde-format
@@ -2078,8 +2077,8 @@ msgid ""
 "The date %1 is not valid according to your locale. Please re-enter a valid "
 "date (use the date button for easy access)."
 msgstr ""
-"Ievērojot sistēmas lokāli „%1“, ierakstītais datums nav derīgs. Lūdzu, "
-"ierakstiet derīgu datumu (varat ērtībai izmantot datuma pogu)."
+"Datums „%1“ nav derīgs atbilstoši jūsu lokālei. Lūdzu, ierakstiet derīgu "
+"datumu (ērtībai varat izmantot datuma pogu)."
 
 #: app/Filter/advancedfilter.cpp:485
 #, kde-format
@@ -2098,7 +2097,7 @@ msgstr ""
 #: app/Filter/advancedfilter.cpp:506 app/Filter/advancedfilter.cpp:532
 #, kde-format
 msgid "Dates are inconsistent."
-msgstr "Datumi ir nesaderīgi"
+msgstr "Datumi ir nesaderīgi."
 
 #: app/Filter/advancedfilter.cpp:507
 #, kde-format
@@ -2116,8 +2115,9 @@ msgid ""
 "The date on top is later than the date on the bottom. Please re-enter the "
 "dates, so that the top date will be earlier than the bottom date."
 msgstr ""
-"Augstāk esošais datums ir vēlāks par zemāk esošo datumu. Lūdzu, ierakstiet "
-"datumu tā, lai augšā esošas datums būtu agrāks par zemāk esošo datumu."
+"Augšā esošais datums ir vēlāks par apakšā esošo datumu. Lūdzu, ierakstiet "
+"datumus vēlreiz, lai augšā esošais datums būtu agrāks par apakšā esošo "
+"datumu."
 
 #: app/Filter/filterdialog.cpp:23
 #, kde-format
@@ -2127,12 +2127,12 @@ msgstr "Krusader::Izvēlieties datnes"
 #: app/Filter/filtertabs.cpp:28
 #, kde-format
 msgid "&General"
-msgstr "&Pamata"
+msgstr "&Vispārīgi"
 
 #: app/Filter/filtertabs.cpp:33
 #, kde-format
 msgid "&Advanced"
-msgstr "P&aplašināti"
+msgstr "P&apildu"
 
 #: app/Filter/filtertabs.cpp:101
 #, kde-format
@@ -2169,7 +2169,7 @@ msgstr "Pēc izvēles"
 
 #: app/Filter/generalfilter.cpp:44
 msgid "Escape"
-msgstr "„Escape“ taustiņš"
+msgstr "Atsoļa secība"
 
 #: app/Filter/generalfilter.cpp:45
 msgid "TAB"
@@ -2222,23 +2222,21 @@ msgid ""
 "code>' is equivalent to '<code>*text*</code>'.</p>"
 msgstr ""
 "<p>Te ir definēts datņu nosaukumu filtrēšanas kritērijs.</p><p>Varat "
-"izmantot aizstājējzīmes. Vairākus paraugus varat atdalīt ar atstarpi "
-"(loģiskais OR jeb VAI), bet no meklēšanas izslēdzamos paraugus varat norādīt "
-"ar vertikālas līnijas simbolu.</p><p>Ja paraugs beidzas ar slīpsvītru "
-"(<code>*paraugs*/</code>), tas nozīmē, ka paraugs ir saistīts ar rekursīvu "
-"meklēšanu mapēs.<ul><li><code>paraugs</code> nozīmē, ka vēlaties meklēt "
-"datnes/mapes ar šādu nosaukumu, kādu satur <code>paraugs</code>, rekursīva "
-"meklēšana nozīmē, ka programma apskata visas apakšmapes neatkarīgi no "
-"<code>parauga</code>vērtības</li><li><code>paraugs/</code> nozīmē, ka meklē "
-"visas datnes/mapes, bet rekursīvā meklēšana apskata/izlaiž mapes, kuru "
-"nosaukums ir <code>paraugs</code></li></ul></p><p>„Krusader“ ļauj izmantot "
-"pēdiņas nosaukumiem, kas satur atstarpes. Filtrs <code>\"Programmu&nbsp;"
-"datnes\"</code> meklē visas datnes/mapes, kuru nosaukums ir "
-"<code>Programmu&nbsp;datnes</code>.</p><p>Piemēri:</p><ul><li><code>*.o</"
-"code></li><li><code>*.h *.c??</code></li><li><code>*.cpp *.h | *.moc.cpp</"
-"code></li><li><code>* | .svn/ .git/</code></li></ul><p><b>Ievērībai</b>: "
-"meklējot teksts „<code>teksts</code>“ ir vienāds ar „<code>*teksts*</code>“."
-"</p>"
+"izmantot aizstājējzīmes. Vairākus paraugus atdala ar atstarpi (loģiskais OR "
+"jeb VAI), bet no meklēšanas izslēdzamos paraugus var norādīt aiz vertikālās "
+"līnijas simbola.</p><p>Ja paraugs beidzas ar slīpsvītru (<code>*paraugs*/</"
+"code>), tas nozīmē, ka paraugs attiecas uz rekursīvu meklēšanu mapēs."
+"<ul><li><code>paraugs</code> — meklēt datnes/mapes, kuru nosaukums ir "
+"<code>paraugs</code>; rekursīvā meklēšana apskata visas apakšmapes "
+"neatkarīgi no <code>parauga</code> vērtības</li><li><code>paraugs/</code> — "
+"meklēt visas datnes/mapes, bet rekursīvā meklēšana apskata/izlaiž mapes, "
+"kuru nosaukums ir <code>paraugs</code></li></ul></p><p>Nosaukumiem, kas "
+"satur atstarpes, var izmantot pēdiņas. Filtrs <code>\"Program&nbsp;Files\"</"
+"code> atrod tās datnes/mapes, kuru nosaukums ir <code>Program&nbsp;Files</"
+"code>.</p><p>Piemēri:</p><ul><li><code>*.o</code></li><li><code>*.h *.c??</"
+"code></li><li><code>*.cpp *.h | *.moc.cpp</code></li><li><code>* | .svn/ ."
+"git/</code></li></ul><p><b>Ievērībai</b>: meklēšanas nosacījums "
+"„<code>teksts</code>“ ir tas pats, kas „<code>*teksts*</code>“.</p>"
 
 #: app/Filter/generalfilter.cpp:149
 #, kde-format
@@ -2294,7 +2292,7 @@ msgstr "Kodējums:"
 #, kde-format
 msgctxt "Default encoding"
 msgid "Default"
-msgstr "Noklusējums"
+msgstr "Noklusējuma"
 
 #: app/Filter/generalfilter.cpp:328
 #, kde-format
@@ -2342,13 +2340,13 @@ msgid ""
 "You can insert names with escaped spaces or quoted.\n"
 "Example: .git \"target build\" build\\ krusader"
 msgstr ""
-"Varat ierakstīt nosaukumus ar atzīmētām atstarpēm vai pēdiņās.\n"
+"Nosaukumus varat ierakstīt pēdiņās vai ar atsoļa secību pirms atstarpēm.\n"
 "Piemērs: .git \"target build\" build\\ krusader"
 
 #: app/Filter/generalfilter.cpp:576
 #, kde-format
 msgid "No search criteria entered."
-msgstr "Nav ierakstīts meklēšanas kritērijs"
+msgstr "Nav ierakstīts meklēšanas kritērijs."
 
 #: app/Filter/generalfilter.cpp:606
 #, kde-format
@@ -2435,7 +2433,7 @@ msgstr "Atvērt pieejamo multivides sarakstu"
 #, kde-format
 msgctxt "%1 is the mount point of the remote share"
 msgid "Remote Share [%1]"
-msgstr "Attālā koplietošana [%1]"
+msgstr "Attālais koplietojums [%1]"
 
 #: app/GUI/mediabutton.cpp:163
 #, kde-format
@@ -2510,13 +2508,13 @@ msgstr "Piemontēt"
 #: app/MountMan/kmountmangui.cpp:448 app/Panel/panelcontextmenu.cpp:234
 #, kde-format
 msgid "Unmount"
-msgstr "Nomontēt"
+msgstr "Atmontēt"
 
 #: app/GUI/mediabutton.cpp:345 app/MountMan/kmountmangui.cpp:455
 #: app/Panel/panelcontextmenu.cpp:238
 #, kde-format
 msgid "Eject"
-msgstr "Izņemt"
+msgstr "Izgrūst"
 
 #: app/GUI/mediabutton.cpp:477
 #, kde-format
@@ -2576,7 +2574,7 @@ msgid ""
 "Konsole:<br/>%1"
 msgstr ""
 "<b>Nevar izveidot iebūvēto termināli.</b><br>To varat novērst, instalējot "
-"„Konsole“:</br>%1"
+"„Konsole“:<br/>%1"
 
 #: app/JobMan/jobman.cpp:53
 #, kde-format
@@ -2606,7 +2604,7 @@ msgstr "Nav darbu"
 #: app/JobMan/jobman.cpp:172
 #, kde-format
 msgid "Play/Pause &Job"
-msgstr "Atskaņot/pauzēt &darbu"
+msgstr "Palaist/pauzēt &darbu"
 
 #: app/JobMan/jobman.cpp:190
 #, kde-format
@@ -2621,7 +2619,7 @@ msgstr "Darba rindas režīms"
 #: app/JobMan/jobman.cpp:198
 #, kde-format
 msgid "Run only one job in parallel"
-msgstr "Paralēli darbināt tikai vienu termināli"
+msgstr "Paralēli darbināt tikai vienu darbu"
 
 #: app/JobMan/jobman.cpp:210 app/JobMan/jobman.cpp:360
 #, kde-format
@@ -2680,7 +2678,7 @@ msgid "Move %1 file to trash"
 msgid_plural "Move %1 files to trash"
 msgstr[0] "Pārvietot %1 datni uz atkritni"
 msgstr[1] "Pārvietot %1 datnes uz atkritni"
-msgstr[2] "Pārvietot %1 datnes uz atkritni"
+msgstr[2] "Pārvietot %1 datņu uz atkritni"
 
 #: app/JobMan/krjob.cpp:24
 #, kde-format
@@ -2698,7 +2696,7 @@ msgstr[2] "Dzēst %1 datņu"
 #: app/JobMan/krjob.cpp:48
 #, kde-format
 msgid "Copy to %1"
-msgstr "Kopē uz „%1“"
+msgstr "Kopēt uz „%1“"
 
 #: app/JobMan/krjob.cpp:52
 #, kde-format
@@ -2717,7 +2715,7 @@ msgstr "Saitēt uz „%1“"
 #: app/Konfigurator/kgstartup.cpp:31 app/Konfigurator/konfigurator.cpp:122
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: app/Konfigurator/kgadvanced.cpp:37
 #, kde-format
@@ -2730,18 +2728,18 @@ msgid ""
 "When stepping into a folder which is defined as a mount point in the "
 "<b>fstab</b>, try mounting it with the defined parameters."
 msgstr ""
-"Ieejot mapē, kas <b>fstab</b>datnē ir definēta kā montēšanas punkts, mēģināt "
-"montēt ar noteiktajiem parametriem."
+"Ieejot mapē, kas <b>fstab</b> datnē ir definēta kā montēšanas punkts, "
+"mēģināt to piemontēt ar definētajiem parametriem."
 
 #: app/Konfigurator/kgadvanced.cpp:45
 #, kde-format
 msgid "MountMan will not (un)mount the following mount-points:"
-msgstr "„MountMan“ nepiemontēs/nenomontēs šos montēšanas punktus:"
+msgstr "„MountMan“ nepiemontēs/neatmontēs šos montēšanas punktus:"
 
 #: app/Konfigurator/kgadvanced.cpp:57
 #, kde-format
 msgid "Confirmations"
-msgstr "Apstiprinājums"
+msgstr "Apstiprinājumi"
 
 #: app/Konfigurator/kgadvanced.cpp:60
 #, kde-format
@@ -2775,7 +2773,7 @@ msgstr "Pārvieto datnes"
 #: app/Konfigurator/kgadvanced.cpp:71
 #, kde-format
 msgid "Confirm feed to listbox"
-msgstr "Apstiprina padošanu uz sarakstlodziņu"
+msgstr "Apstiprināt padošanu uz sarakstlodziņu"
 
 #: app/Konfigurator/kgadvanced.cpp:73
 #, kde-format
@@ -2783,7 +2781,7 @@ msgid ""
 "Ask for a result name when feeding items to the listbox. By default the "
 "standard value is used."
 msgstr ""
-"Jautāt, rezultāta nosaukumu, kad vienumus padod uz sarakstlodziņu. Pēc "
+"Jautāt rezultāta nosaukumu, kad vienumus padod uz sarakstlodziņu. Pēc "
 "noklusējuma izmanto standarta vērtību."
 
 #: app/Konfigurator/kgadvanced.cpp:74
@@ -2823,12 +2821,12 @@ msgstr "krarc ioslave"
 #: app/Konfigurator/kgarchives.cpp:42
 #, kde-format
 msgid "Enable Write Support"
-msgstr "Ieslēgt rakstīšanas atbalst"
+msgstr "Ieslēgt rakstīšanas atbalstu"
 
 #: app/Konfigurator/kgarchives.cpp:42
 #, kde-format
 msgid "Enable writing to archives using the krarc ioslave."
-msgstr "Ieslēgt rakstīšanu arhīvos, izmantojot „krarc ioslave“"
+msgstr "Ieslēgt rakstīšanu arhīvos, izmantojot „krarc ioslave“."
 
 #: app/Konfigurator/kgarchives.cpp:47
 #, kde-format
@@ -2876,7 +2874,7 @@ msgstr "Pirms atpakošanas arhīvu pārbaudīt"
 msgid ""
 "Some corrupted archives might cause a crash; therefore, testing is suggested."
 msgstr ""
-"Bojāti arhīvi var izraisīt programmas avarēšanu, tāpēc ir ieteicams veikt "
+"Bojāti arhīvi var izraisīt lietotnes avarēšanu, tāpēc ir ieteicams veikt "
 "pārbaudi."
 
 #: app/Konfigurator/kgarchives.cpp:111 app/Konfigurator/kggeneral.cpp:308
@@ -2888,7 +2886,7 @@ msgstr "Meklēšanas rezultāti"
 #: app/Konfigurator/kgarchives.cpp:112
 #, kde-format
 msgid "Searching for packers..."
-msgstr "Meklē pakotājus..."
+msgstr "Meklē pakotājus…"
 
 #: app/Konfigurator/kgarchives.cpp:114
 #, kde-format
@@ -2899,44 +2897,36 @@ msgstr ""
 "(piemēram, „/usr/bin“)"
 
 #: app/Konfigurator/kgcolors.cpp:60
-#, fuzzy, kde-format
-#| msgid "Use the default KDE colors"
+#, kde-format
 msgid "Use KDE Plasma's default colors"
-msgstr "Izmantot noklusējuma KDE krāsas"
+msgstr "Izmantot KDE Plasma noklusējuma krāsas"
 
 #: app/Konfigurator/kgcolors.cpp:63
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>Use KDE's global color configuration.</p><p><i>KDE System Settings -> "
-#| "Application Appearance  -> Colors</i></p>"
+#, kde-format
 msgid ""
 "<p>Use KDE Plasma's global color configuration.</p><p><i>KDE Plasma System "
 "Settings -> Appearance & Style -> Colors & Themes -> Colors</i></p>"
 msgstr ""
-"<p>Izmantot KDE globālās krāsas konfigurāciju.</p><p><i>KDE sistēmas "
-"iestatījumi —> Izskats un stils —> Programmu stils</i></p>"
+"<p>Izmantot KDE Plasma globālo krāsu konfigurāciju.</p><p><i>KDE Plasma "
+"sistēmas iestatījumi -> Izskats un stils -> Krāsas un motīvi -> Krāsas</i></"
+"p>"
 
 #: app/Konfigurator/kgcolors.cpp:68
 #, kde-format
 msgid "Use alternate background color"
-msgstr "Izmantot mijmaiņas fona krāsu"
+msgstr "Izmantot alternatīvo fona krāsu"
 
 #: app/Konfigurator/kgcolors.cpp:70
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>The <b>background color</b> and the <b>alternate background</b> color "
-#| "alternates line by line.</p><p>When you don't use the <i>KDE default "
-#| "colors</i>, you can configure the alternate colors in the <i>colors</i> "
-#| "box.</p>"
+#, kde-format
 msgid ""
 "<p>The <b>background color</b> and the <b>alternate background</b> color "
 "alternates line by line.</p><p>When you don't use <i>KDE Plasma's default "
 "colors</i>, you can configure the alternate colors in the <i>colors</i> box."
 "</p>"
 msgstr ""
-"<p><b>Fona krāsa</b> un <b>mijmaiņas fona</b> krāsa savstarpēji mainās katrā "
-"rindiņā.</p><p>Kad nelietojat <i>KDE noklusējuma krāsas</i>, varat "
-"konfigurēt alternatīvās krāsas <i>krāsu</i> lauciņā.</p>"
+"<p><b>Fona krāsa</b> un <b>alternatīvā fona</b> krāsa mijas pa rindiņām.</"
+"p><p>Ja neizmantojat <i>KDE Plasma noklusējuma krāsas</i>, alternatīvās "
+"krāsas varat konfigurēt lauciņā <i>Krāsas</i>.</p>"
 
 #: app/Konfigurator/kgcolors.cpp:75
 #, kde-format
@@ -2944,19 +2934,15 @@ msgid "Show current item even if not focused"
 msgstr "Rādīt pašreizējo vienumu pat tad, ja nav fokusēts"
 
 #: app/Konfigurator/kgcolors.cpp:77
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>Shows the last cursor position in the non active list panel.</"
-#| "p><p>This option is only available when you don't use the <i>KDE default "
-#| "colors</i>.</p>"
+#, kde-format
 msgid ""
 "<p>Shows the last cursor position in the non active list panel.</p><p>This "
 "option is only available when you don't use <i>KDE Plasma's default colors</"
 "i>.</p>"
 msgstr ""
-"<p>Rādīt pēdējo kursora atrašanās vietu neaktīvajā saraksta panelī</p><p>Šī "
-"opcija ir pieejama tikai tad, kad neizmantojat <i>KDE noklusējuma krāsas</i>."
-"</p>"
+"<p>Rāda pēdējo kursora atrašanās vietu neaktīvajā saraksta panelī.</p><p>Šī "
+"opcija ir pieejama tikai tad, ja neizmantojat <i>KDE Plasma noklusējuma "
+"krāsas</i>.</p>"
 
 #: app/Konfigurator/kgcolors.cpp:82
 #, kde-format
@@ -2969,7 +2955,7 @@ msgid ""
 "<p>The colors of the inactive panel are calculated by a dim color and a dim "
 "factor.</p>"
 msgstr ""
-"<p>Neaktīvā paneļa krāsas programma aprēķinās pēc aptumšotās krāsas un "
+"<p>Neaktīvā paneļa krāsas lietotne aprēķinās pēc aptumšotās krāsas un "
 "aptumšošanas koeficienta.</p>"
 
 #: app/Konfigurator/kgcolors.cpp:101 app/Konfigurator/kgcolors.cpp:360
@@ -3018,7 +3004,7 @@ msgstr "Simboliskas saites priekšplāns:"
 #: app/Konfigurator/kgcolors.cpp:123 app/Konfigurator/kgcolors.cpp:182
 #, kde-format
 msgid "Invalid symlink foreground:"
-msgstr "Nederīgs sistēmas saites priekšplāns:"
+msgstr "Nederīgas simboliskās saites priekšplāns:"
 
 #: app/Konfigurator/kgcolors.cpp:124 app/Konfigurator/kgcolors.cpp:187
 #, kde-format
@@ -3034,7 +3020,7 @@ msgstr "Tāds pats, kāds fons"
 #: app/Konfigurator/kgcolors.cpp:126 app/Konfigurator/kgcolors.cpp:190
 #, kde-format
 msgid "Alternate background:"
-msgstr "Mijmaiņas fons:"
+msgstr "Alternatīvais fons:"
 
 #: app/Konfigurator/kgcolors.cpp:127 app/Konfigurator/kgcolors.cpp:196
 #, kde-format
@@ -3054,7 +3040,7 @@ msgstr "Tāds pats, kāds alt. fons"
 #: app/Konfigurator/kgcolors.cpp:131 app/Konfigurator/kgcolors.cpp:211
 #, kde-format
 msgid "Alternate selected background:"
-msgstr "Mijmainīt atlasīto fonu:"
+msgstr "Atlasītais alternatīvais fons:"
 
 #: app/Konfigurator/kgcolors.cpp:133 app/Konfigurator/kgcolors.cpp:209
 #, kde-format
@@ -3075,12 +3061,12 @@ msgstr "Neizmanto"
 #: app/Konfigurator/kgcolors.cpp:137 app/Konfigurator/kgcolors.cpp:217
 #, kde-format
 msgid "Same as selected foreground"
-msgstr "Tāda pati, kā priekšplānam"
+msgstr "Tāda pati kā atlasītajam priekšplānam"
 
 #: app/Konfigurator/kgcolors.cpp:138 app/Konfigurator/kgcolors.cpp:221
 #, kde-format
 msgid "Selected current foreground:"
-msgstr "Atlasītais pašreizējais priekšplāns"
+msgstr "Atlasītais pašreizējais priekšplāns:"
 
 #: app/Konfigurator/kgcolors.cpp:139 app/Konfigurator/kgcolors.cpp:227
 #, kde-format
@@ -3090,12 +3076,12 @@ msgstr "Pašreizējais fons:"
 #: app/Konfigurator/kgcolors.cpp:140
 #, kde-format
 msgid "Rename foreground:"
-msgstr "Pārdēvēt priekšplānu:"
+msgstr "Pārdēvēšanas priekšplāns:"
 
 #: app/Konfigurator/kgcolors.cpp:141
 #, kde-format
 msgid "Rename background:"
-msgstr "Pārdēvēt fonu:"
+msgstr "Pārdēvēšanas fons:"
 
 #: app/Konfigurator/kgcolors.cpp:151
 #, kde-format
@@ -3212,22 +3198,22 @@ msgstr "Ātrā meklēšana, neatbilsme fonā:"
 #: app/Konfigurator/kgcolors.cpp:321
 #, kde-format
 msgid "Statusbar, active foreground:"
-msgstr "Statusa josla, aktīvais priekšplānā:"
+msgstr "Aktīvā statusa josla, priekšplāns:"
 
 #: app/Konfigurator/kgcolors.cpp:327
 #, kde-format
 msgid "Statusbar, active background:"
-msgstr "Statusa josla, aktīvais fonā:"
+msgstr "Aktīvā statusa josla, fons:"
 
 #: app/Konfigurator/kgcolors.cpp:333
 #, kde-format
 msgid "Statusbar, inactive foreground:"
-msgstr "Statusa josla, neaktīvais priekšplānā:"
+msgstr "Neaktīvā statusa josla, priekšplāns:"
 
 #: app/Konfigurator/kgcolors.cpp:339
 #, kde-format
 msgid "Statusbar, inactive background:"
-msgstr "Statusa josla, neaktīvais fonā:"
+msgstr "Neaktīvā statusa josla, fons:"
 
 #: app/Konfigurator/kgcolors.cpp:352 app/Konfigurator/kgpanel.cpp:826
 #: app/Panel/panelcontextmenu.cpp:135
@@ -3238,7 +3224,7 @@ msgstr "Priekšskatījums"
 #: app/Konfigurator/kgcolors.cpp:376
 #, kde-format
 msgid "Import color-scheme"
-msgstr "Importēt krāsu shēma"
+msgstr "Importēt krāsu shēmu"
 
 #: app/Konfigurator/kgcolors.cpp:378
 #, kde-format
@@ -3278,7 +3264,7 @@ msgstr "Simboliskā saite"
 #: app/Konfigurator/kgcolors.cpp:562
 #, kde-format
 msgid "Application"
-msgstr "Programma"
+msgstr "Lietotne"
 
 #: app/Konfigurator/kgcolors.cpp:564
 #, kde-format
@@ -3333,7 +3319,7 @@ msgstr "Norādiet krāsu shēmas datni"
 #: app/Konfigurator/kgcolors.cpp:674
 #, kde-format
 msgid "Error: unable to read from file"
-msgstr "Kļūda: nespēja nolasīt no datnes"
+msgstr "Kļūda: nevar nolasīt datni"
 
 #: app/Konfigurator/kgcolors.cpp:685
 #, kde-format
@@ -3386,7 +3372,7 @@ msgid ""
 "If checked, each file will open in a separate window, otherwise, the viewer "
 "will work in a single, tabbed mode"
 msgstr ""
-"Ja atzīmēts, programma katru datni atvērs atsevišķā logā, pretējā gadījumā "
+"Ja atzīmēts, lietotne katru datni atvērs atsevišķā logā, pretējā gadījumā "
 "skatītājs darbosies vienā logā — cilnēs"
 
 #: app/Konfigurator/kggeneral.cpp:81
@@ -3450,7 +3436,7 @@ msgstr "Uzskaitītāja režīms"
 #: app/Konfigurator/kggeneral.cpp:108
 #, kde-format
 msgid "View the file with lister (for huge text files)"
-msgstr "Apskata datni ar uzskaitītāju (milzīgām teksta datnēm)"
+msgstr "Skatīt datni ar uzskaitītāju (milzīgām teksta datnēm)"
 
 #: app/Konfigurator/kggeneral.cpp:116
 #, kde-format
@@ -3467,7 +3453,7 @@ msgstr ""
 #: app/Konfigurator/kggeneral.cpp:125
 #, kde-format
 msgid "If a text file is bigger than this size then lister will be used."
-msgstr "Ja teksta datne ir lielāka par tās izmēru, tad izmantos uzskaitītāju."
+msgstr "Ja teksta datne ir lielāka par šo izmēru, tiks izmantots uzskaitītājs."
 
 #: app/Konfigurator/kggeneral.cpp:126
 #, kde-format
@@ -3496,7 +3482,7 @@ msgid ""
 "editor"
 msgstr ""
 "Padoms: izmantojiet „iekšējo redaktoru“, ja vēlaties izmantot „Krusader“ "
-"programmā iebūvēto ātro redaktoru"
+"lietotnē iebūvēto ātro redaktoru"
 
 #: app/Konfigurator/kggeneral.cpp:159
 #, kde-format
@@ -3521,7 +3507,7 @@ msgstr "Parādīt brīdinājumu, kad mēģināt aizvērt pamata logu."
 #: app/Konfigurator/kggeneral.cpp:229
 #, kde-format
 msgid "Show and close to tray"
-msgstr "Rādīt un aizvērt sistēmas ikonu joslāuz "
+msgstr "Rādīt sistēmas ikonu joslā un aizvērt uz to"
 
 #: app/Konfigurator/kggeneral.cpp:231
 #, kde-format
@@ -3529,7 +3515,7 @@ msgid ""
 "Show an icon in the system tray and keep running in the background when the "
 "window is closed."
 msgstr ""
-"Rādīt ikonu sistēmas ikonu joslā, un, aizverot logu, programmu paturēt fonā "
+"Rādīt ikonu sistēmas ikonu joslā, un, aizverot logu, lietotni paturēt fonā "
 "ieslēgtu."
 
 #: app/Konfigurator/kggeneral.cpp:240
@@ -3555,7 +3541,7 @@ msgstr "Pārvietot uz atkritni"
 #: app/Konfigurator/kggeneral.cpp:261
 #, kde-format
 msgid "Files will be moved to trash when deleted."
-msgstr "Datnes dzēšot „Krusader“ pārvietos uz atkritni"
+msgstr "Dzēšot datnes, tās tiks pārvietotas uz atkritni."
 
 #: app/Konfigurator/kggeneral.cpp:262
 #, kde-format
@@ -3565,7 +3551,7 @@ msgstr "Dzēst datnes"
 #: app/Konfigurator/kggeneral.cpp:262
 #, kde-format
 msgid "Files will be permanently deleted."
-msgstr "Datnes neatgriezeniski dzēsīs"
+msgstr "Datnes tiks neatgriezeniski dzēstas."
 
 #: app/Konfigurator/kggeneral.cpp:271 app/Panel/panelcontextmenu.cpp:157
 #, kde-format
@@ -3583,8 +3569,8 @@ msgid ""
 "When checked, whenever the panel is changed (for example, by pressing Tab), "
 "Krusader changes the current folder in the embedded terminal."
 msgstr ""
-"Ja atzīmēts, tad katru reizi, kad pārslēgsiet paneli (piemēram, spiedīsiet "
-"„Tab“ taustiņu), „Krusader“ mainīs atvērto vietu iebūvētajā terminālī."
+"Ja atzīmēts, tad katru reizi, kad pārslēgsiet paneli (piemēram, nospiežot "
+"taustiņu „Tab“), „Krusader“ mainīs pašreizējo mapi iebūvētajā terminālī."
 
 #: app/Konfigurator/kggeneral.cpp:285
 #, kde-format
@@ -3598,13 +3584,13 @@ msgid ""
 "by executing 'cd' or 'popd' command), Krusader changes the current folder of "
 "active panel."
 msgstr ""
-"Kad atzīmēts, manot termināļa darba mapi (piemēram, izpildot „cd“ vai „popd“ "
-"komandu), „Krusader“ maina pašreizējā paneļa aktīvo mapi."
+"Ja atzīmēts, mainot termināļa darba mapi (piemēram, izpildot komandu „cd“ "
+"vai „popd“), „Krusader“ maina aktīvā paneļa pašreizējo mapi."
 
 #: app/Konfigurator/kggeneral.cpp:309
 #, kde-format
 msgid "Searching for tools..."
-msgstr "Meklēt rīkus..."
+msgstr "Meklē rīkus…"
 
 #: app/Konfigurator/kggeneral.cpp:311
 #, kde-format
@@ -3674,8 +3660,8 @@ msgid ""
 "When matching the select criteria, not only files will be selected, but also "
 "folders."
 msgstr ""
-"Meklējot atbilsmes atlasītajiem kritērijiem, atlasīs ne vien datnes, bet arī "
-"mapes."
+"Meklējot atlases kritērijiem atbilstošus vienumus, tiks atlasītas ne tikai "
+"datnes, bet arī mapes."
 
 #: app/Konfigurator/kgpanel.cpp:109
 #, kde-format
@@ -3703,12 +3689,12 @@ msgstr "Noņemt datņu atlasi pirms kopēšanas/pārvietošanas"
 msgid ""
 "Unselect files, which are to be copied/moved, before the operation starts."
 msgstr ""
-"Pirms darbības sākšanas noņemt datņu atlasi, kuras grasāties kopēt/pārvietot."
+"Pirms darbības sākuma noņemt atlasi datnēm, kuras grasāties kopēt/pārvietot."
 
 #: app/Konfigurator/kgpanel.cpp:122
 #, kde-format
 msgid "Filter dialog remembers settings"
-msgstr "Filtra lodziņš atceras iestatījumus"
+msgstr "Filtra dialoglodziņš atceras iestatījumus"
 
 #: app/Konfigurator/kgpanel.cpp:124
 #, kde-format
@@ -3716,7 +3702,7 @@ msgid ""
 "The filter dialog is opened with the last filter settings that where applied "
 "to the panel."
 msgstr ""
-"Filtra lodziņu atvērt ar tādiem filtra iestatījumiem, ko izmantojāt "
+"Filtra dialoglodziņu atvērt ar tādiem filtra iestatījumiem, ko izmantojāt "
 "iepriekšējā reizē."
 
 #: app/Konfigurator/kgpanel.cpp:134
@@ -3727,7 +3713,7 @@ msgstr "Cilnes"
 #: app/Konfigurator/kgpanel.cpp:142
 #, kde-format
 msgid "Use full path tab names"
-msgstr "Izmantot pilnus ciļņu nosaukumus"
+msgstr "Ciļņu nosaukumos rādīt pilnu ceļu"
 
 #: app/Konfigurator/kgpanel.cpp:144
 #, kde-format
@@ -3741,7 +3727,7 @@ msgstr ""
 #: app/Konfigurator/kgpanel.cpp:145
 #, kde-format
 msgid "Show close tab buttons"
-msgstr "Rādīt ciļņu aizvēršanas pogas."
+msgstr "Rādīt ciļņu aizvēršanas pogas"
 
 #: app/Konfigurator/kgpanel.cpp:145
 #, kde-format
@@ -3801,7 +3787,7 @@ msgstr "Aizvērt cilni ar dubultklikšķi."
 #: app/Konfigurator/kgpanel.cpp:154
 #, kde-format
 msgid "New tab button duplicates a tab"
-msgstr "Jaunas cilnes poga dublējas kā cilne"
+msgstr "Jaunas cilnes poga dublē cilni"
 
 #: app/Konfigurator/kgpanel.cpp:156
 #, kde-format
@@ -3809,8 +3795,8 @@ msgid ""
 "If checked, new tab button duplicates a tab, otherwise it opens a tab in "
 "home directory."
 msgstr ""
-"Ja atzīmēts, jaunas cilnes poga dublējas kā cilne, pretējā gadījumā atver "
-"cilni mājas mapē."
+"Ja atzīmēts, jaunas cilnes poga dublē cilni, pretējā gadījumā tā atver cilni "
+"mājas mapē."
 
 #: app/Konfigurator/kgpanel.cpp:163
 #, kde-format
@@ -3835,12 +3821,12 @@ msgstr "„Ctrl“+klikšķis"
 #: app/Konfigurator/kgpanel.cpp:177
 #, kde-format
 msgid "Duplicate active tab by clicking Ctrl/Alt+LMB"
-msgstr "Dublē aktīvo cilni, klikšķinot „Ctrl“/„Alt“+peles kreisā poga"
+msgstr "Dublē aktīvo cilni, klikšķinot ar „Ctrl“/„Alt“ + peles kreiso pogu"
 
 #: app/Konfigurator/kgpanel.cpp:187
 #, kde-format
 msgid "Tab Bar position:"
-msgstr "Cilnes joslas novietojums:"
+msgstr "Ciļņu joslas novietojums:"
 
 #: app/Konfigurator/kgpanel.cpp:190
 #, kde-format
@@ -3893,7 +3879,7 @@ msgstr ""
 #: app/Konfigurator/kgpanel.cpp:223
 #, kde-format
 msgid "Folder navigation with Right Arrow"
-msgstr "Pārvietošanās mapē ar labās bultas taustiņu"
+msgstr "Ieiešana mapē ar labās bultas taustiņu"
 
 #: app/Konfigurator/kgpanel.cpp:225
 #, kde-format
@@ -3948,12 +3934,12 @@ msgstr "Vienmēr rādīt meklēšanas joslu"
 #: app/Konfigurator/kgpanel.cpp:273
 #, kde-format
 msgid "Make bookmark search bar always visible"
-msgstr "Grāmatzīmju joslu padarīt vienmēr redzamu"
+msgstr "Grāmatzīmju meklēšanas joslu padarīt vienmēr redzamu"
 
 #: app/Konfigurator/kgpanel.cpp:277
 #, kde-format
 msgid "Search in special items"
-msgstr "Meklēt speciālos vienumus"
+msgstr "Meklēt arī speciālajos vienumos"
 
 #: app/Konfigurator/kgpanel.cpp:279
 #, kde-format
@@ -3961,13 +3947,13 @@ msgid ""
 "Bookmark search is also applied to special items in bookmark menu like "
 "Trash, Popular URLs, Jump Back, etc."
 msgstr ""
-"Grāmatzīmju meklēšana ir piemērojama speciālajiem vienumiem grāmatzīmju "
-"izvēlnē, piemēram, atkritnei, populārajām URL, iešanai atpakaļ u.c."
+"Grāmatzīmju meklēšana attiecas arī uz speciālajiem vienumiem grāmatzīmju "
+"izvēlnē, piemēram, atkritni, populārajiem URL, „Atgriezties“ u. c."
 
 #: app/Konfigurator/kgpanel.cpp:288
 #, kde-format
 msgid "Status/Totalsbar"
-msgstr "Statuss/lietojuma josla"
+msgstr "Statusa/kopsummu josla"
 
 #: app/Konfigurator/kgpanel.cpp:292
 #, kde-format
@@ -3982,7 +3968,7 @@ msgstr "Rādīt informāciju par brīvo vietu"
 #: app/Konfigurator/kgpanel.cpp:293
 #, kde-format
 msgid "Show free/total space on the device"
-msgstr "Rādīt informāciju par brīvo/aizņemto vietu ierīcē"
+msgstr "Rādīt brīvo/kopējo vietu ierīcē"
 
 #: app/Konfigurator/kgpanel.cpp:311
 #, kde-format
@@ -4009,7 +3995,7 @@ msgstr "Nosaka izkārtojums"
 #, kde-format
 msgctxt "Frame color"
 msgid "None"
-msgstr "Neviens"
+msgstr "Nav"
 
 #: app/Konfigurator/kgpanel.cpp:337
 #, kde-format
@@ -4032,7 +4018,7 @@ msgstr "Nosaka izkārtojums"
 #, kde-format
 msgctxt "Frame shape"
 msgid "None"
-msgstr "Nekas"
+msgstr "Nav"
 
 #: app/Konfigurator/kgpanel.cpp:347
 #, kde-format
@@ -4061,7 +4047,7 @@ msgstr "Nosaka izkārtojums"
 #, kde-format
 msgctxt "Frame shadow"
 msgid "None"
-msgstr "Nekas"
+msgstr "Nav"
 
 #: app/Konfigurator/kgpanel.cpp:359
 #, kde-format
@@ -4111,13 +4097,13 @@ msgid ""
 "The duration after a tooltip is shown for a file item, in milliseconds. Set "
 "a negative value to disable tooltips."
 msgstr ""
-"Datnes paskaidres rādīšanas ilgums milisekundēs. Iestatiet negatīvu vērtību, "
-"lai izslēgtu paskaidri."
+"Aizture milisekundēs, pēc kuras parāda datnes vienuma rīkpadomu. Iestatiet "
+"negatīvu vērtību, lai izslēgtu rīkpadomus."
 
 #: app/Konfigurator/kgpanel.cpp:451
 #, kde-format
 msgid "Tooltip delay (msec):"
-msgstr "Paskaidres ilgums (milisek.):"
+msgstr "Rīkpadoma aizture (ms):"
 
 #: app/Konfigurator/kgpanel.cpp:469
 #, kde-format
@@ -4162,8 +4148,7 @@ msgstr "Ielādēt lietotāja definētas mapju ikonas"
 #, kde-format
 msgid "Load the user defined folder icons (can cause decrease in performance)."
 msgstr ""
-"Ielādē lietotāja definētas mapju ikonas (var samazināt programmas "
-"veiktspēju)."
+"Ielādē lietotāja definētas mapju ikonas (var samazināt lietotnes veiktspēju)."
 
 #: app/Konfigurator/kgpanel.cpp:488
 #, kde-format
@@ -4233,7 +4218,7 @@ msgstr "Mapes vienmēr kārtot pēc nosaukuma"
 #: app/Konfigurator/kgpanel.cpp:545
 #, kde-format
 msgid "Folders are sorted by name, regardless of the sort column."
-msgstr "Mapes kārto pēc nosaukuma, neskatoties uz kārtošanas kolonnu."
+msgstr "Mapes kārto pēc nosaukuma neatkarīgi no kārtošanas kolonnas."
 
 #: app/Konfigurator/kgpanel.cpp:549
 #, kde-format
@@ -4330,7 +4315,7 @@ msgstr "Vienādības poga (=)"
 #: app/Konfigurator/kgpanel.cpp:642
 #, kde-format
 msgid "Changes the panel folder to the other panel folder."
-msgstr "Maina paneļa mapi uz citu paneļa mapi."
+msgstr "Maina paneļa mapi uz otra paneļa mapi."
 
 #: app/Konfigurator/kgpanel.cpp:643
 #, kde-format
@@ -4370,7 +4355,7 @@ msgstr "Pārslēgšanas poga sinhronizētai pārlūkošanai"
 #: app/Konfigurator/kgpanel.cpp:651
 #, kde-format
 msgid "Each folder change in the panel is also performed in the other panel."
-msgstr "Katras mapes izmaiņa panelī notiek arī otrā panelī."
+msgstr "Katra mapes maiņa panelī notiek arī otrā panelī."
 
 #: app/Konfigurator/kgpanel.cpp:676
 #, kde-format
@@ -4389,9 +4374,9 @@ msgid ""
 "key and click the left mouse button. Right-click menu is invoked using a "
 "short click on the right mouse button."
 msgstr ""
-"Datnes var atlasīt ar jebkuru peles taustiņu. Lai atlasītu vairāk nekā vienu "
-"datni, turiet nospiestu „Ctrl“ pogu un klikšķiniet ar peles kreiso pogu. "
-"Peles labā klikšķa izvēlni var izsaukt ar īsu peles labās pogas klikšķi."
+"Datnes var atlasīt ar jebkuru peles pogu. Lai atlasītu vairāk nekā vienu "
+"datni, turiet nospiestu taustiņu „Ctrl“ un klikšķiniet ar peles kreiso pogu. "
+"Labā klikšķa izvēlni var izsaukt ar īsu peles labās pogas klikšķi."
 
 #: app/Konfigurator/kgpanel.cpp:693
 #, kde-format
@@ -4405,9 +4390,9 @@ msgid ""
 "multiple files. Right-click menu is invoked using a short click on the right "
 "mouse button."
 msgstr ""
-"Kreisās peles pogas spiešana atlase datnes — varat klikšķināt un atlasīt "
-"vairākas datnes. Peles labās pogas izvēlni var izsaukt ar īsu peles labās "
-"pogas nospiešanu."
+"Peles kreisās pogas nospiešana atlasa datnes — varat klikšķināt un atlasīt "
+"vairākas datnes. Labā klikšķa izvēlni var izsaukt ar īsu peles labās pogas "
+"klikšķi."
 
 #: app/Konfigurator/kgpanel.cpp:697
 #, kde-format
@@ -4423,8 +4408,8 @@ msgid ""
 "mouse button."
 msgstr ""
 "Peles kreisā poga neatlasa, bet gan iestata pašreizējo datni, neietekmējot "
-"pašreizējo atlasi. Peles labā poga atlasa vairākas datnes, bet kreisās pogas "
-"izvēlni var izsaukt, spiežot un paturot peles labo pogu."
+"pašreizējo atlasi. Peles labā poga atlasa vairākas datnes, bet labā klikšķa "
+"izvēlni var izsaukt, nospiežot un paturot peles labo pogu."
 
 #: app/Konfigurator/kgpanel.cpp:701
 #, kde-format
@@ -4455,7 +4440,7 @@ msgstr "Izveidojiet savu atlasīšanas režīmu."
 #: app/Konfigurator/kgpanel.cpp:716
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: app/Konfigurator/kgpanel.cpp:723
 #, kde-format
@@ -4474,7 +4459,7 @@ msgstr ""
 #: app/Konfigurator/kgpanel.cpp:726
 #, kde-format
 msgid "Obey global selection policy"
-msgstr "Ievērto globālo atlases politiku"
+msgstr "Ievērot globālo atlases politiku"
 
 #: app/Konfigurator/kgpanel.cpp:726
 #, kde-format
@@ -4482,8 +4467,8 @@ msgid ""
 "<p>Use global setting:</p><p><i>Plasma System Settings -> Input Devices -> "
 "Mouse</i></p>"
 msgstr ""
-"<p>Izmanto globālos iestatījumus:</p><p><i>„Plasma“ Sistēmas iestatījumi —> "
-"Ātrie iestatījumi —> Klikšķis uz datnes vai mapes:</i></p>"
+"<p>Izmantot globālo iestatījumu:</p><p><i>Plasma sistēmas iestatījumi -> "
+"Ievadierīces -> Pele</i></p>"
 
 #: app/Konfigurator/kgpanel.cpp:739
 #, kde-format
@@ -4493,7 +4478,7 @@ msgstr "Ievēro KDE atlases režīmu"
 #: app/Konfigurator/kgpanel.cpp:741
 #, kde-format
 msgid "If checked, use a mode based on KDE's style."
-msgstr "Ja atzīmēts, izmantojiet režīmu, kam pamatā ir KDE stils."
+msgstr "Ja atzīmēts, izmantot režīmu, kura pamatā ir KDE stils."
 
 #: app/Konfigurator/kgpanel.cpp:745
 #, kde-format
@@ -4530,9 +4515,9 @@ msgid ""
 "If checked, Shift/Ctrl left clicking will select items.\n"
 "Note: this is meaningless if 'Left Button Selects' is checked."
 msgstr ""
-"Ja atlasīts, „Shift“/„Ctrl“ un kreisais peles klikšķis vienumus atlasīs.\n"
-"Ievērībai: šī opcija neko nenozīmēs, kas ir atlasīts iestatījumu „Atlasa ar "
-"kreiso peles pogu“."
+"Ja atzīmēts, „Shift“/„Ctrl“ + kreisais peles klikšķis atlasīs vienumus.\n"
+"Ievērībai: šai opcijai nav nozīmes, ja ir atzīmēts „Atlasa ar kreiso peles "
+"pogu“."
 
 #: app/Konfigurator/kgpanel.cpp:763
 #, kde-format
@@ -4547,7 +4532,7 @@ msgstr "Ja atzīmēts, labais peles klikšķis uz vienuma to atlasīs."
 #: app/Konfigurator/kgpanel.cpp:769
 #, kde-format
 msgid "Right mouse button preserves selection"
-msgstr "Labais peles klikšķis saglabā atlasi"
+msgstr "Labā peles poga saglabā atlasi"
 
 #: app/Konfigurator/kgpanel.cpp:771
 #, kde-format
@@ -4555,8 +4540,8 @@ msgid ""
 "If checked, right clicking an item will select it, but will not unselect "
 "other, already selected items."
 msgstr ""
-"Ja atzīmēts, klikšķinot uz vienuma ar peles labo klikšķi, tas tiks atzīmēts, "
-"nenoņemot atlasi no jau atlasītiem vienumiem."
+"Ja atzīmēts, labais peles klikšķis uz vienuma to atlasīs, bet nenoņems "
+"atlasi no citiem, jau atlasītiem vienumiem."
 
 #: app/Konfigurator/kgpanel.cpp:775
 #, kde-format
@@ -4569,9 +4554,9 @@ msgid ""
 "If checked, Shift/Ctrl right clicking will select items.\n"
 "Note: this is meaningless if 'Right Button Selects' is checked."
 msgstr ""
-"Ja atzīmēs, vienumus varēsiet atlasīt, turot „Shift“/„Ctrl“ un spiežot peles "
-"labo pogu.\n"
-"Ievērībai: šis iestatījums ir bezjēdzīgs, ja ir ieslēgta „Atlase ar peles "
+"Ja atzīmēts, vienumus varēsiet atlasīt, turot „Shift“/„Ctrl“ un spiežot "
+"peles labo pogu.\n"
+"Ievērībai: šim iestatījumam nav nozīmes, ja ir atzīmēts „Atlasa ar peles "
 "labo pogu“."
 
 #: app/Konfigurator/kgpanel.cpp:781
@@ -4586,8 +4571,8 @@ msgid ""
 "down.\n"
 "Otherwise, current item is selected, but remains the current item."
 msgstr ""
-"Ja atzīmēts, spiežot atstarpes taustiņu, programma atlasīs pašreizējo "
-"vienumu un pārvietosies lejup.\n"
+"Ja atzīmēts, spiežot atstarpes taustiņu, lietotne atlasīs pašreizējo vienumu "
+"un pārvietosies lejup.\n"
 "Pretējā gadījumā tā spiešana atlasīs pašreizējo vienumu, bet pie tā arī "
 "paliks."
 
@@ -4603,8 +4588,8 @@ msgid ""
 "(except from selecting the folder)\n"
 "calculate space occupied of the folder (recursively)."
 msgstr ""
-"Ja atzīmēts, spiežot atstarpes taustiņu, ja pašreizējais vienums ir mape, "
-"programma (izņemot mapes atlase)\n"
+"Ja atzīmēts, tad, nospiežot atstarpes taustiņu, kad pašreizējais vienums ir "
+"mape, lietotne (papildus mapes atlasīšanai)\n"
 "aprēķinās vietu, ko šī mape aizņem diskā (rekursīvi)."
 
 #: app/Konfigurator/kgpanel.cpp:795
@@ -4619,10 +4604,9 @@ msgid ""
 "the next item.\n"
 "Otherwise, current item is not changed."
 msgstr ""
-"Ja atzīmēts, spiežot „Insert“ taustiņu, programma atlasīs pašreizējo vienumu "
-"un pārvietosies lejup.\n"
-"Pretējā gadījumā tā spiešana atlasīs pašreizējo vienumu, bet pie tā arī "
-"paliks."
+"Ja atzīmēts, nospiežot taustiņu „Insert“, lietotne atlasīs pašreizējo "
+"vienumu un pārvietosies uz nākamo vienumu.\n"
+"Pretējā gadījumā pašreizējais vienums nemainās."
 
 #: app/Konfigurator/kgpanel.cpp:801
 #, kde-format
@@ -4738,7 +4722,7 @@ msgstr "Saišu sarakstam pievienot protokolu."
 #: app/Konfigurator/kgprotocols.cpp:60
 #, kde-format
 msgid "Remove protocol from the link list."
-msgstr "Saišu sarakstam noņemt protokolu."
+msgstr "No saišu saraksta noņemt protokolu."
 
 #: app/Konfigurator/kgprotocols.cpp:72
 #, kde-format
@@ -4768,10 +4752,10 @@ msgid ""
 "li></ul><b>&lt;Last session&gt;</b> is a special panel profile which is "
 "saved automatically when Krusader is closed."
 msgstr ""
-"Definē paneļa profilu, ko izmanto palaižoties. Paneļa profils satur: "
-"<ul><li>visus ciļņu ceļus</li><li>pašreizējo cilni</li><li>visu aktīvo "
-"paneli</li></ul><b>„Pēdējā sesija“</b> ir speciāls paneļa profils, ko "
-"„Krusader“ automātiski saglabā izslēdzoties."
+"Definē paneļa profilu, ko izmanto palaišanas brīdī. Paneļa profils satur:"
+"<ul><li>visu ciļņu ceļus</li><li>pašreizējo cilni</li><li>aktīvo paneli</"
+"li></ul><b>&lt;Pēdējā sesija&gt;</b> ir speciāls paneļa profils, ko "
+"„Krusader“ automātiski saglabā, kad to aizver."
 
 #: app/Konfigurator/kgstartup.cpp:37
 #, kde-format
@@ -4801,7 +4785,7 @@ msgstr "Vienas instances režīms"
 #: app/Konfigurator/kgstartup.cpp:70
 #, kde-format
 msgid "Only one Krusader instance is allowed to run."
-msgstr "Atļaut ieslēgt tikai vienu „Krusader“ instanci."
+msgstr "Atļauts darbināt tikai vienu „Krusader“ instanci."
 
 #: app/Konfigurator/kgstartup.cpp:76
 #, kde-format
@@ -4817,7 +4801,7 @@ msgid ""
 msgstr ""
 "Ja kāda no ikonām nav atrodama sistēmas ikonu motīvā, „Krusader“ šo motīvu "
 "izmantos aizstāšanai. Ja arī rezerves motīvs nesatur vajadzīgo ikonu, "
-"programma centīsies izmantot „Breeze“ vai „Oxygen“ ikonu motīvu."
+"lietotne centīsies izmantot „Breeze“ vai „Oxygen“ ikonu motīvu."
 
 #: app/Konfigurator/kgstartup.cpp:92 app/useraction_examples.xml:59
 #: app/useraction_examples.xml:67 app/useraction_examples.xml:75
@@ -4840,12 +4824,11 @@ msgid ""
 "is disabled, you can use the menu <i>Window -> Save Position</i> option to "
 "manually set the main window's size and position at startup.</p>"
 msgstr ""
-"<p>Palaižoties programma mainīs pamata loga izmēru līdz tādam, kāds tas bija "
-"pēdējās izslēgšanas reizē. Tāpat arī tas atradīsies tajā pašā ekrāna vietā, "
-"kur atradās iepriekšējā vietā ar visu paneļu izvietojumu, kādu to pēdējā "
-"reizē atstājāt.</p> <p>Ja šī opcija ir izslēgta, varat izmantot izvēlni "
-"<i>Logs —> Saglabāt novietojumu</i>, lai manuāli noteiktu galvenā loga "
-"izmēru un novietojumu, programmu ieslēdzot.</p>"
+"<p>Palaižoties galvenais logs atjaunos izmēru, kāds tam bija pēdējā "
+"izslēgšanas reizē. Tas atradīsies arī tajā pašā ekrāna vietā, un paneļi būs "
+"sakārtoti un izlīdzināti tāpat kā iepriekš.</p> <p>Ja šī opcija ir izslēgta, "
+"varat izmantot izvēlnes opciju <i>Logs -> Saglabāt novietojumu</i>, lai "
+"manuāli iestatītu galvenā loga izmēru un novietojumu palaišanas brīdī.</p>"
 
 #: app/Konfigurator/kgstartup.cpp:109
 #, kde-format
@@ -4884,8 +4867,8 @@ msgid ""
 "Check the state of the user interface components and restore them to their "
 "condition when last shutdown."
 msgstr ""
-"Pārbaudīt lietotāja saskarnes komponenšu stāvokli un tos atjaunot tādus, "
-"kādi tie bija pēdējā izslēgšanas reizē."
+"Pārbaudīt lietotāja saskarnes komponenšu stāvokli un atjaunot tos tādā "
+"stāvoklī, kādā tie bija pēdējā izslēgšanas reizē."
 
 #: app/Konfigurator/kgstartup.cpp:126
 #, kde-format
@@ -4895,7 +4878,7 @@ msgstr "Rādīt funkciju taustiņus"
 #: app/Konfigurator/kgstartup.cpp:126
 #, kde-format
 msgid "Function keys will be visible after startup."
-msgstr "Ieslēdzot programmu, būs redzami funkciju taustiņu."
+msgstr "Ieslēdzot lietotni, būs redzami funkciju taustiņi."
 
 #: app/Konfigurator/kgstartup.cpp:127
 #, kde-format
@@ -4905,7 +4888,7 @@ msgstr "Rādīt komandrindu"
 #: app/Konfigurator/kgstartup.cpp:127
 #, kde-format
 msgid "Command line will be visible after startup."
-msgstr "Ieslēdzot programmu, būs redzama komandrinda"
+msgstr "Ieslēdzot lietotni, būs redzama komandrinda."
 
 #: app/Konfigurator/kgstartup.cpp:131
 #, kde-format
@@ -4915,7 +4898,7 @@ msgstr "Rādīt iebūvēto termināli"
 #: app/Konfigurator/kgstartup.cpp:133
 #, kde-format
 msgid "Embedded terminal will be visible after startup."
-msgstr "Ieslēdzot programmu, būs redzams iebūvētais terminālis."
+msgstr "Ieslēdzot lietotni, būs redzams iebūvētais terminālis."
 
 #: app/Konfigurator/kguseractions.cpp:28
 #, kde-format
@@ -4959,12 +4942,12 @@ msgstr ""
 #: app/Konfigurator/kguseractions.cpp:58
 #, kde-format
 msgid "Output collection"
-msgstr "Izvade"
+msgstr "Izvades vākšana"
 
 #: app/Konfigurator/kguseractions.cpp:63
 #, kde-format
 msgid "Normal font:"
-msgstr "Normālais fonts:"
+msgstr "Parastais fonts:"
 
 #: app/Konfigurator/kguseractions.cpp:76
 #, kde-format
@@ -4989,7 +4972,7 @@ msgstr "Palaišana"
 #: app/Konfigurator/konfigurator.cpp:116
 #, kde-format
 msgid "Krusader's settings upon startup"
-msgstr "„Krusader“ palaišanās iestatījumi"
+msgstr "„Krusader“ palaišanas iestatījumi"
 
 #: app/Konfigurator/konfigurator.cpp:118 app/paneltabbar.cpp:50
 #, kde-format
@@ -5004,7 +4987,7 @@ msgstr "Pamata darbības"
 #: app/Konfigurator/konfigurator.cpp:124
 #, kde-format
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: app/Konfigurator/konfigurator.cpp:124
 #, kde-format
@@ -5024,7 +5007,7 @@ msgstr "Atkarības"
 #: app/Konfigurator/konfigurator.cpp:128
 #, kde-format
 msgid "Set the full path of the external applications"
-msgstr "Norādiet pilnu ceļu uz ārējām programmām"
+msgstr "Norādiet pilnu ceļu uz ārējām lietotnēm"
 
 #: app/Konfigurator/konfigurator.cpp:130 app/Panel/panelcontextmenu.cpp:169
 #: app/UserAction/useractionpopupmenu.cpp:20
@@ -5045,7 +5028,7 @@ msgstr "Sasaistiet MIME ar protokoliem"
 #: app/Konfigurator/konfigurator.cpp:170
 #, kde-format
 msgid "The current page has been changed. Do you want to apply changes?"
-msgstr "Pašreizējā lapa ir izmainīt. Vai vēlaties izmaiņas pielietot?"
+msgstr "Pašreizējā lapa ir mainīta. Vai vēlaties lietot izmaiņas?"
 
 #: app/Konfigurator/konfiguratoritems.cpp:593
 #, kde-format
@@ -5056,7 +5039,7 @@ msgstr "Pielāgota krāsa"
 #, kde-format
 msgctxt "Default color"
 msgid "Default"
-msgstr "Noklusējums"
+msgstr "Noklusējuma"
 
 #: app/Konfigurator/konfiguratoritems.cpp:601
 #, kde-format
@@ -5192,7 +5175,7 @@ msgstr "izslēgts"
 #: app/Konfigurator/krresulttable.cpp:276
 #, kde-format
 msgid "diff utility"
-msgstr "atšķirību programma"
+msgstr "atšķirību lietotne"
 
 #: app/Konfigurator/krresulttable.cpp:277
 #, kde-format
@@ -5202,7 +5185,7 @@ msgstr "e-pasta klients"
 #: app/Konfigurator/krresulttable.cpp:278
 #, kde-format
 msgid "batch renamer"
-msgstr "masveida pārsaucējs"
+msgstr "pakešpārdēvētājs"
 
 #: app/Konfigurator/krresulttable.cpp:279
 #, kde-format
@@ -5272,7 +5255,7 @@ msgstr "uzlecošā komandrinda"
 #: app/kractions.cpp:214
 #, kde-format
 msgid "Start &Root Mode Krusader"
-msgstr "Sākt „Krusader“ saknes režīmā"
+msgstr "Sākt „Krusader“ saknes &režīmā"
 
 #: app/kractions.cpp:215
 #, kde-format
@@ -5282,12 +5265,12 @@ msgstr "Pro&fili"
 #: app/kractions.cpp:216
 #, kde-format
 msgid "Sp&lit File..."
-msgstr "&Sadalīt datni..."
+msgstr "&Sadalīt datni…"
 
 #: app/kractions.cpp:217
 #, kde-format
 msgid "Com&bine Files..."
-msgstr "Atkalap&vienot datnes..."
+msgstr "Atkalap&vienot datnes…"
 
 #: app/kractions.cpp:218
 #, kde-format
@@ -5337,7 +5320,7 @@ msgstr "Sākt &jaunā terminālī"
 #: app/kractions.cpp:247
 #, kde-format
 msgid "Send to &Embedded Terminal Emulator"
-msgstr "Nosūtīt uz *iebūvēto termināļa emulatoru"
+msgstr "Nosūtīt uz &iebūvēto termināļa emulatoru"
 
 #: app/kractions.cpp:263
 #, kde-format
@@ -5347,27 +5330,27 @@ msgstr "Palaist &termināli"
 #: app/kractions.cpp:269
 #, kde-format
 msgid "&Search..."
-msgstr "&Meklēt..."
+msgstr "&Meklēt…"
 
 #: app/kractions.cpp:270
 #, kde-format
 msgid "&Locate..."
-msgstr "&Ātrā meklēšana datņu datubāzē..."
+msgstr "&Ātrā meklēšana datņu datubāzē…"
 
 #: app/kractions.cpp:272
 #, kde-format
 msgid "Synchronize Fol&ders..."
-msgstr "Sinhronizēt &mapes..."
+msgstr "Sinhronizēt &mapes…"
 
 #: app/kractions.cpp:274
 #, kde-format
 msgid "D&isk Usage..."
-msgstr "&Diska lietojums..."
+msgstr "&Diska lietojums…"
 
 #: app/kractions.cpp:276
 #, kde-format
 msgid "Configure &Krusader..."
-msgstr "Konfigurēt „&Krusader“..."
+msgstr "Konfigurēt „&Krusader“…"
 
 #: app/kractions.cpp:282
 #, kde-format
@@ -5377,12 +5360,12 @@ msgstr "Saglabāt &novietojumu"
 #: app/kractions.cpp:283
 #, kde-format
 msgid "Compare b&y Content..."
-msgstr "Salīdzināt &pēc satura..."
+msgstr "Salīdzināt &pēc satura…"
 
 #: app/kractions.cpp:284
 #, kde-format
 msgid "Multi &Rename..."
-msgstr "Masveida &pārdēvēšana..."
+msgstr "Masveida &pārdēvēšana…"
 
 #: app/kractions.cpp:288 app/krusaderview.cpp:483
 #, kde-format
@@ -5397,7 +5380,7 @@ msgstr "Lietotā&ja darbības"
 #: app/kractions.cpp:296
 #, kde-format
 msgid "Manage User Actions..."
-msgstr "Pārvaldīt lietotāja darbības..."
+msgstr "Pārvaldīt lietotāja darbības…"
 
 #: app/kractions.cpp:298
 #, kde-format
@@ -5417,7 +5400,7 @@ msgstr "Iziet no „Krusader“."
 #: app/kractions.cpp:306
 #, kde-format
 msgid "Popular URLs..."
-msgstr "Populāras URL..."
+msgstr "Populārie URL…"
 
 #: app/kractions.cpp:308
 #, kde-format
@@ -5437,7 +5420,7 @@ msgstr "Pārvietot fokusu lejup"
 #: app/kractions.cpp:331
 #, kde-format
 msgid "Setup Krusader the way you like it"
-msgstr "Izveidojiet „Krusader“ tādu, kāds jums patīk"
+msgstr "Iestatiet „Krusader“ tā, kā jums patīk"
 
 #: app/kractions.cpp:332
 #, kde-format
@@ -5447,7 +5430,7 @@ msgstr "Meklēt datnes"
 #: app/krslots.cpp:90
 #, kde-format
 msgid "No selected files to send."
-msgstr "Nav atlasītas datnes sūtīšanai"
+msgstr "Nav atlasītu datņu, ko sūtīt."
 
 #: app/krslots.cpp:99
 #, kde-format
@@ -5455,8 +5438,8 @@ msgid ""
 "Krusader cannot find a supported mail client. Please install one to your "
 "path. Hint: Krusader supports KMail."
 msgstr ""
-"„Krusader“ nevar atrast e-pasta klientu.Lūdzu, instalējiet to e-pasta ceļā. "
-"Piezīme: „Krusader“ atbalsta „KMail“."
+"„Krusader“ nevar atrast atbalstītu e-pasta klientu. Lūdzu, instalējiet kādu "
+"ceļā (PATH). Padoms: „Krusader“ atbalsta „KMail“."
 
 #: app/krslots.cpp:108
 #, kde-format
@@ -5475,7 +5458,7 @@ msgstr "Kļūda, izpildot „%1“."
 #: app/krslots.cpp:162
 #, kde-format
 msgid "Do not know which files to compare."
-msgstr "Programma nezina, kuras datnes salīdzināt."
+msgstr "Lietotne nezina, kuras datnes salīdzināt."
 
 #: app/krslots.cpp:163
 #, kde-format
@@ -5485,10 +5468,10 @@ msgid ""
 "in the active panel.</li><li>Make sure there is a file in the other panel, "
 "with the same name as the current file in the active panel.</li></ul>"
 msgstr ""
-"Lai salīdzinātu divas datnes pēc satura, varat:<ul><li>Atlasīt vienu datni "
-"kreisajā panelī un vienu labajā panelī.</li><li>Atlasīt tieši divas datnes "
-"aktīvajā panelī.</li><li>Nodrošiniet, ka otrā panelī ir datne ar tādu pašu "
-"nosaukumu, kāds ir datnei aktīvajā panelī.</li></ul>"
+"Lai salīdzinātu divas datnes pēc satura, varat:<ul><li>atlasīt vienu datni "
+"kreisajā panelī un vienu labajā panelī;</li><li>atlasīt tieši divas datnes "
+"aktīvajā panelī;</li><li>nodrošināt, ka otrā panelī ir datne ar tādu pašu "
+"nosaukumu, kāds ir pašreizējai datnei aktīvajā panelī.</li></ul>"
 
 #: app/krslots.cpp:184
 #, kde-format
@@ -5511,8 +5494,8 @@ msgid ""
 "Cannot find the 'locate' command. Please install the findutils-locate "
 "package of GNU, or set its dependencies in Konfigurator"
 msgstr ""
-"Nevar atrast „locate“ komandu. Lūdzu, instalējiet GNU „findutils-locate“ "
-"pakotni vai iestatiet tās atkarības ar „Konfigurator“."
+"Nevar atrast komandu „locate“. Lūdzu, instalējiet GNU pakotni „findutils-"
+"locate“ vai iestatiet tās atkarības ar „Konfigurator“"
 
 #: app/krslots.cpp:417
 #, kde-format
@@ -5520,7 +5503,7 @@ msgid ""
 "Cannot find a batch rename tool.\n"
 "You can get KRename at %1"
 msgstr ""
-"Nevar atrast masveida pārdēvēšanas rīku.\n"
+"Nevar atrast pakešpārdēvēšanas rīku.\n"
 "Varat iegūt „KRename“ no „%1“"
 
 #: app/krslots.cpp:444
@@ -5536,7 +5519,7 @@ msgid ""
 "attackers to gain root access."
 msgstr ""
 "Neatbilstoša darbība saknes lietotāja režīmā var sabojāt operētājsistēmu."
-"<p>Turklāt programmu ar saskarni darbināšana kā saknes lietotājam nav droša "
+"<p>Turklāt lietotņu ar saskarni darbināšana kā saknes lietotājam nav droša "
 "un var ļaut uzbrucējiem iegūt saknes lietotāja piekļuvi."
 
 #: app/krslots.cpp:463
@@ -5545,23 +5528,23 @@ msgid ""
 "Cannot start root mode Krusader, %1 not found or not executable. Please "
 "verify that kde-cli-tools are installed."
 msgstr ""
-"Nevar palaist „Krusader“ saknes lietotāja režīmā, „%1“ nav atrasta vai nav "
-"izpildāma. Pārliecinieties, ka „kde-cli-tool“ ir instalēts."
+"Nevar palaist „Krusader“ saknes lietotāja režīmā — „%1“ nav atrasts vai nav "
+"izpildāms. Pārliecinieties, ka „kde-cli-tools“ ir instalēti."
 
 #: app/krslots.cpp:489
 #, kde-format
 msgid "Do not know which file to split."
-msgstr "Programma nezina, kuru datni sadalīt."
+msgstr "Lietotne nezina, kuru datni sadalīt."
 
 #: app/krslots.cpp:498
 #, kde-format
 msgid "You cannot split a folder."
-msgstr "Sadalīt datni nav iespējams."
+msgstr "Sadalīt mapi nav iespējams."
 
 #: app/krslots.cpp:521
 #, kde-format
 msgid "Do not know which files to combine."
-msgstr "Programma nezina, kuras datnes atkalapvienot."
+msgstr "Lietotne nezina, kuras datnes atkalapvienot."
 
 #: app/krslots.cpp:538
 #, kde-format
@@ -5571,17 +5554,17 @@ msgstr "Atkalapvienot mapi nav iespējams."
 #: app/krslots.cpp:555 app/krslots.cpp:606
 #, kde-format
 msgid "Not a split file: %1."
-msgstr "Nav sadalāma datne: „%1“."
+msgstr "Nav sadalīta datne: „%1“."
 
 #: app/krslots.cpp:566
 #, kde-format
 msgid "Select only one split file."
-msgstr "Atlasiet tikai vienu sadalāmu datni."
+msgstr "Atlasiet tikai vienu sadalītu datni."
 
 #: app/krslots.cpp:613
 #, kde-format
 msgid "Combining %1.* to folder:"
-msgstr "Apvienot „%1.*“ uz mapi:"
+msgstr "Apvieno „%1.*“ mapē:"
 
 #: app/krslots.cpp:697
 #, kde-format
@@ -5605,8 +5588,8 @@ msgid ""
 "will now be checked for external applications. Then the Konfigurator will be "
 "launched where you can customize Krusader to your needs.</p></qt>"
 msgstr ""
-"<qt><b>Laipni lūgtu „Krusader“!</b><p>Tā kā šī ir pirmā programmas "
-"palaišanas reize, programma pārbaudīs sistēmā instalētās ārējās programmas. "
+"<qt><b>Laipni lūdzam „Krusader“!</b><p>Tā kā šī ir pirmā lietotnes "
+"palaišanas reize, lietotne pārbaudīs sistēmā instalētās ārējās lietotnes. "
 "Pēc tam atvērsies „Konfigurator“ logs, kurā varēsiet „Krusader“ pielāgot "
 "savām vajadzībām.</p></qt>"
 
@@ -5686,7 +5669,7 @@ msgstr "&Palīdzība"
 #: app/krusaderui.rc:164
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Pamata rīkjosla"
+msgstr "Galvenā rīkjosla"
 
 #. i18n: ectx: ToolBar (actionsToolBar)
 #: app/krusaderui.rc:191
@@ -5703,7 +5686,7 @@ msgstr "Darbu rīkjosla"
 #: app/krusaderview.cpp:79
 #, kde-format
 msgid "Function keys allow performing fast operations on files."
-msgstr "Funkciju taustiņi ļauj veikt operācijas ar datnēm."
+msgstr "Funkciju taustiņi ļauj ātri veikt darbības ar datnēm."
 
 #: app/krusaderview.cpp:487
 #, kde-format
@@ -5771,10 +5754,9 @@ msgstr ""
 "%1"
 
 #: app/KrViewer/krviewer.cpp:370
-#, fuzzy, kde-format
-#| msgid "Could not start %1"
+#, kde-format
 msgid "Could not launch the editor \"%1\""
-msgstr "Nevarēja palaist „%1“"
+msgstr "Nevarēja palaist redaktoru „%1“"
 
 #: app/KrViewer/krviewer.cpp:688
 #, kde-format
@@ -5803,17 +5785,17 @@ msgstr "Apskata: „%1“"
 #: app/KrViewer/lister.cpp:1202 app/KrViewer/lister.cpp:1919
 #, kde-format
 msgid "Save selection..."
-msgstr "Saglabāt atlasi..."
+msgstr "Saglabāt atlasi…"
 
 #: app/KrViewer/lister.cpp:1206
 #, kde-format
 msgid "Save as..."
-msgstr "Saglabāt kā..."
+msgstr "Saglabāt kā…"
 
 #: app/KrViewer/lister.cpp:1210
 #, kde-format
 msgid "Print..."
-msgstr "Drukāt..."
+msgstr "Drukāt…"
 
 #: app/KrViewer/lister.cpp:1220
 #, kde-format
@@ -5870,7 +5852,7 @@ msgstr "Rediģēt meklēšanas uzvedību"
 #: app/KrViewer/lister.cpp:1296
 #, kde-format
 msgid "From cursor"
-msgstr "No rādītāja"
+msgstr "No kursora"
 
 #: app/KrViewer/lister.cpp:1301
 #, kde-format
@@ -5900,7 +5882,7 @@ msgstr "Meklēt:"
 #: app/KrViewer/lister.cpp:1841
 #, kde-format
 msgid "Search position:"
-msgstr "Meklēt pozīciju:"
+msgstr "Meklēšanas pozīcija:"
 
 #: app/KrViewer/lister.cpp:1858
 #, kde-format
@@ -5941,7 +5923,7 @@ msgstr "Kļūda, atverot „%1“."
 #: app/KrViewer/panelviewer.cpp:336
 #, kde-format
 msgid "Missing Plugin"
-msgstr "Trūkst spraudnis"
+msgstr "Trūkst spraudņa"
 
 #: app/KrViewer/panelviewer.cpp:342
 #, kde-format
@@ -6012,7 +5994,7 @@ msgstr ""
 #: app/Locate/locate.cpp:316
 #, kde-format
 msgid "Error during the start of 'locate' process."
-msgstr "Kļūda, „locate“ procesa palaišanā."
+msgstr "Kļūda, palaižot „locate“ procesu."
 
 #: app/Locate/locate.cpp:323
 #, kde-format
@@ -6021,9 +6003,9 @@ msgid ""
 "\n"
 "%1"
 msgstr ""
-"Atrašana izdeva šo kļūdas ziņojumu:\n"
+"„locate“ izdeva šo kļūdas ziņojumu:\n"
 "\n"
-"„%1“"
+"%1"
 
 #: app/Locate/locate.cpp:386
 #, kde-format
@@ -6074,7 +6056,7 @@ msgstr "Meklētais teksts nav atrasts."
 #: app/Locate/locate.cpp:625
 #, kde-format
 msgid "Locate results"
-msgstr "Iet uz rezultātiem"
+msgstr "Atrašanas rezultāti"
 
 #: app/Locate/locate.cpp:632
 #, kde-format
@@ -6084,7 +6066,7 @@ msgstr "Vaicājuma nosaukums"
 #: app/Locate/locate.cpp:632
 #, kde-format
 msgid "Here you can name the file collection:"
-msgstr "Te varat nosaukt datnes kolekciju:"
+msgstr "Te varat nosaukt datņu kolekciju:"
 
 #: app/Locate/locate.cpp:664 app/Locate/locate.cpp:669
 #: app/Search/krsearchdialog.cpp:172 app/Synchronizer/synchronizergui.cpp:487
@@ -6096,7 +6078,7 @@ msgstr "Apturēt"
 #: app/Synchronizer/synchronizergui.cpp:493
 #, kde-format
 msgid "Feed to listbox"
-msgstr "Sūtīt uz sarakstlodziņu"
+msgstr "Padot uz sarakstlodziņu"
 
 #: app/main.cpp:47
 msgid ""
@@ -6122,8 +6104,8 @@ msgid ""
 "© 2000-2003 Shie Erlich, Rafi Yanai\n"
 "© 2004-2022 Krusader Krew"
 msgstr ""
-"© 2000—2003 Shie Erlich, Rafi Yanai\n"
-"© 2004—2022 Krusader Krew"
+"© 2000–2003 Shie Erlich, Rafi Yanai\n"
+"© 2004–2022 Krusader Krew"
 
 #: app/main.cpp:124
 #, kde-format
@@ -6131,6 +6113,8 @@ msgid ""
 "Feedback:\n"
 "https://krusader.org/get-involved/mailing-lists/index.html"
 msgstr ""
+"Atsauksmes:\n"
+"https://krusader.org/get-involved/mailing-lists/index.html"
 
 #: app/main.cpp:130
 #, kde-format
@@ -6247,7 +6231,7 @@ msgstr "Frank Schoolmeesters"
 #: app/main.cpp:147
 #, kde-format
 msgid "Documentation and marketing coordinator (retired)"
-msgstr "Dokumentācija un mārketinga koordinators (vairs nav aktīvs)"
+msgstr "Dokumentācijas un mārketinga koordinators (vairs nav aktīvs)"
 
 #: app/main.cpp:150
 #, kde-format
@@ -6348,7 +6332,7 @@ msgstr "Mark Eatough"
 #: app/main.cpp:159
 #, kde-format
 msgid "Handbook Proof-Reader"
-msgstr "Rokasgrāmatas koriģēšana"
+msgstr "Rokasgrāmatas korektors"
 
 #: app/main.cpp:160
 #, kde-format
@@ -6738,7 +6722,7 @@ msgstr "Erik Johanssen"
 #: app/main.cpp:201 app/main.cpp:202
 #, kde-format
 msgid "Old Swedish translation"
-msgstr "Vecas zviedru valodas tulkojums"
+msgstr "Vecais zviedru valodas tulkojums"
 
 #: app/main.cpp:202
 #, kde-format
@@ -6788,12 +6772,12 @@ msgstr "Tulkojums korejiešu valodā"
 #: app/main.cpp:217
 #, kde-format
 msgid "Start left panel at <path>"
-msgstr "Kreiso paneli sākt <ceļš>"
+msgstr "Sākt kreiso paneli ceļā <ceļš>"
 
 #: app/main.cpp:218
 #, kde-format
 msgid "Start right panel at <path>"
-msgstr "Labo paneli sākt <ceļš>"
+msgstr "Sākt labo paneli ceļā <ceļš>"
 
 #: app/main.cpp:219
 #, kde-format
@@ -6803,17 +6787,17 @@ msgstr "Ieslēdzot ielādēt šo profilu"
 #: app/main.cpp:220
 #, kde-format
 msgid "Enable debug output"
-msgstr "Aktivēt atkļūdošanas izvadi"
+msgstr "Iespējot atkļūdošanas izvadi"
 
 #: app/main.cpp:227
 #, kde-format
 msgid "URL to open"
-msgstr "Atveramā URL"
+msgstr "Atveramais URL"
 
 #: app/MountMan/kmountman.cpp:58
 #, kde-format
 msgid "&MountMan..."
-msgstr "&MountMan..."
+msgstr "&MountMan…"
 
 #: app/MountMan/kmountman.cpp:61
 #, kde-format
@@ -6824,8 +6808,8 @@ msgstr "Atvērt „&MountMan“"
 #, kde-format
 msgid "Cannot start 'mount'. Check the 'Dependencies' page in konfigurator."
 msgstr ""
-"Nevar palaist „mount“ komandu. Pārbaudiet atkarību lapu „Konfigurator“ "
-"lodziņā"
+"Nevar palaist komandu „mount“. Pārbaudiet lapu „Atkarības“ „Konfigurator“ "
+"logā."
 
 #: app/MountMan/kmountman.cpp:358
 #, kde-format
@@ -6845,12 +6829,12 @@ msgstr "&Izgrūst"
 #: app/MountMan/kmountmangui.cpp:78 app/MountMan/kmountmangui.cpp:418
 #, kde-format
 msgid "&Unmount"
-msgstr "&Nomontēt"
+msgstr "&Atmontēt"
 
 #: app/MountMan/kmountmangui.cpp:148
 #, kde-format
 msgid "Mnt.Point"
-msgstr "Mont. viena"
+msgstr "Mont. punkts"
 
 #: app/MountMan/kmountmangui.cpp:149
 #, kde-format
@@ -6934,7 +6918,7 @@ msgstr[2] "un %1 datņu"
 #: app/Panel/krfiletreeview.cpp:181
 #, kde-format
 msgid "Show Details"
-msgstr "Sīkāka informācija"
+msgstr "Rādīt sīkāku informāciju"
 
 #: app/Panel/krfiletreeview.cpp:184
 #, kde-format
@@ -6959,7 +6943,7 @@ msgstr "Sākt no saknes"
 #: app/Panel/krfiletreeview.cpp:196
 #, kde-format
 msgid "Set root of the tree to root of filesystem"
-msgstr "Norādīt datņu sistēmas koka sakni"
+msgstr "Par koka sakni iestatīt datņu sistēmas sakni"
 
 #: app/Panel/krfiletreeview.cpp:199
 #, kde-format
@@ -6969,7 +6953,7 @@ msgstr "Sākt no pašreizējās"
 #: app/Panel/krfiletreeview.cpp:202
 #, kde-format
 msgid "Set root of the tree to the current folder"
-msgstr "Norādīt pašreizējo mapi kā koka sakni"
+msgstr "Par koka sakni iestatīt pašreizējo mapi"
 
 #: app/Panel/krfiletreeview.cpp:205
 #, kde-format
@@ -6979,7 +6963,7 @@ msgstr "Sākt no vietas"
 #: app/Panel/krfiletreeview.cpp:208
 #, kde-format
 msgid "Set root of the tree to closest folder listed in 'Places'"
-msgstr "Kā koka sakni norādīt tuvāko mapi, kas ir norādīta kā „Vietas“"
+msgstr "Par koka sakni iestatīt tuvāko mapi, kas ir uzskaitīta sadaļā „Vietas“"
 
 #: app/Panel/krfiletreeview.cpp:237
 #, kde-format
@@ -7060,12 +7044,12 @@ msgstr "Saglabāt pašreizējo meklējamo tekstu"
 #: app/Panel/krsearchbar.cpp:68
 #, kde-format
 msgid "Open selection dialog"
-msgstr "Atvērt atlases lodziņu"
+msgstr "Atvērt atlases dialoglodziņu"
 
 #: app/Panel/krsearchbar.cpp:187
 #, kde-format
 msgid "Saved search text to history"
-msgstr "Vēsturē saglabātās meklēšanas teksts"
+msgstr "Meklēšanas teksts saglabāts vēsturē"
 
 #: app/Panel/listpanel.cpp:162
 #, kde-format
@@ -7074,7 +7058,7 @@ msgid ""
 "current folder: total size, free space, type of filesystem, etc."
 msgstr ""
 "Statusa josla parāda informāciju par datņu sistēmu, kurā atrodas pašreizējā "
-"mapē: tās kopējo izmēru, brīvo vietu, datņu sistēmas tipu u.c."
+"mape: tās kopējo izmēru, brīvo vietu, datņu sistēmas tipu u. c."
 
 #: app/Panel/listpanel.cpp:192
 #, kde-format
@@ -7126,8 +7110,8 @@ msgid ""
 "When active, each folder change is performed in the\n"
 "active and inactive panel - if possible."
 msgstr ""
-"Šī poga pārslēdz starp sinhronizācijas un pārlūkošana režīmu.\n"
-"Kad ieslēgts, katra mapes izmaiņa, ja iespējams notiek\n"
+"Šī poga ieslēdz/izslēdz sinhronās pārlūkošanas režīmu.\n"
+"Kad tas ir aktīvs, katra mapes maiņa, ja iespējams, notiek\n"
 "reizē aktīvajā un neaktīvajā panelī."
 
 #: app/Panel/listpanel.cpp:610
@@ -7138,7 +7122,7 @@ msgstr "Aizvērt sānu joslu"
 #: app/Panel/listpanel.cpp:669 app/Synchronizer/synchronizergui.cpp:976
 #, kde-format
 msgid "Warning: The left and the right side are showing the same folder."
-msgstr "Uzmanību: kreisā un labā puse rāda vienu un to pašu mapi."
+msgstr "Brīdinājums: kreisā un labā puse rāda vienu un to pašu mapi."
 
 #: app/Panel/listpanel.cpp:826
 #, kde-format
@@ -7161,12 +7145,12 @@ msgstr "ielādē priekšskatījumus: %p %"
 #: app/Panel/listpanel.cpp:1093
 #, kde-format
 msgid ">> Reading..."
-msgstr ">> Lasa..."
+msgstr ">> Lasa…"
 
 #: app/Panel/listpanel.cpp:1119
 #, kde-format
 msgid ">> Reading: %1 % complete..."
-msgstr ">> Lasa: pabeigts %1 %..."
+msgstr ">> Lasa: pabeigts %1 %…"
 
 #: app/Panel/listpanel.cpp:1125
 #, kde-format
@@ -7206,7 +7190,7 @@ msgstr "Rediģēt datni"
 #: app/Panel/listpanelactions.cpp:67
 #, kde-format
 msgid "&New Text File..."
-msgstr "&Jauna teksta datne..."
+msgstr "&Jauna teksta datne…"
 
 #: app/Panel/listpanelactions.cpp:68
 #, kde-format
@@ -7221,17 +7205,17 @@ msgstr "Pārvietot uz otru paneli"
 #: app/Panel/listpanelactions.cpp:70
 #, kde-format
 msgid "Copy delayed..."
-msgstr "Kopēšana ir aizkavēta..."
+msgstr "Kopēšana ir aizkavēta…"
 
 #: app/Panel/listpanelactions.cpp:71
 #, kde-format
 msgid "Move delayed..."
-msgstr "Pārvietošana ir aizkavēta..."
+msgstr "Pārvietošana ir aizkavēta…"
 
 #: app/Panel/listpanelactions.cpp:72
 #, kde-format
 msgid "New Folder..."
-msgstr "Jauna mape..."
+msgstr "Jauna mape…"
 
 #: app/Panel/listpanelactions.cpp:74
 #, kde-format
@@ -7241,7 +7225,7 @@ msgstr "Atvērt termināli te"
 #: app/Panel/listpanelactions.cpp:75
 #, kde-format
 msgid "F3 View Dialog"
-msgstr "F3 apskates lodziņš"
+msgstr "F3 apskates dialoglodziņš"
 
 #: app/Panel/listpanelactions.cpp:78
 #, kde-format
@@ -7251,7 +7235,7 @@ msgstr "Labās pogas izvēlne"
 #: app/Panel/listpanelactions.cpp:79
 #, kde-format
 msgid "&Properties..."
-msgstr "Ī&pašības..."
+msgstr "Ī&pašības…"
 
 #: app/Panel/listpanelactions.cpp:80
 #, kde-format
@@ -7266,27 +7250,27 @@ msgstr "&Aprēķināt aizņemto vietu"
 #: app/Panel/listpanelactions.cpp:82
 #, kde-format
 msgid "Pac&k..."
-msgstr "Pak&ot..."
+msgstr "Pak&ot…"
 
 #: app/Panel/listpanelactions.cpp:83
 #, kde-format
 msgid "&Unpack..."
-msgstr "A&tpakot..."
+msgstr "A&tpakot…"
 
 #: app/Panel/listpanelactions.cpp:84
 #, kde-format
 msgid "Create Checksum..."
-msgstr "Izveidot kontrolsummu..."
+msgstr "Izveidot kontrolsummu…"
 
 #: app/Panel/listpanelactions.cpp:85
 #, kde-format
 msgid "Verify Checksum..."
-msgstr "Pārbaudīt kontrolsummu..."
+msgstr "Pārbaudīt kontrolsummu…"
 
 #: app/Panel/listpanelactions.cpp:86 app/Panel/panelcontextmenu.cpp:215
 #, kde-format
 msgid "New Symlink..."
-msgstr "Jauna simboliskā saite..."
+msgstr "Jauna simboliskā saite…"
 
 #: app/Panel/listpanelactions.cpp:87
 #, kde-format
@@ -7316,12 +7300,12 @@ msgstr "&Pārlādēt"
 #: app/Panel/listpanelactions.cpp:94
 #, kde-format
 msgid "Cancel Refresh of View"
-msgstr "Atcelt skata pārlādēšanu"
+msgstr "Atcelt skata atsvaidzināšanu"
 
 #: app/Panel/listpanelactions.cpp:95
 #, kde-format
 msgid "New Net &Connection..."
-msgstr "Jauns tīkla &savienojums..."
+msgstr "Jauns tīkla &savienojums…"
 
 #: app/Panel/listpanelactions.cpp:97
 #, kde-format
@@ -7401,17 +7385,17 @@ msgstr "Labās puses datu nesējs"
 #: app/Panel/listpanelactions.cpp:116
 #, kde-format
 msgid "Find in folder..."
-msgstr "Atrast mapē..."
+msgstr "Meklēt mapē…"
 
 #: app/Panel/listpanelactions.cpp:117
 #, kde-format
 msgid "Select in folder..."
-msgstr "Atlasīt mapē..."
+msgstr "Atlasīt mapē…"
 
 #: app/Panel/listpanelactions.cpp:118
 #, kde-format
 msgid "Filter in folder..."
-msgstr "Filtrēt mapē..."
+msgstr "Filtrēt mapē…"
 
 #: app/Panel/listpanelactions.cpp:121
 #, kde-format
@@ -7458,16 +7442,13 @@ msgid "Delete file, folder, etc."
 msgstr "Dzēst datni, mapi u.c."
 
 #: app/Panel/listpanelactions.cpp:134
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt><p>Open terminal in current folder.</p><p>The terminal can be defined "
-#| "in Konfigurator, default is <b>konsole</b>.</p></qt>"
+#, kde-format
 msgid ""
 "<qt><p>Open terminal in current folder.</p><p>It uses the system default "
 "terminal emulator.</p></qt>"
 msgstr ""
-"<qt><p>Atvērt termināli pašreizējā mapē.</p><p>Termināļa programmu varat "
-"definēt „Konfigurator“ logā. Pēc noklusējuma tā ir <b>konsole</b>.</p></qt>"
+"<qt><p>Atvērt termināli pašreizējā mapē.</p><p>Tiek izmantots sistēmas "
+"noklusējuma termināļa emulators.</p></qt>"
 
 #: app/Panel/panelcontextmenu.cpp:99
 #, kde-format
@@ -7497,7 +7478,7 @@ msgstr "Pārlūkot arhīvu"
 #: app/Panel/panelcontextmenu.cpp:159
 #, kde-format
 msgid "Other..."
-msgstr "Cits..."
+msgstr "Cits…"
 
 #: app/Panel/panelcontextmenu.cpp:161
 #, kde-format
@@ -7512,12 +7493,12 @@ msgstr "Pārvietot uz atkritni"
 #: app/Panel/panelcontextmenu.cpp:216
 #, kde-format
 msgid "New Hardlink..."
-msgstr "Jauna cietā saite..."
+msgstr "Jauna cietā saite…"
 
 #: app/Panel/panelcontextmenu.cpp:218
 #, kde-format
 msgid "Redirect Link..."
-msgstr "Pāradresēt saiti..."
+msgstr "Pāradresēt saiti…"
 
 #: app/Panel/panelcontextmenu.cpp:221
 #, kde-format
@@ -7537,7 +7518,7 @@ msgstr "Atjaunot"
 #: app/Panel/panelcontextmenu.cpp:255
 #, kde-format
 msgid "Synchronize Selected Files..."
-msgstr "Sinhronizēt atlasītās datnes..."
+msgstr "Sinhronizēt atlasītās datnes…"
 
 #: app/Panel/panelcontextmenu.cpp:282
 #, kde-format
@@ -7572,7 +7553,7 @@ msgstr "Nevar noņemt veco saiti: %1"
 #: app/Panel/panelfunc.cpp:384
 #, kde-format
 msgid "Failed to create a new link: %1"
-msgstr "Neizdevās izvaidot jaunu saiti: %1"
+msgstr "Neizdevās izveidot jaunu saiti: %1"
 
 #: app/Panel/panelfunc.cpp:392
 #, kde-format
@@ -7622,7 +7603,7 @@ msgstr "Nevarat rediģēt mapi"
 #: app/Panel/panelfunc.cpp:485
 #, kde-format
 msgid "No permissions to edit this file."
-msgstr "Trūkst atļauju datnes rediģēšanai"
+msgstr "Trūkst atļauju šīs datnes rediģēšanai."
 
 #: app/Panel/panelfunc.cpp:499
 #, kde-format
@@ -7630,10 +7611,9 @@ msgid "Enter the filename to edit:"
 msgstr "Ierakstiet datnes nosaukumu, ko rediģēt:"
 
 #: app/Panel/panelfunc.cpp:514
-#, fuzzy, kde-format
-#| msgid "The folder %1 does not exist."
+#, kde-format
 msgid "The file \"%1\" could not be created."
-msgstr "„%1“ mape nepastāv."
+msgstr "Neizdevās izveidot datni „%1“."
 
 #: app/Panel/panelfunc.cpp:613
 #, kde-format
@@ -7664,14 +7644,14 @@ msgstr[2] "Kopēt %1 datņu uz:"
 #: app/Panel/panelfunc.cpp:665
 #, kde-format
 msgid "The proposed name (\"%1\") is the same as the previous one."
-msgstr ""
+msgstr "Ierosinātais nosaukums („%1“) ir tāds pats kā iepriekšējais."
 
 #: app/Panel/panelfunc.cpp:667
 #, kde-format
 msgid ""
 "The renaming of \"%1\" has not been performed because the proposed name was "
 "empty."
-msgstr ""
+msgstr "Vienums „%1“ netika pārdēvēts, jo ierosinātais nosaukums bija tukšs."
 
 #: app/Panel/panelfunc.cpp:691
 #, kde-format
@@ -7751,13 +7731,14 @@ msgid_plural ""
 "Do you really want to delete these %1 virtual items (physical files stay "
 "untouched)?"
 msgstr[0] ""
-"Vai vēlaties dzēst šo %1 virtuālo vienumu (fiziski datnes paliks nemanītas)?"
+"Vai tiešām vēlaties dzēst šo %1 virtuālo vienumu (fiziskās datnes paliks "
+"neskartas)?"
 msgstr[1] ""
-"Vai vēlaties dzēst šos %1 virtuālos vienumus (fiziski datnes paliks "
-"nemanītas)?"
+"Vai tiešām vēlaties dzēst šos %1 virtuālos vienumus (fiziskās datnes paliks "
+"neskartas)?"
 msgstr[2] ""
-"Vai vēlaties dzēst šos %1 virtuālos vienumus (fiziski datnes paliks "
-"nemanītas)?"
+"Vai tiešām vēlaties dzēst šos %1 virtuālos vienumus (fiziskās datnes paliks "
+"neskartas)?"
 
 #: app/Panel/panelfunc.cpp:964
 #, kde-format
@@ -7787,7 +7768,7 @@ msgstr ""
 #: app/Panel/panelfunc.cpp:1061
 #, kde-format
 msgid "Cannot pack files onto a virtual destination."
-msgstr "Nevar pakot datnes virtuālā galamērķī"
+msgstr "Nevar pakot datnes virtuālā galamērķī."
 
 #: app/Panel/panelfunc.cpp:1094
 #, kde-format
@@ -7798,9 +7779,9 @@ msgstr "Atpakot „%1“ uz:"
 #, kde-format
 msgid "Unpack %1 file to:"
 msgid_plural "Unpack %1 files to:"
-msgstr[0] "Atpako %1 datni uz:"
-msgstr[1] "Atpako %1 datnes uz:"
-msgstr[2] "Atpako %1 datņu uz:"
+msgstr[0] "Atpakot %1 datni uz:"
+msgstr[1] "Atpakot %1 datnes uz:"
+msgstr[2] "Atpakot %1 datņu uz:"
 
 #: app/Panel/PanelView/krinterbriefview.cpp:240
 #: app/Panel/PanelView/krinterdetailedview.cpp:288
@@ -7833,7 +7814,7 @@ msgstr "%1 no %2, %3 no %4"
 #: app/Panel/PanelView/krview.cpp:1128
 #, kde-format
 msgid "Apply filter to folder&s"
-msgstr "&Pielietot filtru mapēm"
+msgstr "Lietot filtru map&ēm"
 
 #: app/Panel/PanelView/krview.cpp:1133
 #, kde-format
@@ -7843,7 +7824,7 @@ msgstr "Filtrēt datnes"
 #: app/Panel/PanelView/krview.cpp:1158
 #, kde-format
 msgid "Apply &selection to folders"
-msgstr "Pielietot atla&si mapēm"
+msgstr "Lietot atla&si mapēm"
 
 #: app/Panel/PanelView/krview.cpp:1159
 #, kde-format
@@ -7916,13 +7897,13 @@ msgstr "Tips"
 #, kde-format
 msgctxt "File property"
 msgid "Modified"
-msgstr "Modificēts"
+msgstr "Mainīts"
 
 #: app/Panel/PanelView/listmodel.cpp:396
 #, kde-format
 msgctxt "File property"
 msgid "Changed"
-msgstr "Mainīts"
+msgstr "Statuss mainīts"
 
 #: app/Panel/PanelView/listmodel.cpp:398
 #, kde-format
@@ -7969,13 +7950,13 @@ msgstr "Tips: %1"
 #, kde-format
 msgctxt "File property"
 msgid "Modified: %1"
-msgstr "Modificēts: %1"
+msgstr "Mainīts: %1"
 
 #: app/Panel/PanelView/listmodel.cpp:512
 #, kde-format
 msgctxt "File property"
 msgid "Changed: %1"
-msgstr "Mainīts: %1"
+msgstr "Statuss mainīts: %1"
 
 #: app/Panel/PanelView/listmodel.cpp:513
 #, kde-format
@@ -8005,7 +7986,7 @@ msgstr "Grupa: %1"
 #, kde-format
 msgctxt "File property; broken symbolic link"
 msgid "Link to: %1 - (broken)"
-msgstr "Saite uz %1 — (nedarbojas)"
+msgstr "Saite uz: %1 — (nedarbojas)"
 
 #: app/Panel/PanelView/listmodel.cpp:522
 #, kde-format
@@ -8088,7 +8069,7 @@ msgstr "&Pielāgots"
 #: app/Panel/viewactions.cpp:31
 #, kde-format
 msgid "Select &Group..."
-msgstr "Atlasīt &grupu..."
+msgstr "Atlasīt &grupu…"
 
 #: app/Panel/viewactions.cpp:32
 #, kde-format
@@ -8098,12 +8079,12 @@ msgstr "&Atlasīt visu"
 #: app/Panel/viewactions.cpp:33
 #, kde-format
 msgid "&Unselect Group..."
-msgstr "&Noņemt grupas atlasi..."
+msgstr "&Noņemt grupas atlasi…"
 
 #: app/Panel/viewactions.cpp:34
 #, kde-format
 msgid "U&nselect All"
-msgstr "Noņ&emt atlasi visam"
+msgstr "Noņ&emt visu atlasi"
 
 #: app/Panel/viewactions.cpp:35
 #, kde-format
@@ -8123,7 +8104,7 @@ msgstr "Atlasīt datnes ar tādu pašu nosaukumu"
 #: app/Panel/viewactions.cpp:38
 #, kde-format
 msgid "Select Files with the Same Extension"
-msgstr "Atlasīt datnes ar tādu paši paplašinājumu"
+msgstr "Atlasīt datnes ar tādu pašu paplašinājumu"
 
 #: app/Panel/viewactions.cpp:41
 #, kde-format
@@ -8138,7 +8119,7 @@ msgstr "Iestatīt fokusu uz paneli"
 #: app/Panel/viewactions.cpp:43
 #, kde-format
 msgid "Apply settings to other tabs"
-msgstr "Pielietot iestatījumu citām cilnēm"
+msgstr "Lietot iestatījumus citām cilnēm"
 
 #: app/Panel/viewactions.cpp:44
 #, kde-format
@@ -8163,12 +8144,12 @@ msgstr "Atlasīt visas datnes pašreizējā mapē"
 #: app/Panel/viewactions.cpp:50
 #, kde-format
 msgid "Unselect all"
-msgstr "Noņemt atlasi visam"
+msgstr "Noņemt visu atlasi"
 
 #: app/Panel/viewactions.cpp:51
 #, kde-format
 msgid "Save settings as default for new instances of this view type"
-msgstr "Saglabāt iestatījumus kā noklusējumus jaunām šīs skata tipa instancēm"
+msgstr "Saglabāt iestatījumus kā noklusējumus jaunām šī skata tipa instancēm"
 
 #: app/panelmanager.cpp:51 app/panelmanager.cpp:52
 #, kde-format
@@ -8199,8 +8180,7 @@ msgstr "Vaicājumu kopēt starpliktuvē"
 #: app/Search/krsearchdialog.cpp:154
 #, kde-format
 msgid "Place search text to clipboard when a found file is opened."
-msgstr ""
-"Pēc atrastas datnes atvēršanas, meklējamo tekstu ievietot starpliktuvē.\t"
+msgstr "Pēc atrastas datnes atvēršanas ievietot meklējamo tekstu starpliktuvē."
 
 #: app/Search/krsearchdialog.cpp:177 app/Synchronizer/synchronizergui.cpp:506
 #, kde-format
@@ -8248,7 +8228,7 @@ msgstr ""
 #: app/Search/krsearchdialog.cpp:446
 #, kde-format
 msgid "Found 0 matches."
-msgstr "Atrasts nulle atbilstību."
+msgstr "Nav atrasta neviena atbilstība."
 
 #: app/Search/krsearchdialog.cpp:480
 #, kde-format
@@ -8263,12 +8243,12 @@ msgstr "„Krusader“ meklēšana"
 #: app/Search/krsearchdialog.cpp:614
 #, kde-format
 msgid "Search results for \"%1\" in %2"
-msgstr "Meklēšanas rezultāti „%1“, meklējot „%2“"
+msgstr "Meklēšanas rezultāti „%1“ vietā „%2“"
 
 #: app/Search/krsearchdialog.cpp:615
 #, kde-format
 msgid "Search results for \"%1\" containing \"%2\" in %3"
-msgstr "Meklēšanas rezultāti „%1“, kas satur „%2“, meklējot „%3“"
+msgstr "Meklēšanas rezultāti „%1“, kas satur „%2“, vietā „%3“"
 
 #: app/Search/krsearchdialog.cpp:626
 #: app/Synchronizer/feedtolistboxdialog.cpp:95
@@ -8284,12 +8264,12 @@ msgstr "Vaicājuma nosaukums"
 #: app/Splitter/combiner.cpp:59
 #, kde-format
 msgid "Krusader::Combining..."
-msgstr "Krusader::Atkalapvieno..."
+msgstr "Krusader::Atkalapvieno…"
 
 #: app/Splitter/combiner.cpp:60
 #, kde-format
 msgid "Combining the file %1..."
-msgstr "Atkalapvieno datni „%1“..."
+msgstr "Atkalapvieno datni „%1“…"
 
 #: app/Splitter/combiner.cpp:71
 #, kde-format
@@ -8297,13 +8277,13 @@ msgid ""
 "The CRC information file (%1) is missing.\n"
 "Validity checking is impossible without it. Continue combining?"
 msgstr ""
-"Trūkst CRC informācijas datne („%1“).\n"
-"Bez tās nav iespējams pārbaudīt validāciju. Vai turpināt atkalapvienošanu?"
+"Trūkst CRC informācijas datnes („%1“).\n"
+"Bez tās nav iespējams pārbaudīt derīgumu. Vai turpināt atkalapvienošanu?"
 
 #: app/Splitter/combiner.cpp:107
 #, kde-format
 msgid "Error at reading the CRC file (%1)."
-msgstr "Kļūda, nolasot CRC datni („%1“)"
+msgstr "Kļūda, nolasot CRC datni („%1“)."
 
 #: app/Splitter/combiner.cpp:136
 #, kde-format
@@ -8317,7 +8297,7 @@ msgid ""
 "Validity checking is impossible without a good CRC file. Continue combining?"
 msgstr ""
 "\n"
-"Validācijas pārbaude nav iespējama bez labas CRC datnes. Vai turpināt "
+"Derīguma pārbaude nav iespējama bez derīgas CRC datnes. Vai turpināt "
 "atkalapvienošanu?"
 
 #: app/Splitter/combiner.cpp:186 app/Splitter/splitter.cpp:173
@@ -8329,7 +8309,7 @@ msgstr "Datne jau pastāv"
 #: app/Splitter/combiner.cpp:272
 #, kde-format
 msgid "Cannot open the first split file of %1."
-msgstr "Nevar atvērt pirmo dalīto datni no „%1“"
+msgstr "Nevar atvērt „%1“ pirmo sadalīto datni."
 
 #: app/Splitter/combiner.cpp:282
 #, kde-format
@@ -8344,12 +8324,12 @@ msgstr "Nepareiza CRC kontrolsumma, datne var būt bojāta."
 #: app/Splitter/splitter.cpp:72
 #, kde-format
 msgid "Krusader::Splitting..."
-msgstr "Krusader::Sadala..."
+msgstr "Krusader::Sadala…"
 
 #: app/Splitter/splitter.cpp:73
 #, kde-format
 msgid "Splitting the file %1..."
-msgstr "Sadala datni „%1“..."
+msgstr "Sadala datni „%1“…"
 
 #: app/Splitter/splitter.cpp:76
 #, kde-format
@@ -8454,17 +8434,17 @@ msgstr "Krusader::Sadalītājs"
 #: app/Splitter/splittergui.cpp:242
 #, kde-format
 msgid "The folder path URL is malformed."
-msgstr "Datnes ceļa URL ir nepareizi formatēts."
+msgstr "Mapes ceļa URL ir nepareizi veidots."
 
 #: app/Synchronizer/feedtolistboxdialog.cpp:40
 #, kde-format
 msgid "Krusader::Feed to listbox"
-msgstr "Krusader::Sūtīt uz sarakstlodziņu"
+msgstr "Krusader::Padot uz sarakstlodziņu"
 
 #: app/Synchronizer/feedtolistboxdialog.cpp:75
 #, kde-format
 msgid "No elements to feed."
-msgstr "Nav elementu sūtīšanai."
+msgstr "Nav elementu, ko padot."
 
 #: app/Synchronizer/feedtolistboxdialog.cpp:89
 #, kde-format
@@ -8474,7 +8454,7 @@ msgstr "Sinhronizēt rezultātus"
 #: app/Synchronizer/feedtolistboxdialog.cpp:106
 #, kde-format
 msgid "Side to feed:"
-msgstr "Puse sūtīšanai:"
+msgstr "Puse, ko padot:"
 
 #: app/Synchronizer/feedtolistboxdialog.cpp:112
 #, kde-format
@@ -8499,7 +8479,7 @@ msgstr "Tikai atlasītās datnes"
 #: app/Synchronizer/feedtolistboxdialog.cpp:187
 #, kde-format
 msgid "Cannot open %1."
-msgstr "Nevar atvērt „%1“"
+msgstr "Nevar atvērt „%1“."
 
 #: app/Synchronizer/synchronizedialog.cpp:43
 #, kde-format
@@ -8535,7 +8515,7 @@ msgid "\tReady: %2/1 file, %3/%4"
 msgid_plural "\tReady: %2/%1 files, %3/%4"
 msgstr[0] "\tGatavs: %2/%1 datne, %3/%4"
 msgstr[1] "\tGatavs: %2/%1 datnes, %3/%4"
-msgstr[2] "\tGatavs: %2/%1 datnes, %3/%4"
+msgstr[2] "\tGatavs: %2/%1 datņu, %3/%4"
 
 #: app/Synchronizer/synchronizedialog.cpp:62
 #, kde-format
@@ -8626,7 +8606,7 @@ msgstr "Krusader::Sinhronizēt mapes"
 #: app/Synchronizer/synchronizergui.cpp:157
 #, kde-format
 msgid "Folder Comparison"
-msgstr "Mapju saspiešana"
+msgstr "Mapju salīdzināšana"
 
 #: app/Synchronizer/synchronizergui.cpp:168
 #, kde-format
@@ -8646,7 +8626,7 @@ msgstr "Labās puses pamata mape, ko izmanto sinhronizācijas procesā."
 #: app/Synchronizer/synchronizergui.cpp:247
 #, kde-format
 msgid "Recurse subfolders"
-msgstr "Skatīt apakšmapēs"
+msgstr "Iekļaut apakšmapes"
 
 #: app/Synchronizer/synchronizergui.cpp:250
 #, kde-format
@@ -8666,7 +8646,7 @@ msgstr "Salīdzināšanas laikā sekot simboliskajām saitēm."
 #: app/Synchronizer/synchronizergui.cpp:259
 #, kde-format
 msgid "Compare duplicated files with same size by content."
-msgstr "Salīdzināt dublējošas datnes ar vienādu izmēru."
+msgstr "Dublējošās datnes ar vienādu izmēru salīdzināt pēc satura."
 
 #: app/Synchronizer/synchronizergui.cpp:260
 #, kde-format
@@ -8696,9 +8676,9 @@ msgid ""
 "p><p><b>Note</b>: useful when updating a folder from a file server.</p>"
 msgstr ""
 "<p><b>Asimetriskais režīms</b></p><p>Kreisā puse ir galamērķis, bet labā — "
-"avota mape. Datnes, kas atrodas tikai kreisajā pusē, programma dzēsīs, bet "
+"avota mape. Datnes, kas atrodas tikai kreisajā pusē, lietotne dzēsīs, bet "
 "citas atšķirīgās datnes kopēs no labās uz kreiso.</p><p><b>Ievērībai</b>: "
-"lietderīgi, ja atjaunināt mapi un datņu servera.</p>"
+"lietderīgi, ja atjaunināt mapi no datņu servera.</p>"
 
 #: app/Synchronizer/synchronizergui.cpp:272
 #, kde-format
@@ -8804,7 +8784,7 @@ msgstr "&Sinhronizētājs"
 #: app/Synchronizer/synchronizergui.cpp:392
 #, kde-format
 msgid "&Options"
-msgstr "&Opcija"
+msgstr "&Opcijas"
 
 #: app/Synchronizer/synchronizergui.cpp:399
 #, kde-format
@@ -8843,7 +8823,7 @@ msgstr "diena"
 #: app/Synchronizer/synchronizergui.cpp:423
 #, kde-format
 msgid "Time shift (right-left):"
-msgstr "Laika nobīde (labā — kreisā)"
+msgstr "Laika nobīde (labā — kreisā):"
 
 #: app/Synchronizer/synchronizergui.cpp:442
 #, kde-format
@@ -8858,7 +8838,7 @@ msgstr "Profilu pārvaldnieks („Ctrl“+P)."
 #: app/Synchronizer/synchronizergui.cpp:461
 #, kde-format
 msgid "Swap sides (Ctrl+S)."
-msgstr "Mainīt puses vietām („Ctrl“+S)"
+msgstr "Mainīt puses vietām („Ctrl“+S)."
 
 #: app/Synchronizer/synchronizergui.cpp:471
 #, kde-format
@@ -8885,7 +8865,7 @@ msgstr "Sinhronizēt"
 #: app/Synchronizer/synchronizergui.cpp:616
 #, kde-format
 msgid "Selected files from targ&et folder:"
-msgstr "Atlasītās datnes no &galamērķa mapes:"
+msgstr "Atlasītās datnes no &mērķa mapes:"
 
 #: app/Synchronizer/synchronizergui.cpp:617
 #, kde-format
@@ -8905,7 +8885,7 @@ msgstr "Atlasītās datnes no &labās puses mapes:"
 #: app/Synchronizer/synchronizergui.cpp:622
 #, kde-format
 msgid "Targ&et folder:"
-msgstr "&Galamērķa mape:"
+msgstr "&Mērķa mape:"
 
 #: app/Synchronizer/synchronizergui.cpp:623
 #, kde-format
@@ -8925,7 +8905,7 @@ msgstr "&Labā mape:"
 #: app/Synchronizer/synchronizergui.cpp:659
 #, kde-format
 msgid "URL must be the descendant of either the left or the right base URL."
-msgstr "URL ir jānāk no kreisās vai labās puses pamata URL."
+msgstr "URL ir jāatrodas kreisās vai labās puses pamata URL iekšienē."
 
 #: app/Synchronizer/synchronizergui.cpp:717
 #, kde-format
@@ -8945,7 +8925,7 @@ msgstr "Atjaunot &sākotnējo darbību"
 #: app/Synchronizer/synchronizergui.cpp:723
 #, kde-format
 msgid "Re&verse direction"
-msgstr "&Pretējā virzienā"
+msgstr "Apgriezt &virzienu"
 
 #: app/Synchronizer/synchronizergui.cpp:725
 #, kde-format
@@ -8960,7 +8940,7 @@ msgstr "Kopēt no &kreisās uz labo"
 #: app/Synchronizer/synchronizergui.cpp:729
 #, kde-format
 msgid "&Delete (left single)"
-msgstr "&Dzēst (atstāt nedublējošās)"
+msgstr "&Dzēst (kreisās puses nedublējošo)"
 
 #: app/Synchronizer/synchronizergui.cpp:734
 #, kde-format
@@ -9025,7 +9005,7 @@ msgstr "Mērķa mape nedrīkst būt tukša."
 #: app/Synchronizer/synchronizergui.cpp:970
 #, kde-format
 msgid "The source folder must not be empty."
-msgstr "Avota mape nedrīkst palikt tukša."
+msgstr "Avota mape nedrīkst būt tukša."
 
 #: app/Synchronizer/synchronizergui.cpp:1259
 #, kde-format
@@ -9049,7 +9029,7 @@ msgstr "Ievadizvades kļūda, salīdzinot „%1“ datni ar „%2“."
 #: app/Synchronizer/synchronizertask.cpp:343
 #, kde-format
 msgid "Comparing file %1 (%2)..."
-msgstr "Salīdzina datni „%1“ (%2)..."
+msgstr "Salīdzina datni „%1“ (%2)…"
 
 #: app/tabactions.cpp:24
 #, kde-format
@@ -9134,25 +9114,24 @@ msgstr "Paplašinātājā „%1“ trūkst nepieciešamas paneļa specifikācija
 #: app/UserAction/expander.cpp:84
 #, kde-format
 msgid "Expander: Bad argument to %1: %2 is not valid item specifier"
-msgstr ""
-"Paplašinātājs: nederīgs parametrs uz „%1“: „%2“ nav derīga vienuma norāde"
+msgstr "Paplašinātājs: nederīgs „%1“ parametrs: „%2“ nav derīga vienuma norāde"
 
 #: app/UserAction/expander.cpp:271
 #, kde-format
 msgid "Panel's Path..."
-msgstr "Paneļa ceļš..."
+msgstr "Paneļa ceļš…"
 
 #: app/UserAction/expander.cpp:274 app/UserAction/expander.cpp:342
 #: app/UserAction/expander.cpp:376 app/UserAction/expander.cpp:412
 #: app/UserAction/expander.cpp:752
 #, kde-format
 msgid "Automatically escape spaces"
-msgstr "Automātiski atpazīt atstarpes"
+msgstr "Automātiski pievienot atstarpēm atsoļa secību"
 
 #: app/UserAction/expander.cpp:296
 #, kde-format
 msgid "Number of..."
-msgstr "Skaits ar..."
+msgstr "Skaits…"
 
 #: app/UserAction/expander.cpp:299
 #, kde-format
@@ -9167,12 +9146,12 @@ msgstr "Paplašinātājs: slikts skaita parametrs: „%1“ nav derīga vienuma 
 #: app/UserAction/expander.cpp:325
 #, kde-format
 msgid "Filter Mask (*.h, *.cpp, etc.)"
-msgstr "Filtra maska (*.h, *.cpp, etc.)"
+msgstr "Filtra maska (*.h, *.cpp u. c.)"
 
 #: app/UserAction/expander.cpp:338
 #, kde-format
 msgid "Current File (!= Selected File)..."
-msgstr "Pašreizējā datne (nav tas pats, kas atlasītā datne)..."
+msgstr "Pašreizējā datne (nav tas pats, kas atlasītā datne)…"
 
 #: app/UserAction/expander.cpp:341 app/UserAction/expander.cpp:374
 #: app/UserAction/expander.cpp:410 app/UserAction/expander.cpp:750
@@ -9183,7 +9162,7 @@ msgstr "Izlaist pašreizējo ceļu (neobligāts)"
 #: app/UserAction/expander.cpp:369
 #, kde-format
 msgid "Item List of..."
-msgstr "Vienumu saraksts ar..."
+msgstr "Vienumu saraksts…"
 
 #: app/UserAction/expander.cpp:372 app/UserAction/expander.cpp:408
 #: app/UserAction/expander.cpp:749
@@ -9200,12 +9179,12 @@ msgstr "Atdalītājs starp vienumiem (neobligāts):"
 #: app/UserAction/expander.cpp:751
 #, kde-format
 msgid "Mask (optional, all but 'Selected'):"
-msgstr "Maksa (neobligāts, visas, izņemot „Atlasīto“):"
+msgstr "Maska (neobligāta, visiem, izņemot „Atlasītos“):"
 
 #: app/UserAction/expander.cpp:405
 #, kde-format
 msgid "Filename of an Item List..."
-msgstr "Vienuma sarakta datnes nosaukums..."
+msgstr "Vienumu saraksta datnes nosaukums…"
 
 #: app/UserAction/expander.cpp:409
 #, kde-format
@@ -9220,7 +9199,7 @@ msgstr "Paplašinātājs: neizdodas atvērt pagaidu datni (%1)"
 #: app/UserAction/expander.cpp:453
 #, kde-format
 msgid "Manipulate the Selection..."
-msgstr "Izmainīt atlasi..."
+msgstr "Izmainīt atlasi…"
 
 #: app/UserAction/expander.cpp:456
 #, kde-format
@@ -9235,12 +9214,12 @@ msgstr "Kādā veidā manipulēt:"
 #: app/UserAction/expander.cpp:484
 #, kde-format
 msgid "Jump to a Location..."
-msgstr "Iet uz vietu..."
+msgstr "Iet uz vietu…"
 
 #: app/UserAction/expander.cpp:487
 #, kde-format
 msgid "Choose a path:"
-msgstr "Izvēlēties ceļu:"
+msgstr "Izvēlieties ceļu:"
 
 #: app/UserAction/expander.cpp:488
 #, kde-format
@@ -9255,7 +9234,7 @@ msgstr "Paplašinātājs: „iet uz“ pieprasa vismaz vienu parametru."
 #: app/UserAction/expander.cpp:532
 #, kde-format
 msgid "Ask Parameter from User..."
-msgstr "Lūgt lietotājam parametru..."
+msgstr "Lūgt lietotājam parametru…"
 
 #: app/UserAction/expander.cpp:535
 #, kde-format
@@ -9265,7 +9244,7 @@ msgstr "Jautājums:"
 #: app/UserAction/expander.cpp:536
 #, kde-format
 msgid "Preset (optional):"
-msgstr "Priekšiestatījums (neobligāts):"
+msgstr "Sagatave (neobligāta):"
 
 #: app/UserAction/expander.cpp:537
 #, kde-format
@@ -9285,7 +9264,7 @@ msgstr "Lietotāja darbība"
 #: app/UserAction/expander.cpp:572
 #, kde-format
 msgid "Copy to Clipboard..."
-msgstr "Kopēt starpliktuvē..."
+msgstr "Kopēt starpliktuvē…"
 
 #: app/UserAction/expander.cpp:575 app/UserAction/expander.cpp:605
 #, kde-format
@@ -9296,7 +9275,7 @@ msgstr "Ko kopēt:"
 #, kde-format
 msgid "Append to current clipboard content with this separator (optional):"
 msgstr ""
-"Pievienot pašreizējai starpliktuvei saturu ar šo atdalītāju (neobligāti):"
+"Pievienot pašreizējam starpliktuves saturam ar šo atdalītāju (neobligāts):"
 
 #: app/UserAction/expander.cpp:582
 #, kde-format
@@ -9311,7 +9290,7 @@ msgstr "Paplašinātājs: %Each% nevar būt otrs %Clipboard% parametrs"
 #: app/UserAction/expander.cpp:602
 #, kde-format
 msgid "Copy a File/Folder..."
-msgstr "Kopēt datni/mapi..."
+msgstr "Kopēt datni/mapi…"
 
 #: app/UserAction/expander.cpp:606
 #, kde-format
@@ -9336,7 +9315,7 @@ msgstr "Paplašinātājs: %_Copy(\"src\", \"dest\")% satur nederīgu URL"
 #: app/UserAction/expander.cpp:644
 #, kde-format
 msgid "Move/Rename a File/Folder..."
-msgstr "Pārvietot/pārdēvēt datni/mapi..."
+msgstr "Pārvietot/pārdēvēt datni/mapi…"
 
 #: app/UserAction/expander.cpp:647
 #, kde-format
@@ -9346,7 +9325,7 @@ msgstr "Ko pārvietot/pārdēvēt:"
 #: app/UserAction/expander.cpp:648
 #, kde-format
 msgid "New target/name:"
-msgstr "Jaunais galamērķis/nosaukums:"
+msgstr "Jaunais mērķis/nosaukums:"
 
 #: app/UserAction/expander.cpp:653
 #, kde-format
@@ -9362,12 +9341,12 @@ msgstr "%Each% nevar būt otrs %Move% parametrs"
 #: app/UserAction/expander.cpp:671
 #, kde-format
 msgid "Expander: invalid URLs in %_Move(\"src\", \"dest\")%"
-msgstr "Paplašinātājs: %_Move(\"src\", \"dest\")% satur nederīgas URL"
+msgstr "Paplašinātājs: %_Move(\"src\", \"dest\")% satur nederīgus URL"
 
 #: app/UserAction/expander.cpp:684
 #, kde-format
 msgid "Load a Synchronizer Profile..."
-msgstr "Ielādēt sinhronizētāja profilu..."
+msgstr "Ielādēt sinhronizētāja profilu…"
 
 #: app/UserAction/expander.cpp:687 app/UserAction/expander.cpp:709
 #: app/UserAction/expander.cpp:729
@@ -9383,7 +9362,7 @@ msgstr "Paplašinātājs: nav izvēlēts %_Sync(profile)% profils"
 #: app/UserAction/expander.cpp:706
 #, kde-format
 msgid "Load a Searchmodule Profile..."
-msgstr "Ielādēt meklēšanas moduļa profilu..."
+msgstr "Ielādēt meklēšanas moduļa profilu…"
 
 #: app/UserAction/expander.cpp:714
 #, kde-format
@@ -9393,23 +9372,23 @@ msgstr "Paplašinātājs: nav norādīts %_NewSearch(profile)% profils"
 #: app/UserAction/expander.cpp:726
 #, kde-format
 msgid "Load a Panel Profile..."
-msgstr "Ielādēt paneļa profilu..."
+msgstr "Ielādēt paneļa profilu…"
 
 #: app/UserAction/expander.cpp:734
 #, kde-format
 msgid "Expander: no profile specified for %_Profile(profile)%; abort..."
 msgstr ""
-"Paplašinātājs: nav norādīts %_Profile(profile)% profils. Darbību pārtrauc..."
+"Paplašinātājs: nav norādīts %_Profile(profile)% profils. Darbību pārtrauc…"
 
 #: app/UserAction/expander.cpp:746
 #, kde-format
 msgid "Separate Program Call for Each..."
-msgstr "Atdalīt programmas izsaukumu katram..."
+msgstr "Atsevišķs programmas izsaukums katram…"
 
 #: app/UserAction/expander.cpp:783
 #, kde-format
 msgid "Set Sorting for This Panel..."
-msgstr "Iestatīt kārtošanu šim panelim..."
+msgstr "Iestatīt kārtošanu šim panelim…"
 
 #: app/UserAction/expander.cpp:786
 #, kde-format
@@ -9434,7 +9413,7 @@ msgstr "Paplašinātājs: %_ColSort(%1)% ir norādīta nezināma kolonna"
 #: app/UserAction/expander.cpp:850
 #, kde-format
 msgid "Set Relation Between the Panels..."
-msgstr "Iestatīt attiecības starp paneļiem..."
+msgstr "Iestatīt attiecības starp paneļiem…"
 
 #: app/UserAction/expander.cpp:853
 #, kde-format
@@ -9448,12 +9427,12 @@ msgid ""
 "parameter has to be >0 and <100"
 msgstr ""
 "Paplašinātājs: vērtība %1 ir ārpus %_PanelSize(percent)% diapazona. Pirmajam "
-"parametram jābūt starp 0 un 100 neieskaitot."
+"parametram jābūt >0 un <100"
 
 #: app/UserAction/expander.cpp:881
 #, kde-format
 msgid "View File with Krusader's Internal Viewer..."
-msgstr "Skatīt datni ar „Krusader“ iekšējo skatītāju..."
+msgstr "Skatīt datni ar „Krusader“ iekšējo skatītāju…"
 
 #: app/UserAction/expander.cpp:884
 #, kde-format
@@ -9480,7 +9459,7 @@ msgstr "Paplašinātājs: %_View(filename)% nesatur apskatāmu datni"
 #: app/UserAction/expander.cpp:933
 #, kde-format
 msgid "%Each% is not allowed in parameter to %1"
-msgstr "%Each% nav atļauts kā  „%1“ parametrs"
+msgstr "%Each% nav atļauts kā „%1“ parametrs"
 
 #: app/UserAction/expander.cpp:956
 #, kde-format
@@ -9490,7 +9469,7 @@ msgstr "Paplašinātājs: nepareizs paneļa specifikators „%1“ vietturī „
 #: app/UserAction/expander.cpp:989
 #, no-c-format, kde-format
 msgid "Error: unterminated % in Expander"
-msgstr "Kļūda: nenoteikts „%“ paplašinātājā"
+msgstr "Kļūda: nenoslēgts „%“ paplašinātājā"
 
 #: app/UserAction/expander.cpp:1018
 #, kde-format
@@ -9579,7 +9558,8 @@ msgstr ""
 msgid ""
 "Embedded terminal emulator does not work, using output collection instead."
 msgstr ""
-"Iegultais termināļa emulators nedarbojas. Tā vietā izmanto izvades kolekciju."
+"Iebūvētais termināļa emulators nedarbojas, tā vietā tiek izmantota izvades "
+"vākšana."
 
 #: app/UserAction/kraction.cpp:287
 #, kde-format
@@ -9629,7 +9609,7 @@ msgid ""
 "This is an error in the file, you may want to correct it."
 msgstr ""
 "Konstatēta darbība bez nosaukuma. Šī darbība netiks importēta.\n"
-"Šī ir kļūda datnē, kuru varbūt vēlaties novērst?"
+"Tā ir kļūda datnē, ko, iespējams, vēlēsieties izlabot."
 
 #: app/UserAction/useraction.cpp:201
 #, kde-format
@@ -9681,7 +9661,7 @@ msgstr "Ievietot „Amarok“ rindā"
 #: app/useraction_examples.xml:31
 #, kde-format
 msgid "Append selected item(s) to Amarok playlist"
-msgstr "Pievienot atlasīto vienumu(-us) „Amarok“ repertuāram"
+msgstr "Pievienot atlasīto vienumu(-us) „Amarok“ atskaņošanas sarakstam"
 
 #: app/useraction_examples.xml:33
 #, kde-format
@@ -9691,7 +9671,8 @@ msgstr "Multivide"
 #: app/useraction_examples.xml:39
 #, kde-format
 msgid "Copy file path of current item (escaping spaces)"
-msgstr "Kopēt pašreizējā vienuma datnes ceļu (ievērojot atstarpes)"
+msgstr ""
+"Kopēt pašreizējā vienuma datnes ceļu (atstarpēm pievienojot atsoļa secību)"
 
 #: app/useraction_examples.xml:46
 #, kde-format
@@ -9736,22 +9717,22 @@ msgstr "Kārto vienumus aktīvajā panelī pēc izmēra"
 #: app/useraction_examples.xml:80
 #, kde-format
 msgid "Sort by Modified"
-msgstr "Kārtot pēc izmaiņām"
+msgstr "Kārtot pēc izmaiņu datuma"
 
 #: app/useraction_examples.xml:81
 #, kde-format
 msgid "Sorts the active panel by Modified"
-msgstr "Kārtot vienumus aktīvajā panelī pēc to izmaiņu datuma"
+msgstr "Kārto vienumus aktīvajā panelī pēc izmaiņu datuma"
 
 #: app/useraction_examples.xml:88
 #, kde-format
 msgid "Backup current"
-msgstr "Rezerves kopija pašreizējam"
+msgstr "Dublēt pašreizējo"
 
 #: app/useraction_examples.xml:89
 #, kde-format
 msgid "Backup current file in current folder"
-msgstr "Pašreizējā mapē izveidot atlasītā vienuma rezerves kopiju"
+msgstr "Pašreizējā mapē izveidot pašreizējās datnes dublējumu"
 
 #: app/useraction_examples.xml:91
 #, kde-format
@@ -9785,7 +9766,7 @@ msgstr "Mapju veidošana nav atbalstīta „%1“ arhīviem."
 #: plugins/krarc/krarc.cpp:278
 #, kde-format
 msgid "Creating %1..."
-msgstr "Veido „%1“..."
+msgstr "Veido „%1“…"
 
 #: plugins/krarc/krarc.cpp:320
 #, kde-format
@@ -9795,7 +9776,7 @@ msgstr "Rakstīšana „%1“ arhīvos nav atbalstīta."
 #: plugins/krarc/krarc.cpp:386
 #, kde-format
 msgid "Packing %1..."
-msgstr "Pako %1..."
+msgstr "Pako %1…"
 
 #: plugins/krarc/krarc.cpp:427
 #, kde-format
@@ -9805,7 +9786,7 @@ msgstr "Datu izgūšana no „%1“ arhīviem nav atbalstīta."
 #: plugins/krarc/krarc.cpp:496 plugins/krarc/krarc.cpp:760
 #, kde-format
 msgid "Unpacking %1..."
-msgstr "Atpako „%1“..."
+msgstr "Atpako „%1“…"
 
 #: plugins/krarc/krarc.cpp:507
 #, kde-format
@@ -9813,7 +9794,7 @@ msgid ""
 "An error has happened, related to the external program '%1'. The error "
 "message is: '%2'."
 msgstr ""
-"Programma saskārās ar kļūdu, kas ir saistīta ar ārēju programmu „%1“. Kļūdas "
+"Lietotne saskārās ar kļūdu, kas ir saistīta ar ārēju programmu „%1“. Kļūdas "
 "ziņojums ir: „%2“."
 
 #: plugins/krarc/krarc.cpp:625
@@ -9837,21 +9818,18 @@ msgid "Listing folders is not supported for %1 archives."
 msgstr "Mapju uzskaitīšana „%1“ arhīvos nav atbalstīta."
 
 #: plugins/krarc/krarc.cpp:1573
-#, fuzzy, kde-format
-#| msgid ""
-#| "\n"
-#| "Make sure that the %1 binary is installed properly on your system."
+#, kde-format
 msgid ""
 "\"%1\".\n"
 "Make sure that the \"%2\" binary is installed properly on your system"
 msgstr ""
-"\n"
-"Pārliecinieties, ka sistēmā ir pareizi instalēta „%1“ binārā datne."
+"„%1“.\n"
+"Pārliecinieties, ka „%2“ binārā datne ir pareizi instalēta jūsu sistēmā"
 
 #: plugins/krarc/krarc.cpp:1863 plugins/krarc/krarc.cpp:1889
 #, kde-format
 msgid "Krarc Password Dialog"
-msgstr "„Krarc“ paroles lodziņš"
+msgstr "„Krarc“ paroles dialoglodziņš"
 
 #: plugins/krarc/krarc.cpp:1906
 #, kde-format
